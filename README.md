@@ -2,13 +2,13 @@
 
 **AI disclosure:** This addon's code was written with the assistance of an AI coding assistant (Claude by Anthropic), working from my designs and instructions. I test every release in game on my own characters before it goes up, and I maintain it.
 
-> **Update:** [Fury's Addons Menu](https://www.esoui.com/downloads/info5126-FurysAddonsMenu.html) is optional again. This addon works without it; with it you still get the Fury sidebar and `/fury`. It is being replaced by Fury's Command Center soon.
+> **New:** [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) is out (optional): a small strip of live counts from all your Fury addons (applications, bank alerts, writs, bag space and more), and one window with a card for each. In Minion, search for Fury's Command Center. Fury's Addons Menu is retired: you can uninstall it.
 
 An Elder Scrolls Online addon: every character on your account, on one board. Skill and class lines, crafting, research, daily writs, weekly leaderboards, skill points still to earn, wallet, worn gear, companions and progress over time, read from the game. A brag card, copy for Discord, export to Excel. Everything that can be turned off starts turned off.
 
 ## Downloads
 
-- **The addon:** get it from ESOUI or Minion. The same files are in [`FurysCharacterTracker/`](FurysCharacterTracker/) here, and as [FurysCharacterTracker-1.9.2.zip](https://github.com/AlbertHoffpauir/FurysCharacterTracker/raw/main/downloads/FurysCharacterTracker-1.9.2.zip). It needs LibAddonMenu-2.0, free on ESOUI and in Minion. [Fury's Addons Menu](https://www.esoui.com/downloads/info5126-FurysAddonsMenu.html) (the Fury sidebar and `/fury`) is optional.
+- **The addon:** get it from ESOUI or Minion. The same files are in [`FurysCharacterTracker/`](FurysCharacterTracker/) here, and as [FurysCharacterTracker-1.9.3.zip](https://github.com/AlbertHoffpauir/FurysCharacterTracker/raw/main/downloads/FurysCharacterTracker-1.9.3.zip). It needs LibAddonMenu-2.0, free on ESOUI and in Minion. [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) is optional (tiles and a card).
 - **Windows Tools** (optional): offline viewer and Excel export. **[Download FurysCharacterTracker-WindowsTools-1.9.0.zip](https://github.com/AlbertHoffpauir/FurysCharacterTracker/raw/main/downloads/FurysCharacterTracker-WindowsTools-1.9.0.zip)**. Unzip it into any folder, for example Documents\Elder Scrolls Online. Source: [`WindowsTools/`](WindowsTools/), and [README.txt](WindowsTools/README.txt) says what every file does. Use tools 1.5.0 or newer with addon 1.5.0 or newer; older tools cannot read what 1.5.0 saves.
 
 The tools are plain-text scripts (batch, PowerShell) and one HTML page. They only read the addon's saved data file on your PC and never connect to the internet.
@@ -25,6 +25,7 @@ The tools are plain-text scripts (batch, PowerShell) and one HTML page. They onl
 
 ## More from Fury
 
+- [Fury's Command Center](https://www.esoui.com/downloads/info5131.html): a small strip of live counts from all your Fury addons (applications, bank alerts, writs, bag space and more), and one window with a card for each.
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html): an officer's toolkit: bank alerts, member and inactivity reports, trader week totals, raffles, event sign-ups and recruiting.
 - [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html): every item you own in one list, across all your characters, the bank and your houses, with export to Excel.
 - [Fury's Account Sync](https://www.esoui.com/downloads/info5106.html): make your other accounts on this PC match your main one: settings, keybinds, addon settings and builds.

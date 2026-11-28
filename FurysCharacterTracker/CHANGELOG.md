@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.3
+- **Fury's Command Center isn't installed?** A small panel beside this addon's window says what it is and how to get it: in Minion, search for Fury's Command Center, or open its ESOUI page or copy the link. It shows only while the window is open and never pops up by itself. "Don't show again" hides it in every Fury addon.
+- **More from Fury** now lists Fury's Command Center.
+
 ## 1.9.2
 - **Fury's Command Center** (coming soon, optional): with it installed, this addon shows its writs still open today and the daily endeavors left, on the Command Center's strip and on its card. Without it nothing changes.
 
