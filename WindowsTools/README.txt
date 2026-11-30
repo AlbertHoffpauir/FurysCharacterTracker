@@ -1,4 +1,4 @@
-Fury's Character Tracker - Windows Tools 1.9.0
+Fury's Character Tracker - Windows Tools 1.9.5
 ===============================================
 
 Optional helpers for the ESO addon Fury's Character Tracker. They run outside the game, on Windows,

@@ -100,6 +100,8 @@ function ZO_CommaDelimitNumber(n)
     return sign .. (out:gsub("^,", ""))
 end
 function ZO_ClearTable(t) for k in pairs(t) do t[k] = nil end end
+function ZO_PostHookHandler(control, handler, fn) end
+function ZO_PreHookHandler(control, handler, fn) end
 function ZO_CreateStringId(id, text) _G[id] = id; STRINGS = STRINGS or {}; STRINGS[id] = text end
 ZO_ColorDef = {}
 ZO_ColorDef.__index = ZO_ColorDef
