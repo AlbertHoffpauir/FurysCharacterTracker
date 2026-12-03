@@ -11,13 +11,18 @@ local ROW_TYPE = 1
 local ROW_HEIGHT = 28
 local MAX_CELLS = 16
 local GAP = 6
-local ROW_WIDTH = 1368
+local ROW_WIDTH = 1368   -- in the smallest window (1420 wide); RowWidth() is the width now
+local MIN_W, MIN_H = 1420, 784   -- 1.9.15: the old fixed size is the smallest
+local function RowWidth()
+    return FurysCharacterTracker_Window:GetWidth() - 52
+end
 local LIVE_MS = 60000   -- tabs with timers redraw once a minute while the board is open
 
 -- Colors: violet tile = maxed, bar = in progress, dim dash = not started, blue = your own pick.
 local T = CT.Theme                    -- Fury Night colors and fonts (UI/Theme.lua)
 local VIOLET = T.RGB.VIOLET
 local INK = T.RGB.VOID                -- text on a maxed tile
+local FONT_ON_TILE = "$(ANTIQUE_FONT)|18"   -- 1.9.17: no shadow on the light tile
 local TEXT = T.RGB.TEXT
 local DIM = T.RGB.MUTED
 local PICK = T.RGB.BLUE
@@ -90,7 +95,7 @@ function Win:BuildTabs()
     local pad, textWidth, labels = 22, 0, {}
     for i, view in ipairs(CT.VIEWS) do
         local probe = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_WindowTab" .. i, parent, CT_LABEL)
-        probe:SetFont("$(BOLD_FONT)|16|soft-shadow-thin")
+        probe:SetFont("$(ANTIQUE_FONT)|16|soft-shadow-thin")
         probe:SetText(view.title)
         textWidth = textWidth + zo_round(probe:GetTextWidth())
         labels[i] = probe
@@ -206,6 +211,28 @@ function Win:Initialize()
         self.control:ClearAnchors()
         self.control:SetAnchor(TOPLEFT, GuiRoot, TOPLEFT, pos.x, pos.y)
     end
+
+    -- 1.9.15 (Albert, as in the Guild Toolset): drag any edge or corner to resize. Never smaller
+    -- than the old 1420 x 784, never bigger than the screen; the size is remembered.
+    self.resize = T.Resizable(FurysCharacterTracker_Window, {
+        minW = MIN_W, minH = MIN_H,
+        get = function() return CT.sv.windowSize end,
+        save = function(w, h) CT.sv.windowSize = { w = w, h = h } end,
+        moved = Win.SavePosition,
+        onSize = function()
+            Win:ApplyWidth()
+            if not FurysCharacterTracker_Window:IsHidden() then Win:Refresh() end
+        end,
+    })
+    self.resize:Fit()
+end
+
+-- 1.9.15: the bars that were 1384 wide follow the window (18 px room each side).
+function Win:ApplyWidth()
+    local width = FurysCharacterTracker_Window:GetWidth() - 36
+    for _, name in ipairs({ "Views", "ViewsLine", "Summary", "Header", "HeaderLine", "TotalsLine", "Totals", "Footer" }) do
+        FurysCharacterTracker_Window:GetNamedChild(name):SetWidth(width)
+    end
 end
 
 function Win.SavePosition()
@@ -220,6 +247,7 @@ end
 
 function Win:Show(viewId)
     if viewId then CT.sv.lastView = viewId end
+    if FurysCharacterTracker_Window:IsHidden() and self.resize then self.resize:Fit() end
     SCENE_MANAGER:ShowTopLevel(FurysCharacterTracker_Window)
     CT.Raise(FurysCharacterTracker_Window)
     self:Refresh()
@@ -262,7 +290,7 @@ local function EnsureCells(row)
         bar:SetHidden(true)
         local label = WINDOW_MANAGER:CreateControl(base .. "Cell" .. i, row, CT_LABEL)
         label:SetDrawLayer(DL_TEXT)
-        label:SetFont("ZoFontGame")
+        label:SetFont("$(ANTIQUE_FONT)|18|soft-shadow-thin")
         label:SetVerticalAlignment(TEXT_ALIGN_CENTER)
         label:SetWrapMode(TEXT_WRAP_MODE_ELLIPSIS)
         label:SetMouseEnabled(true)
@@ -280,12 +308,15 @@ local function PaintCell(cell, column, e)
     cell.bar:SetHidden(look.pct == nil)
     if look.pct then cell.bar:SetWidth(math.max(2, zo_round(column.width * math.min(1, look.pct)))) end
     cell.label:SetText(text)
-    cell.label:SetFont(look.maxed and "ZoFontGameBold" or "ZoFontGame")
+    -- 1.9.17 (Albert: numbers on the violet tiles looked blurry): dark text on a light tile gets no
+    -- shadow. The thick shadow drew a dark halo around dark letters, which read as a blur.
+    cell.label:SetFont(look.maxed and FONT_ON_TILE or "$(ANTIQUE_FONT)|18|soft-shadow-thin")
     local rgb = (look.maxed and INK) or (look.warn and T.RGB.WARN) or (look.pick and PICK) or (look.dim and DIM) or TEXT
     cell.label:SetColor(rgb[1], rgb[2], rgb[3], 1)
 end
 
 local function LayoutCells(row, columns)
+    row:SetWidth(RowWidth())   -- 1.9.15: rows follow the window
     local x = 6
     for i, cell in ipairs(row.cells) do
         local column = columns[i]
@@ -389,11 +420,11 @@ local function SetupUnreadRow(row, data, columns)
             if i == 3 then
                 -- One wide cell from the third column to the end of the row.
                 local x = 6 + columns[1].width + GAP + columns[2].width + GAP + 4
-                cell.label:SetDimensions(ROW_WIDTH - x - 6, ROW_HEIGHT)
+                cell.label:SetDimensions(RowWidth() - x - 6, ROW_HEIGHT)
             end
             cell.label:SetHorizontalAlignment(TEXT_ALIGN_LEFT)
             cell.label:SetText(text)
-            cell.label:SetFont("ZoFontGame")
+            cell.label:SetFont("$(ANTIQUE_FONT)|18|soft-shadow-thin")
             cell.label:SetColor(DIM[1], DIM[2], DIM[3], 1)
             cell.label.furyRow = row
             SetTip(cell.label, function() return tip end)
@@ -444,7 +475,7 @@ function Win:SetupTotals(totals)
             cell.tile:SetHidden(true)
             cell.bar:SetHidden(true)
             cell.label:SetText(totals[i])
-            cell.label:SetFont("ZoFontGameBold")
+            cell.label:SetFont("$(ANTIQUE_FONT)|18|soft-shadow-thick")
             cell.label:SetColor(VIOLET[1], VIOLET[2], VIOLET[3], 1)
             cell.label:SetMouseEnabled(false)
         end
@@ -453,17 +484,94 @@ end
 
 -- Refresh -----------------------------------------------------------------------------
 
+-- 1.9.14 (Albert: "numbers are wider" in the header font): the columns share out the row's
+-- room by what they hold. Each column is measured (its widest cell, its heading with the sort
+-- arrow); a number column too narrow for its text gets the row's unused room first, then
+-- borrows from columns with room to spare, so the board keeps its width. Text columns (names)
+-- may stay cut (Albert: "focus on numbers").
+-- 1.9.15: in a window wider than the old one, the extra room is shared out over the columns
+-- in proportion to their widths.
+local function SpreadColumns(columns)
+    local extra = RowWidth() - ROW_WIDTH
+    if extra <= 0 then return columns end
+    local total = 0
+    for _, column in ipairs(columns) do total = total + column.width end
+    if total == 0 then return columns end
+    local spread = {}
+    for i, column in ipairs(columns) do
+        local copy = {}
+        for k, v in pairs(column) do copy[k] = v end
+        copy.width = column.width + zo_floor(extra * column.width / total)
+        spread[i] = copy
+    end
+    return spread
+end
+
+local function FitColumns(columns, entries)
+    local measure = Win.measure
+    if not measure then
+        measure = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_WindowMeasure", FurysCharacterTracker_Window, CT_LABEL)
+        measure:SetHidden(true)
+        Win.measure = measure
+    end
+    local function Width(font, text)
+        measure:SetFont(font)
+        text = tostring(text or ""):gsub("|c%x%x%x%x%x%x", ""):gsub("|r", "")
+        local icons = 0
+        text = text:gsub("|t(%d+):[^|]*|t", function(size) icons = icons + tonumber(size); return "" end)
+        return measure:GetStringWidth(text) + icons
+    end
+    local need, used, grows = {}, 12, {}
+    for i, column in ipairs(columns) do
+        need[i] = Width(T.FONT_HEADER, Board.Title(column)) + 26
+        grows[i] = true
+        for n, e in ipairs(entries) do
+            if n > 200 then break end
+            local cell = Board.Cell(column, e)
+            local font = cell.maxed and FONT_ON_TILE or "$(ANTIQUE_FONT)|18|soft-shadow-thin"
+            local plain = tostring(cell.text or ""):gsub("|t[^|]*|t", ""):gsub("|c%x%x%x%x%x%x", ""):gsub("|r", "")
+            if plain ~= "" and plain ~= "-" and (plain:find("%d") == nil or plain:find("%a%a") ~= nil) then grows[i] = false end
+            local width = Width(font, cell.text) + 14
+            if width > need[i] then need[i] = width end
+        end
+        used = used + column.width + (i > 1 and GAP or 0)
+    end
+    local short, spare = 0, math.max(0, RowWidth() - used)
+    for i, column in ipairs(columns) do
+        if need[i] > column.width then
+            if grows[i] then short = short + need[i] - column.width end
+        else spare = spare + column.width - need[i] end
+    end
+    if short == 0 or spare == 0 then return columns end
+    local free = math.max(0, RowWidth() - used)
+    local borrow = math.max(0, math.min(short, spare) - free)
+    local lend = spare - free
+    local fitted = {}
+    for i, column in ipairs(columns) do
+        local copy = {}
+        for k, v in pairs(column) do copy[k] = v end
+        if need[i] > column.width then
+            if grows[i] then copy.width = column.width + math.floor((need[i] - column.width) * math.min(short, spare) / short) end
+        elseif lend > 0 then
+            copy.width = column.width - math.floor((column.width - need[i]) * borrow / lend)
+        end
+        fitted[i] = copy
+    end
+    return fitted
+end
+
 function Win:Refresh()
     HideTip()
     local view = CurrentView()
     local columns = Board.Columns(view)
-    self.columns = columns
     for _, tab in ipairs(self.tabs) do
         tab.active = tab.view == view
         self:PaintTab(tab)
     end
 
     local entries, unread = Board.Rows(view)
+    columns = FitColumns(SpreadColumns(columns), entries)
+    self.columns = columns
     local sort = Board.Sort(view)
 
     -- Headers.

@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.9.18
+- **Fixed:** an error when you hovered over a text box that has a hover tip.
+- **Nothing new to turn on.** No setting changed.
+
+## 1.9.17
+- **Sharper numbers on the violet tiles:** the dark numbers on a maxed (violet) cell no longer have a shadow behind them, so they read crisp instead of blurry.
+- **Nothing new to turn on.** No setting changed.
+
+## 1.9.16
+- **Fury's Command Center, Bridge tab:** the "Coming up" list now shows the next research to finish and the next riding lesson for every character on the account, not only the one you are on. Needs Command Center 1.0.20 or newer; without the Command Center nothing changes.
+- **Nothing new to turn on.** No setting changed.
+
+## 1.9.15
+- **Resize the board:** drag any edge or corner to make the board wider or taller. It can't get smaller than before or bigger than your screen, and it remembers the size. Columns share out the extra width; a taller board shows more characters.
+- **Nothing new to turn on.** No setting changed. Until you drag a window, it opens at its old size.
+
+## 1.9.14
+- **Room for numbers:** the board's number columns take room from columns that have some to spare, so wider digits are no longer cut short. Timers: Time left is wider. Details: values are wider (the window is 24 pixels wider). Brag: the percent has more room.
+- **Search boxes:** the text you type and the grey hint in every text box use the header font too.
+- **Nothing new to turn on.** No setting changed.
+
+## 1.9.13
+- **Prose Antique everywhere:** lists, tables, numbers and every other text the addon draws now use the header font too, at the same sizes as before.
+- **Nothing new to turn on.** No setting changed.
+
+## 1.9.12
+- **A worn, in-game look, same colors:** the windows now use a worn backdrop that fades out at the window's edges in place of a frame line, in the Fury Night colors, the same look as Fury's Quality of Life 1.0.23. Settings windows built by the shared look use the game's own check box, slider and dropdown list.
+- **One font:** window titles, headings, tabs, buttons and hover tips use the header font (Prose Antique).
+- **Softer buttons:** buttons have a faint outline that brightens under the mouse.
+- **Nothing new to turn on.** No setting changed.
+
 ## 1.9.11
 Fix for the new look.
 - **Text boxes:** the game's soft frame ran into the text inside the box. Every box is now a flat dark field with a thin edge and room around the text.

@@ -1,7 +1,9 @@
 -- This addon's tiles in Fury's Command Center (an optional addon): daily crafting writs still
 -- open on your characters, and the account's daily endeavors still to do (on at install), and
 -- since 1.9.7 "Ready for you": free research slots, riding lessons, daily rewards, unspent skill
--- points and weeklies left, in one number (off until you turn it on). The Command Center
+-- points and weeklies left, in one number (off until you turn it on). 1.9.16: research and
+-- riding timers of every character for the "Coming up" list on the Command Center's Bridge tab
+-- (at the end of this file). The Command Center
 -- counts them every few seconds and shows them on its strip and on this addon's card.
 -- Without the Command Center installed, nothing here runs.
 local CT = FurysCharacterTracker
@@ -257,3 +259,53 @@ CC:RegisterTile({
         }
     end,
 })
+
+------------------------------------------------------------------------------
+-- 1.9.16: "Coming up" on the Command Center's Bridge tab: for every character on the account
+-- you are logged in on, the next research to finish in the next 7 days and the next riding
+-- lesson. One line per character and kind, so a few alts can't fill the list. Asked only while
+-- the Bridge is on screen, and worked out at most every 30 seconds. An older Command Center has
+-- no "Coming up" list, so nothing is handed over.
+------------------------------------------------------------------------------
+if CC.RegisterTimeline then
+    local WEEK = 7 * 86400
+    local EVERY = 30
+    local kept, keptAt = {}, 0
+
+    local function OpenResearch() CT.Window:Show("traits") end
+    local function OpenRiding() CT.Window:Show("collections") end
+
+    CC:RegisterTimeline({
+        id = "FurysCharacterTracker.timers",
+        addon = ADDON,
+        list = function()
+            local now = GetTimeStamp()
+            if now - keptAt < EVERY then return kept end
+            local items = {}
+            if CT.sv then
+                for _, e in ipairs(CT.Roster:List(nil, nil, CT.sv)) do
+                    local first, count = nil, 0
+                    for _, entry in ipairs(e.c.researchCrafts or {}) do
+                        for _, timer in ipairs(entry.timers or {}) do
+                            if timer.endsAt > now and timer.endsAt - now <= WEEK then
+                                count = count + 1
+                                if not first or timer.endsAt < first.endsAt then first = timer end
+                            end
+                        end
+                    end
+                    if first then
+                        local what = first.item .. ", " .. first.trait
+                        if count > 1 then what = what .. string.format(" (and %d more this week)", count - 1) end
+                        items[#items + 1] = { at = first.endsAt, text = "Research done: " .. e.name, sub = what, open = OpenResearch }
+                    end
+                    local riding = e.c.ridingReadyAt
+                    if riding and riding > now then
+                        items[#items + 1] = { at = riding, text = "Riding lesson ready: " .. e.name, open = OpenRiding }
+                    end
+                end
+            end
+            kept, keptAt = items, now
+            return items
+        end,
+    })
+end
