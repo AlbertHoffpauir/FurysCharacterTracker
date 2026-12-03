@@ -146,6 +146,7 @@ local function OnAddOnLoaded(_, addonName)
     T.Window(FurysCharacterTracker_Window, { bg = "BG" })
     T.Window(FurysCharacterTracker_Timers, { bg = "BG" })
     T.Window(FurysCharacterTracker_Text, { bg = "BG" })
+    T.SkinAll(FurysCharacterTracker_Text)   -- 1.9.10: its text box in the Fury Night look
     T.Window(FurysCharacterTracker_Details, { bg = "BG", bar = 66 })
     T.Window(FurysCharacterTracker_Brag, { bg = "BG", bar = 92, center = true, font = "$(ANTIQUE_FONT)|36|soft-shadow-thick" })
     -- 1.5.6: every close button says what it does, the same words in every Fury addon.

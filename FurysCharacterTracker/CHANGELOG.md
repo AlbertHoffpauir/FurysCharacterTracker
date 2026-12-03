@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.9.11
+Fix for the new look.
+- **Text boxes:** the game's soft frame ran into the text inside the box. Every box is now a flat dark field with a thin edge and room around the text.
+
+## 1.9.10
+A new look, same colors. Nothing new to turn on.
+- **Its own icon:** two characters, in the title bar and on the settings page.
+- **Times** follow the clock picked in Fury's Command Center settings > Dates and times (12 or 24 hour). Without the Command Center: 12-hour.
+- **Buttons** are flat Fury Night buttons that light up under the mouse, and every text box looks the same: dark, with an edge that turns violet while you type.
+- **Hover tips** are drawn in the addon's own colors, in place of the game's tooltip.
+- **Confirm pop-ups** are drawn in Fury Night colors: Enter confirms, Esc cancels.
+- **Windows fade in** when they open (0.12 seconds).
+- **Settings:** the boxes are sorted A to Z, and the page title matches the windows.
+
+## 1.9.9
+- **Less work at login.** The companion tracker and the writ tracker each read your whole list of finished quests at login. They now share one read.
+- **Less work in combat.** The gear and wallet trackers were woken by every small item change, such as armor wearing down with each hit or a charge used on a weapon, and read things again each time. They now only wake when an item is really gained, lost, moved or changed. What the board shows is the same.
+
+## 1.9.8
+- **Fury's Command Center inbox:** with the Command Center's inbox turned on (Command Center 1.0.8, starts turned off), the alerts while you play ("Research done", "Riding lesson ready") also leave a line there. Click the line to open the board.
+
+## 1.9.7
+- **New Fury's Command Center tile, Ready for you** (starts turned off; turn it on in the Command Center's settings): one number for the things waiting on this account, with the list when you hover it: characters with a free research slot, riding lessons ready, daily random rewards still waiting on the character you are on (dungeon, battleground, Tales of Tribute), characters with skill points to spend, and weeklies left (weekly endeavors, and the weekly trial and arena with no score yet). Click opens the Research tab, Shift+click the other tabs.
+
 ## 1.9.6
 - **Settings page in boxes:** each feature now sits in its own box that opens and closes (Alerts while you play, Board, Windows Tools), the same look as every Fury addon. Start here and Open the board stay at the top, More from Fury stays open at the bottom. The export and the offline viewer are inside the Windows Tools box. Nothing else changes: every setting keeps its value.
 

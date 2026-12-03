@@ -41,13 +41,11 @@ end
 local function ShowTip(text)
     if not text or text == "" then return end
     local x, y = GetUIMousePosition()
-    ClearTooltip(InformationTooltip)
-    InitializeTooltip(InformationTooltip, GuiRoot, TOPLEFT, x + 18, y + 18, TOPLEFT)
-    SetTooltipText(InformationTooltip, text)
+    T.ShowTipAt(nil, text, TOPLEFT, GuiRoot, TOPLEFT, x + 18, y + 18)   -- 1.9.10: the Fury Night tip box
 end
 
 local function HideTip()
-    ClearTooltip(InformationTooltip)
+    T.HideTip()
 end
 
 -- Gives a control a hover text: `tipFn` returns it when the mouse comes in. Other windows of the
@@ -60,10 +58,12 @@ local function SetTip(control, tipFn)
             if self.furyRow then T.RowHover(self.furyRow, true) end
             if self.furyEnter then self.furyEnter(self) end
             if self.furyTip then ShowTip(self.furyTip()) end
+            T.LightButton(self, true)
         end)
         control:SetHandler("OnMouseExit", function(self)
             if self.furyRow then T.RowHover(self.furyRow, false) end
             if self.furyExit then self.furyExit(self) end
+            T.LightButton(self, false)
             HideTip()
         end)
     end
@@ -73,7 +73,7 @@ Win.SetTip, Win.HideTip = SetTip, HideTip
 -- Setup -------------------------------------------------------------------------------
 
 local function Button(name, parent, text, width, tip, onClick)
-    local button = WINDOW_MANAGER:CreateControlFromVirtual(name, parent, "ZO_DefaultButton")
+    local button = T.SkinButton(WINDOW_MANAGER:CreateControlFromVirtual(name, parent, "ZO_DefaultButton"))
     button:SetDimensions(width, 28)
     button:SetText(text)
     button:SetHandler("OnClicked", onClick)
