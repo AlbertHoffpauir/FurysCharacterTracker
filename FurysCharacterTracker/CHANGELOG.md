@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.22
+- **Board opens faster, part 2:** every cell also made its own violet tile and progress bar the first time the board opened, though most cells never show one. They are now made only when a cell needs one. The hover handlers are shared by every cell instead of made per cell.
+- **Nothing new to turn on.** No setting changed.
+
+## 1.9.21
+- **Board opens faster:** each row made 16 cells, three controls each, the first time the board opened, even on tabs with fewer columns. Rows now make only the cells the tab uses. The click and hover text of each cell are also set once instead of at every redraw.
+- **Nothing new to turn on.** No setting changed.
+
 ## 1.9.20
 - **Brag card, full notes:** the small line under each tile (like "7 crafts at 50 + every trait") now has the whole tile width, so it no longer ends in "...". The percent moved onto the bar line, and the tiles are a little taller.
 - **Brag card, solid background:** the card now draws above the board and its middle is solid, so the board no longer shows through it in screenshots.
