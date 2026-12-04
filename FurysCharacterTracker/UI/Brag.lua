@@ -5,7 +5,10 @@ local Brag = {}
 CT.Brag = Brag
 
 local COLS, ROWS = 4, 4
-local TILE_W, TILE_H, GAP = 219, 104, 12
+-- 1.9.20: tiles 8 px taller, so the note line has the whole width and the percent sits on
+-- the bar line (Prose Antique is wider; notes like "7 crafts at 50 + every trait" were cut).
+local TILE_W, TILE_H, GAP = 219, 112, 12
+local PCT_W = 52
 
 local T = CT.Theme                    -- Fury Night colors and fonts (UI/Theme.lua)
 local VIOLET = T.RGB.VIOLET           -- the numbers and bars
@@ -46,15 +49,15 @@ function Brag:Build(classCount)
         note:SetAnchor(TOP, label, BOTTOM, 0, 0)
         local pct = Label(base .. "Pct", tile, "$(ANTIQUE_FONT)|18|soft-shadow-thick", VIOLET)
         pct:SetHorizontalAlignment(TEXT_ALIGN_RIGHT)
-        pct:SetDimensions(66, 18)
-        pct:SetAnchor(BOTTOMRIGHT, tile, BOTTOMRIGHT, -8, -12)
+        pct:SetDimensions(PCT_W, 18)
+        pct:SetAnchor(BOTTOMRIGHT, tile, BOTTOMRIGHT, -8, -1)
         local track = WINDOW_MANAGER:CreateControl(base .. "Track", tile, CT_TEXTURE)
         T.Paint(track, T.HOVER)
-        track:SetDimensions(TILE_W - 16, 4)
-        track:SetAnchor(BOTTOMLEFT, tile, BOTTOMLEFT, 8, -6)
+        track:SetDimensions(TILE_W - 22 - PCT_W, 4)
+        track:SetAnchor(BOTTOMLEFT, tile, BOTTOMLEFT, 8, -8)
         local bar = WINDOW_MANAGER:CreateControl(base .. "Bar", tile, CT_TEXTURE)
         bar:SetColor(VIOLET[1], VIOLET[2], VIOLET[3], 1)
-        bar:SetAnchor(BOTTOMLEFT, tile, BOTTOMLEFT, 8, -6)
+        bar:SetAnchor(BOTTOMLEFT, tile, BOTTOMLEFT, 8, -8)
         self.tiles[i] = { value = value, label = label, note = note, pct = pct, track = track, bar = bar }
     end
     FurysCharacterTracker_BragCoverageTitle:SetFont(T.FONT_SECTION)
@@ -92,22 +95,13 @@ function Brag:Refresh()
         tile.label:SetText(t.label)
         tile.note:SetText(t.note or "")
         local hasPct = t.pct ~= nil
-        tile.note:ClearAnchors()
-        if hasPct then
-            tile.note:SetDimensions(TILE_W - 86, 18)
-            tile.note:SetHorizontalAlignment(TEXT_ALIGN_LEFT)
-            tile.note:SetAnchor(TOPLEFT, tile.label, BOTTOMLEFT, 2, 0)
-        else
-            tile.note:SetDimensions(TILE_W - 12, 18)
-            tile.note:SetHorizontalAlignment(TEXT_ALIGN_CENTER)
-            tile.note:SetAnchor(TOP, tile.label, BOTTOM, 0, 0)
-        end
+        -- 1.9.20: the note always has the whole width, centered under the label.
         tile.pct:SetHidden(not hasPct)
         tile.track:SetHidden(not hasPct)
         tile.bar:SetHidden(not hasPct or t.pct <= 0)
         if hasPct then
             tile.pct:SetText(t.pctText)
-            tile.bar:SetDimensions(math.max(1, (TILE_W - 16) * t.pct), 4)
+            tile.bar:SetDimensions(math.max(1, (TILE_W - 22 - PCT_W) * t.pct), 4)
         end
     end
 

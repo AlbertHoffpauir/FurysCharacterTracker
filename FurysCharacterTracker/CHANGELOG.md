@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.9.20
+- **Brag card, full notes:** the small line under each tile (like "7 crafts at 50 + every trait") now has the whole tile width, so it no longer ends in "...". The percent moved onto the bar line, and the tiles are a little taller.
+- **Brag card, solid background:** the card now draws above the board and its middle is solid, so the board no longer shows through it in screenshots.
+- **Nothing new to turn on.** No setting changed.
+
+## 1.9.19
+- **Crisper text on light buttons:** the light violet buttons (Yes, Start, Send and the like) drew their dark text with a shadow under it, which made it look blurry. Their text now has no shadow, so it reads sharp. Dark buttons are unchanged.
+- **Nothing new to turn on.** No setting changed.
+
 ## 1.9.18
 - **Fixed:** an error when you hovered over a text box that has a hover tip.
 - **Nothing new to turn on.** No setting changed.

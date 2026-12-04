@@ -2,7 +2,7 @@
     <Controls>
         <!-- The brag card: one screen of best numbers, made for a screenshot. Filled in by Brag.lua. -->
         <TopLevelControl name="FurysCharacterTracker_Brag" hidden="true" mouseEnabled="true" movable="true" clampedToScreen="true">
-            <Dimensions x="960" y="726" />
+            <Dimensions x="960" y="758" />
             <Anchor point="CENTER" />
             <OnMouseDown>FurysCharacterTracker.Raise(self)</OnMouseDown>
             <OnMoveStop>FurysCharacterTracker.Brag.SavePosition()</OnMoveStop>
@@ -27,7 +27,7 @@
                     <OnClicked>FurysCharacterTracker.Brag:Hide()</OnClicked>
                 </Button>
                 <Control name="$(parent)Tiles">
-                    <Dimensions x="912" y="452" />
+                    <Dimensions x="912" y="484" />
                     <Anchor point="TOP" offsetY="104" />
                 </Control>
                 <Label name="$(parent)CoverageTitle" font="$(ANTIQUE_FONT)|18|soft-shadow-thick" color="ECEAF8" horizontalAlignment="CENTER">
