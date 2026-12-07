@@ -15,15 +15,15 @@
 [QUOTE][COLOR="#5CC2FF"][B]New:[/B][/COLOR] [URL="https://www.esoui.com/downloads/info5131.html"][B]Fury's Command Center[/B][/URL] is out (optional): a small strip of live counts from all your Fury addons (applications, bank alerts, writs, bag space and more), and one window with a card for each. In Minion, search for Fury's Command Center. Fury's Addons Menu is retired: you can uninstall it.[/QUOTE]
 [B]Your whole roster at a glance.[/B] Skill and class lines, crafting, research, daily writs, skill points still to earn, wallet, worn gear, companions and progress over time, read straight from the game for every character you have. The Daily and Weekly tabs tell you who still has something to do. Put your best numbers on a brag card, paste a tab into Discord, and take it all to Excel.
 [QUOTE][SIZE="3"][COLOR="#5CC2FF"][B]New here? Start here[/B][/COLOR][/SIZE]
-Log in on each character once. After that the board keeps itself up to date while you play, and the [B]Start here[/B] page explains everything on it in one screen: the colors, the tabs, the alert switches. The [B]Daily[/B] tab then shows what every character can still do today, and the [B]Weekly[/B] tab your score and place on the weekly leaderboards.[/QUOTE]
+Log in on each character once. After that the board keeps itself up to date while you play. [B]Start here[/B] on the board walks you through the first setup, one step at a time, and its last step has a one-page guide to the colors and the tabs. The [B]Daily[/B] tab then shows what every character can still do today, and the [B]Weekly[/B] tab your score and place on the weekly leaderboards.[/QUOTE]
 [LIST]
-[*][COLOR="#A08CFF"][B]Everything starts turned off.[/B][/COLOR]  The chat alerts, the login summary and opening the board at login are all off until you turn them on, with one click on the Start here page or in the settings. Updating keeps your settings as they were.
+[*][COLOR="#A08CFF"][B]Everything starts turned off.[/B][/COLOR]  The chat alerts, the login summary and opening the board at login are all off until you turn them on, in the Start here guide or in the settings. Updating keeps your settings as they were.
 [*][COLOR="#A08CFF"][B]Read only.[/B][/COLOR]  It reads what the game shows and never changes a character. Roles, gear picks and notes are your own; Wearing shows what a character had on when it was last read.
 [*][COLOR="#A08CFF"][B]Light.[/B][/COLOR]  After the first read it reads only what changed, never during combat, and a burst of changes counts as one.
 [*][COLOR="#A08CFF"][B]Any client language.[/B][/COLOR]  Skill lines, crafting writs and companion quests are matched by the game's language-neutral IDs.
 [/LIST]
 [B]Requires:[/B] [URL="https://www.esoui.com/downloads/info7-LibAddonMenu.html"]LibAddonMenu-2.0[/URL] (version 43 or newer). It is a separate download: get it from the link, or search for it in Minion (Minion 3 does not install libraries for you). Without it, this addon will not load.
-[B]Also requires:[/B] [URL="https://www.esoui.com/downloads/info5161-LibFury.html"]LibFury[/URL] (1.0.1 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
+[B]Also requires:[/B] [URL="https://www.esoui.com/downloads/info5161-LibFury.html"]LibFury[/URL] (1.0.5 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
 
 [B]Optional:[/B] [URL="https://www.esoui.com/downloads/info5131.html"]Fury's Command Center[/URL] shows this addon's counts on its strip and a card in its window: writs open today and daily endeavors left (on at install), and Ready for you (turn it on in the Command Center's settings): characters with a free research slot, riding lessons ready, daily rewards waiting on the character you are on, characters with skill points to spend, and weeklies left, one number with the list when you hover it. With the Command Center's inbox turned on, the research and riding alerts while you play also leave a line there.
 
@@ -44,7 +44,7 @@ Log in on each character once. After that the board keeps itself up to date whil
 [*]Install [B]LibAddonMenu-2.0[/B] and [B]LibFury[/B] (see Requires above).
 [*]Log in on each character once with the addon on. A few seconds is enough: it is read right after login, and again by itself whenever you make progress.
 [*]Type [FONT="Courier New"][B]/fct[/B][/FONT] (or bind a key under Controls > Keybindings > Fury's Character Tracker) to open the board. Characters not read yet are the dim rows at the bottom.
-[*]Click [B]Start here[/B] on the board (or [FONT="Courier New"][B]/fct start[/B][/FONT]) for one page on how it all works. It opens by itself the first time, and the alert switches are on it.
+[*]Click [B]Start here[/B] on the board (or [FONT="Courier New"][B]/fct start[/B][/FONT]) for a short guide through the first setup, with the real switches in it. It opens by itself the first time. Its last step has [B]How the board works[/B], one page on reading the board (also [FONT="Courier New"][B]/fct guide[/B][/FONT]).
 [/LIST]
 
 [SIZE="4"][FONT="Georgia"][COLOR="#5CC2FF"][B]The board[/B][/COLOR][/FONT][/SIZE]
@@ -84,7 +84,7 @@ Log in on each character once. After that the board keeps itself up to date whil
 [/LIST]
 [COLOR="#A08CFF"][B]Alerts[/B][/COLOR]
 [LIST]
-[*]A chat line when research finishes or a riding lesson is ready on any character, even ones on other accounts, and a one-line summary at login. They start turned off: switch each one on the Start here page or in the settings, or use [FONT="Courier New"][B]/fct alerts on[/B][/FONT] | [FONT="Courier New"][B]off[/B][/FONT].
+[*]A chat line when research finishes or a riding lesson is ready on any character, even ones on other accounts, and a one-line summary at login. They start turned off: switch each one in the Start here guide or in the settings, or use [FONT="Courier New"][B]/fct alerts on[/B][/FONT] | [FONT="Courier New"][B]off[/B][/FONT].
 [/LIST]
 [COLOR="#A08CFF"][B]Other accounts and megaservers[/B][/COLOR]
 [LIST]
@@ -144,7 +144,8 @@ The scripts are plain text (batch, PowerShell) you can open in Notepad. Full sou
 [B]Keys:[/B] Controls > Keybindings > Fury's Character Tracker has the board, the brag card and the research timers.
 [LIST]
 [*][FONT="Courier New"][B]/fct[/B][/FONT] open the board
-[*][FONT="Courier New"][B]/fct start[/B][/FONT] the Start here page
+[*][FONT="Courier New"][B]/fct start[/B][/FONT] the Start here guide (first setup, one step at a time)
+[*][FONT="Courier New"][B]/fct guide[/B][/FONT] how the board works, in one page
 [*][FONT="Courier New"][B]/fct brag[/B][/FONT] the brag card
 [*][FONT="Courier New"][B]/fct timers[/B][/FONT] the research timers window
 [*][FONT="Courier New"][B]/fct research[/B][/FONT] research slots and timers on every character, in chat
