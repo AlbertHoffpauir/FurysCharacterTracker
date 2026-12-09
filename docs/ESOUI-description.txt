@@ -14,16 +14,25 @@
 
 [QUOTE][COLOR="#5CC2FF"][B]New:[/B][/COLOR] [URL="https://www.esoui.com/downloads/info5131.html"][B]Fury's Command Center[/B][/URL] is out (optional): a small strip of live counts from all your Fury addons (applications, bank alerts, writs, bag space and more), and one window with a card for each. In Minion, search for Fury's Command Center. Fury's Addons Menu is retired: you can uninstall it.[/QUOTE]
 [B]Your whole roster at a glance.[/B] Skill and class lines, crafting, research, daily writs, skill points still to earn, wallet, worn gear, companions and progress over time, read straight from the game for every character you have. The Daily and Weekly tabs tell you who still has something to do. Put your best numbers on a brag card, paste a tab into Discord, and take it all to Excel.
-[QUOTE][SIZE="3"][COLOR="#5CC2FF"][B]New here? Start here[/B][/COLOR][/SIZE]
-Log in on each character once. After that the board keeps itself up to date while you play. [B]Start here[/B] on the board walks you through the first setup, one step at a time, and its last step has a one-page guide to the colors and the tabs. The [B]Daily[/B] tab then shows what every character can still do today, and the [B]Weekly[/B] tab your score and place on the weekly leaderboards.[/QUOTE]
+[QUOTE][SIZE="3"][COLOR="#5CC2FF"][B]Guided setup: Start here[/B][/COLOR][/SIZE]
+You don't need to read this whole page to get going. On a new install, the Start here guide opens with the board the first time and takes you through setup in 5 short steps, one at a time. You can go Back, Next or Skip at any point.
+[LIST]
+[*]The switches in the guide are the real ones. What you set there is set.
+[*]Nothing turns on by itself. The research and riding alerts and the login summary are tagged (suggested) as a good first try, but each one is your own click.
+[*]The steps: alerts while you play, what happens when you log in, how to read the board, and the optional Windows tools (offline viewer, export to Excel).
+[*]The last step lists what you turned on, and has [B]How the board works[/B], one page on the colors and the tabs.
+[*]Already using it? Click [B]Start here[/B] on the board, or type [FONT="Courier New"][B]/fct start[/B][/FONT].
+[/LIST][/QUOTE]
 [LIST]
 [*][COLOR="#A08CFF"][B]Everything starts turned off.[/B][/COLOR]  The chat alerts, the login summary and opening the board at login are all off until you turn them on, in the Start here guide or in the settings. Updating keeps your settings as they were.
 [*][COLOR="#A08CFF"][B]Read only.[/B][/COLOR]  It reads what the game shows and never changes a character. Roles, gear picks and notes are your own; Wearing shows what a character had on when it was last read.
 [*][COLOR="#A08CFF"][B]Light.[/B][/COLOR]  After the first read it reads only what changed, never during combat, and a burst of changes counts as one.
 [*][COLOR="#A08CFF"][B]Any client language.[/B][/COLOR]  Skill lines, crafting writs and companion quests are matched by the game's language-neutral IDs.
 [/LIST]
+[B]Keyboard and mouse:[/B] made for the keyboard and mouse interface. It is not built or tested for gamepad mode.
+
 [B]Requires:[/B] [URL="https://www.esoui.com/downloads/info7-LibAddonMenu.html"]LibAddonMenu-2.0[/URL] (version 43 or newer). It is a separate download: get it from the link, or search for it in Minion (Minion 3 does not install libraries for you). Without it, this addon will not load.
-[B]Also requires:[/B] [URL="https://www.esoui.com/downloads/info5161-LibFury.html"]LibFury[/URL] (1.0.5 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
+[B]Also requires:[/B] [URL="https://www.esoui.com/downloads/info5161-LibFury.html"]LibFury[/URL] (2026.12.08.01 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
 
 [B]Optional:[/B] [URL="https://www.esoui.com/downloads/info5131.html"]Fury's Command Center[/URL] shows this addon's counts on its strip and a card in its window: writs open today and daily endeavors left (on at install), and Ready for you (turn it on in the Command Center's settings): characters with a free research slot, riding lessons ready, daily rewards waiting on the character you are on, characters with skill points to spend, and weeklies left, one number with the list when you hover it. With the Command Center's inbox turned on, the research and riding alerts while you play also leave a line there.
 
