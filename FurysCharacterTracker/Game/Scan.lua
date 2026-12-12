@@ -38,10 +38,13 @@ function Scan:Queue(partId, soon)
 end
 
 function Scan:Start()
+    -- 2026.12.11.03: a character turned off in Settings > Characters to track is not read at all,
+    -- and a part no tab on the board needs (Settings > Tabs to track) registers nothing.
+    if not CT.Roster:Tracked(GetCurrentCharacterId(), Scan.CurrentName()) then return end
     -- Wait a few seconds after login: the game builds its skill data at the same moment.
     self:Queue()
     for _, tracker in ipairs(CT.Trackers.list) do
-        if tracker.read then
+        if tracker.read and CT.Trackers.Reading(tracker.id) then
             local function queue(soon) self:Queue(tracker.id, soon == true) end
             for index, event in ipairs(tracker.events or {}) do
                 EVENT_MANAGER:RegisterForEvent(CT.name .. "Scan_" .. tracker.id .. index, event, queue)
@@ -61,18 +64,20 @@ end
 -- with nothing saved yet is always read in full.
 function Scan:Run(parts)
     local sv, id = CT.sv, GetCurrentCharacterId()
+    if not CT.Roster:Tracked(id, Scan.CurrentName()) then return false end
     local c = sv.characters[id]
     if not c or c.source ~= "live" then
         c, parts = { source = "live" }, nil
     end
     sv.account = sv.account or {}
     for _, tracker in ipairs(CT.Trackers.list) do
-        if tracker.read and (not parts or parts[tracker.id]) then tracker.read(c, sv.account) end
+        if tracker.read and CT.Trackers.Reading(tracker.id) and (not parts or parts[tracker.id]) then tracker.read(c, sv.account) end
     end
     c.lastScan = GetTimeStamp()
     if not parts then c.v = CT.READ_VERSION end
     CT.Roster:Store(id, c)
     CT.Refresh()
+    return true
 end
 
 -- /fct ids: prints the language-neutral IDs of every tracked skill line and companion intro quest

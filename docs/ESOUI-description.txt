@@ -32,7 +32,7 @@ You don't need to read this whole page to get going. On a new install, the Start
 [B]Keyboard and mouse:[/B] made for the keyboard and mouse interface. It is not built or tested for gamepad mode.
 
 [B]Requires:[/B] [URL="https://www.esoui.com/downloads/info7-LibAddonMenu.html"]LibAddonMenu-2.0[/URL] (version 43 or newer). It is a separate download: get it from the link, or search for it in Minion (Minion 3 does not install libraries for you). Without it, this addon will not load.
-[B]Also requires:[/B] [URL="https://www.esoui.com/downloads/info5161-LibFury.html"]LibFury[/URL] (2026.12.08.01 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
+[B]Also requires:[/B] [URL="https://www.esoui.com/downloads/info5161-LibFury.html"]LibFury[/URL] (2026.12.11.02 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
 
 [B]Optional:[/B] [URL="https://www.esoui.com/downloads/info5131.html"]Fury's Command Center[/URL] shows this addon's counts on its strip and a card in its window: writs open today and daily endeavors left (on at install), and Ready for you (turn it on in the Command Center's settings): characters with a free research slot, riding lessons ready, daily rewards waiting on the character you are on, characters with skill points to spend, and weeklies left, one number with the list when you hover it. With the Command Center's inbox turned on, the research and riding alerts while you play also leave a line there.
 
@@ -149,7 +149,7 @@ The scripts are plain text (batch, PowerShell) you can open in Notepad. Full sou
 [/LIST]
 
 [SIZE="4"][FONT="Georgia"][COLOR="#5CC2FF"][B]Settings, commands and keys[/B][/COLOR][/FONT][/SIZE]
-[B]Settings:[/B] the gear at the top of the board, Settings > Addons > Fury's Character Tracker, or [FONT="Courier New"][B]/fct settings[/B][/FONT]. The alert switches, the login summary, opening the board at login, window positions, removed characters, the Windows Tools and the Excel export.
+[B]Settings:[/B] the gear at the top of the board, Settings > Addons > Fury's Character Tracker, or [FONT="Courier New"][B]/fct settings[/B][/FONT]. The alert switches, the login summary, opening the board at login, window positions, the Windows Tools and the Excel export. [B]Tabs to track[/B] and [B]Characters to track[/B] pick the tabs and characters you want: what you turn off is not read at all.
 [B]Keys:[/B] Controls > Keybindings > Fury's Character Tracker has the board, the brag card and the research timers.
 [LIST]
 [*][FONT="Courier New"][B]/fct[/B][/FONT] open the board

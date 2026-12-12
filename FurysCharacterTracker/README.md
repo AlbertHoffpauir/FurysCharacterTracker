@@ -20,7 +20,7 @@ the game. A brag card, copy for Discord, export to Excel.
 
 **Requires:** LibAddonMenu-2.0 (version 43 or newer). It is a separate download: search for it in Minion (Minion 3 does not install libraries for you) or get it from ESOUI. Without it, this addon will not load.
 
-**Also requires:** [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.08.01 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
+**Also requires:** [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.11.02 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
 
 **Optional:** [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) shows this addon's counts on its strip and a card in its window: writs open today and daily endeavors left (on at install), and Ready for you (turn it on in the Command Center's settings): characters with a free research slot, riding lessons ready, daily rewards waiting on the character you are on, characters with skill points to spend, and weeklies left, one number with the list when you hover it. With the Command Center's inbox turned on, the research and riding alerts while you play also leave a line there.
 
@@ -91,7 +91,7 @@ the settings. Updating from an older version keeps your settings as they were.
 - **Copy for Discord**: the tab you are looking at as text. It opens selected: press Ctrl+C, then paste.
   One character: right-click its row.
 - **Export to Excel** (`/fct export`): see Windows Tools below.
-- **Read this character** (`/fct scan`) and **Show removed**.
+- **Read this character** (`/fct scan`). To put back characters you removed: Character Tracker settings > Characters to track.
 
 ## Other accounts and megaservers
 
@@ -151,8 +151,13 @@ alerts together.
 ## Settings
 
 The gear at the top of the board, Settings > Addons > Fury's Character Tracker, or `/fct settings`: the
-alert switches, the login summary, open the board at login, reset window positions, show removed
-characters, the Windows Tools and the export. Each feature sits in its own box: click a box to open it.
+alert switches, the login summary, open the board at login, reset window positions, the Windows Tools and the export. Each feature sits in its own box: click a box to open it.
+
+**Tabs to track:** pick the tabs you use. A tab turned off leaves the board, and after a reload what
+only it reads is not read at all (no game events, no timers). Every tab starts on.
+
+**Characters to track:** pick the characters on the board. One turned off is not read when you log in
+on it. Right-click > Remove on the board does the same. Every character starts on.
 
 ## Windows Tools (optional, separate download)
 

@@ -68,11 +68,21 @@ function U.Print(fmt, ...)
     CT.Theme.Chat(text)
 end
 
+-- 2026.12.11: a chat line the Chat messages setting can quiet. feature = the settings box
+-- ("alerts") or nil for the addon's own level; kind "imp" (important) or "minor".
+function U.Tell(feature, kind, fmt, ...)
+    local text = select("#", ...) > 0 and string.format(fmt, ...) or fmt
+    CT.Theme.Chat(text, feature, kind)
+end
+
 -- /fct --------------------------------------------------------------------------------------------
 
 local function ReadNow()
-    CT.Scan:Run()
-    U.Print("Updated %s.", CT.Scan.CurrentName())
+    if CT.Scan:Run() then
+        U.Print("Updated %s.", CT.Scan.CurrentName())
+    else
+        U.Print("%s is turned off in Character Tracker settings > Characters to track.", CT.Scan.CurrentName())
+    end
 end
 CT.ReadNow = ReadNow
 
@@ -190,6 +200,7 @@ local function OnPlayerActivated()
     if CT.sv.loginNotice ~= false then CT.Alerts:LoginNotice() end
     CT.Alerts:Start()
     if CT.sv.openAtLogin then CT.Window:Show() end
+    zo_callLater(function() CT.Window:Warm() end, 30000)   -- 2026.12.11.08: board cells ready before the first open
     if CT.sv.exportPending then
         CT.sv.exportPending = false
         U.Print(X.EXPORT_SAVED, U.Count(#CT.sv.exportRows - 1, "character"))
