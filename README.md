@@ -4,7 +4,7 @@
 
 > **New:** [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) is out (optional): a small strip of live counts from all your Fury addons (applications, bank alerts, writs, bag space and more), and one window with a card for each. In Minion, search for Fury's Command Center. Fury's Addons Menu is retired: you can uninstall it.
 
-An Elder Scrolls Online addon: every character on your account, on one board. Skill and class lines, crafting, research, daily writs, weekly leaderboards, skill points still to earn, wallet, worn gear, companions and progress over time, read from the game. A brag card, copy for Discord, export to Excel. Everything that can be turned off starts turned off.
+An Elder Scrolls Online addon: every character on all your accounts, in one place. Skill and class lines, crafting, research, daily writs, weekly leaderboards, skill points still to earn, wallet, worn gear, companions and progress over time, read from the game. A brag card, copy for Discord, export to Excel. Everything that can be turned off starts turned off.
 
 ## Downloads
 
