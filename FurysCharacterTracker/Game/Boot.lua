@@ -127,6 +127,8 @@ end
 
 -- Startup -------------------------------------------------------------------------------------
 
+local OnPlayerActivated   -- below; registered from OnAddOnLoaded
+
 local function OnAddOnLoaded(_, addonName)
     if addonName ~= CT.name then return end
     EVENT_MANAGER:UnregisterForEvent(CT.name, EVENT_ADD_ON_LOADED)
@@ -190,9 +192,10 @@ local function OnAddOnLoaded(_, addonName)
     end)
     CT.Settings:Build()
     CT.Theme.Slash(Slash, "/furyct", "/fct")   -- 2026.12.08.01: /fct only when it is free
+    EVENT_MANAGER:RegisterForEvent(CT.name, EVENT_PLAYER_ACTIVATED, OnPlayerActivated)
 end
 
-local function OnPlayerActivated()
+function OnPlayerActivated()
     -- Every zone change fires this; one full read per login or /reloadui is plenty,
     -- the game events each tracked thing listens for catch progress made after that.
     EVENT_MANAGER:UnregisterForEvent(CT.name, EVENT_PLAYER_ACTIVATED)
@@ -208,4 +211,3 @@ local function OnPlayerActivated()
 end
 
 EVENT_MANAGER:RegisterForEvent(CT.name, EVENT_ADD_ON_LOADED, OnAddOnLoaded)
-EVENT_MANAGER:RegisterForEvent(CT.name, EVENT_PLAYER_ACTIVATED, OnPlayerActivated)

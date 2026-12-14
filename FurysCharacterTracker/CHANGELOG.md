@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.13.01
+- **Review fixes (ESOUI addon check):** the addon icon is now a compressed texture (4 KB instead of 16 KB; it looks the same). The login read now starts from the addon's own load step instead of from the moment its file is read. Nothing changes in what the addon does.
+- **Needs LibFury 2026.12.12.08** (the current one). In Minion, update LibFury too.
+
 ## 2026.12.11.08
 - Faster first open of the board: 30 seconds after you log in, with the board closed and out of combat, its rows are made a few at a time in the background, so the first open only fills them in. Only once you have opened the board before.
 
