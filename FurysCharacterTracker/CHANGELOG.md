@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.13.02
+- **Now requires LibAsync:** a small library by votan, Sharlikran and Dack that many addons already use, so you may have it. In Minion, search for LibAsync (Minion 3 does not install libraries for you). Without it, this addon will not load.
+- **The read after login is spread out:** the addon used to read everything it tracks about your character in one frame, a few seconds after login. It now reads one tracked thing per step through LibAsync, which runs as many steps each frame as your computer has time for. The same goes for the read after you make progress. The board is redrawn once, when the read is done. A fight in the middle makes it wait. /fct scan, logging out and loading screens still finish the read in one go, so nothing is lost.
+- **Getting the board ready after login** (its rows are made in the background 30 seconds in) runs through LibAsync as well: as many rows each frame as your computer has time for, instead of one row per frame. Opening the board stops it at once.
+- If one of these background steps ever fails, it stops and the game shows the error once.
+
 ## 2026.12.13.01
 - **Review fixes (ESOUI addon check):** the addon icon is now a compressed texture (4 KB instead of 16 KB; it looks the same). The login read now starts from the addon's own load step instead of from the moment its file is read. Nothing changes in what the addon does.
 - **Needs LibFury 2026.12.12.08** (the current one). In Minion, update LibFury too.

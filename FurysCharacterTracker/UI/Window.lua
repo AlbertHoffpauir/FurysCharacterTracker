@@ -273,6 +273,7 @@ end
 function Win:Show(viewId)
     if viewId then CT.sv.lastView = viewId end
     CT.sv.boardOpened = true   -- 2026.12.11.08: the board is made ready after login from now on
+    self:StopWarm()
     if FurysCharacterTracker_Window:IsHidden() and self.resize then self.resize:Fit() end
     SCENE_MANAGER:ShowTopLevel(FurysCharacterTracker_Window)
     CT.Raise(FurysCharacterTracker_Window)
@@ -595,7 +596,19 @@ end
 -- 30 s after login, with the board closed and out of combat, the rows that fit in the window
 -- and their cells are made one row per frame, so the first open only fills them in. Only for
 -- players who have opened the board before. Opening the board stops it at once.
+-- 2026.12.13.02: the rows are made by a LibAsync task, one row per step, as many steps in a
+-- frame as this computer has time for (before: one row per frame on every computer).
 local WARM = CT.name .. "Warm"
+local warmTask = LibAsync:Create(WARM)
+local warmKeys, warmPool
+
+function Win:StopWarm()
+    if not warmKeys then return end
+    warmTask:Cancel()
+    for _, key in ipairs(warmKeys) do warmPool:ReleaseObject(key) end
+    warmKeys, warmPool = nil, nil
+end
+
 function Win:Warm()
     if self.warmed or not CT.sv.boardOpened or not self.control:IsHidden() then return end
     self.warmed = true
@@ -607,19 +620,26 @@ function Win:Warm()
     local rows = zo_min(#entries + #unread, fit)
     local pool = ZO_ScrollList_GetDataTypeTable(self.list, ROW_TYPE).pool
     local keys = {}
+    warmKeys, warmPool = keys, pool
     EnsureCells(FurysCharacterTracker_WindowTotals, count)
-    EVENT_MANAGER:RegisterForUpdate(WARM, 0, function()
+    local function Step(task)
+        if warmKeys ~= keys then return false end   -- the board was opened: StopWarm gave the rows back
         if #keys >= rows or not self.control:IsHidden() then
-            EVENT_MANAGER:UnregisterForUpdate(WARM)
             for _, key in ipairs(keys) do pool:ReleaseObject(key) end
-            return
+            warmKeys, warmPool = nil, nil
+            return false
         end
-        if IsUnitInCombat("player") then return end
+        if IsUnitInCombat("player") then
+            task:Delay(1000, Step)
+            return false
+        end
         local row, key = pool:AcquireObject()
         keys[#keys + 1] = key
         EnsureCells(row, count)
         for _, cell in ipairs(row.cells) do HookCell(cell) end
-    end)
+        return true
+    end
+    warmTask:Call(Step)
 end
 
 -- Refresh -----------------------------------------------------------------------------

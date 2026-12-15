@@ -22,6 +22,8 @@ the game. A brag card, copy for Discord, export to Excel.
 
 **Also requires:** [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.12.08 or newer), the shared library of all Fury addons: their look, pop-ups and settings pages. In Minion, search for LibFury (Minion 3 does not install libraries for you). Without it, this addon will not load.
 
+**Also requires:** [LibAsync](https://www.esoui.com/downloads/info2125-LibAsync.html) (3.1.6 or newer), a library by votan, Sharlikran and Dack. It spreads the addon's background work over frames, as much each frame as your computer has time for. In Minion, search for LibAsync (Minion 3 does not install libraries for you). Without it, this addon will not load.
+
 **Optional:** [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) shows this addon's counts on its strip and a card in its window: writs open today and daily endeavors left (on at install), and Ready for you (turn it on in the Command Center's settings): characters with a free research slot, riding lessons ready, daily rewards waiting on the character you are on, characters with skill points to spend, and weeklies left, one number with the list when you hover it. With the Command Center's inbox turned on, the research and riding alerts while you play also leave a line there.
 
 ## Start here
