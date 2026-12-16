@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.15.01
+- **Review fixes (ESOUI addon check):** small code tidy-ups the ESOUI checker asks for (no needless fallbacks after game calls, no checks for game parts that always exist, slash commands and long table fields set up the standard way). Nothing changes in what the addon does.
+
 ## 2026.12.13.02
 - **Now requires LibAsync:** a small library by votan, Sharlikran and Dack that many addons already use, so you may have it. In Minion, search for LibAsync (Minion 3 does not install libraries for you). Without it, this addon will not load.
 - **The read after login is spread out:** the addon used to read everything it tracks about your character in one frame, a few seconds after login. It now reads one tracked thing per step through LibAsync, which runs as many steps each frame as your computer has time for. The same goes for the read after you make progress. The board is redrawn once, when the read is done. A fight in the middle makes it wait. /fct scan, logging out and loading screens still finish the read in one go, so nothing is lost.
