@@ -3,9 +3,9 @@ local CT = FurysCharacterTracker
 local U = CT.Util
 local X = CT.TEXT
 
-ZO_CreateStringId("SI_BINDING_NAME_FURYCT_WINDOW", "Open/close the board")
-ZO_CreateStringId("SI_BINDING_NAME_FURYCT_BRAG", "Open/close the brag card")
-ZO_CreateStringId("SI_BINDING_NAME_FURYCT_TIMERS", "Open/close research timers")
+ZO_CreateStringId("SI_BINDING_NAME_FURYCT_WINDOW", "Character Tracker - Open/close the board")
+ZO_CreateStringId("SI_BINDING_NAME_FURYCT_BRAG", "Character Tracker - Open/close the brag card")
+ZO_CreateStringId("SI_BINDING_NAME_FURYCT_TIMERS", "Character Tracker - Open/close research timers")
 
 -- Windows -----------------------------------------------------------------------------------
 

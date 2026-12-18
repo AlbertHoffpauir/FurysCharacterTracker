@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.17.01
+- **Keys in Controls:** this addon's keys now sit under one **Fury's Addons** header in Controls > Keybindings, together with the other Fury addons' keys, each named with its addon first (for example "Character Tracker - ..."). Keys you already set stay set.
+
 ## 2026.12.15.01
 - **Review fixes (ESOUI addon check):** small code tidy-ups the ESOUI checker asks for (no needless fallbacks after game calls, no checks for game parts that always exist, slash commands and long table fields set up the standard way). Nothing changes in what the addon does.
 
