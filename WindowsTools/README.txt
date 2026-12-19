@@ -25,6 +25,8 @@ OfflineViewer.ps1         Reads the saved data (both megaserver folders, if you 
 Viewer\viewer.html        The page: the same board as in game, with every tab, the account picker,
                           Start here, research timers, the brag card, character details,
                           Copy for Discord and Save for Excel. No game needed.
+                          It uses the look you picked in the addon's Theme box (Fury's theme or
+                          ESO theme).
 
 The viewer shows exactly what the addon shows, because it runs the addon's own files. The page holds
 a copy of the addon's board files and a small Lua engine (Fengari) to run them in your browser. When

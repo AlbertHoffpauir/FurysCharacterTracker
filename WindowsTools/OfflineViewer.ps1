@@ -45,6 +45,21 @@ $json = ('[' + ($files -join ',') + ']').Replace('</', '<\/')
 
 $html = [IO.File]::ReadAllText($template, $utf8)
 $html = $html.Replace('"__FCT_FILES__"', $json)
+
+# 2026.12.19: the page follows the addon's Theme box (Fury's theme or ESO theme). The choice is kept in
+# LibFury's saved data next to the addon's: "All my addons" first, then Character Tracker's own pick.
+$theme = 'fury'
+$libSaved = Join-Path (Split-Path -Parent $found[0]) 'LibFury.lua'
+if (Test-Path -LiteralPath $libSaved) {
+    $lib  = [IO.File]::ReadAllText($libSaved, $utf8)
+    $look = [regex]::Match($lib, '\["look"\]\s*=\s*\{(?<body>(?:[^{}]|\{[^{}]*\})*)\}')
+    if ($look.Success) {
+        if ($look.Groups['body'].Value -match '\["all"\]\s*=\s*"eso"') { $theme = 'eso' }
+        $own = [regex]::Match($look.Groups['body'].Value, '\["Fury''s Character Tracker"\]\s*=\s*"(?<t>fury|eso)"')
+        if ($own.Success) { $theme = $own.Groups['t'].Value }
+    }
+}
+if ($theme -eq 'eso') { $html = $html.Replace('<body>', '<body class="eso">') }
 [IO.File]::WriteAllText($OutFile, $html, $utf8)
 
 Write-Host "Wrote $OutFile"

@@ -9,6 +9,10 @@
           --sub: #b4b0d8; --dim: #8a86b0; --blue: #5cc2ff; --amber: #ffc857; --glow: #1e1a44; --stripe: #16142c; --hover: #211d46;
           --title-font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;   /* fonts already on the PC: the page never goes online */
           --body-font: "Univers LT Std", "Roboto Condensed", "Segoe UI", Arial, sans-serif; }
+  /* 2026.12.19: the ESO theme (the addon's Theme box): the game's own colors and fonts. OfflineViewer.ps1 sets class="eso". */
+  body.eso { --void: #000000; --bg: #0a0a08; --edge: #5b5545; --violet: #ffffff; --ink: #000000; --text: #c5c29e;
+             --sub: #a9a68a; --dim: #7d7a68; --blue: #ffffff; --amber: #e6c35c; --glow: #1a1814; --stripe: #17160f; --hover: #2a2820;
+             --title-font: var(--body-font); }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; }
   body { background: var(--void); color: var(--text); font-family: var(--body-font); font-size: 16px; }
