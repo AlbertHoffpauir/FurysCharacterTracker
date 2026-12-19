@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.19.01
+- **Ready for other languages: German, French, Spanish, Russian, Japanese and Chinese.** The addon shows its texts in the language your game client uses. Every text moved into lang/en.lua, with one file per language next to it. English is unchanged.
+- Saved data and the Excel export keep their English words (roles, gear picks, skill line names, column headers): they are keys. The board, the details window, the brag card and Copy for Discord show them in your language.
+- Needs a full game restart (not just /reloadui) the first time, because new files were added. Needs LibFury 2026.12.19.04 or newer.
+
 ## 2026.12.18.01
 - **Start here guide rewritten.** Plain words, one idea per step, 10 steps: how to open and read the board, each tab, alerts, login notice, research timers and brag card, what to track, and the Windows tools. Try-it buttons open the board, timers and brag card.
 - **Keys:** texts now point to Controls > Fury's Addons.

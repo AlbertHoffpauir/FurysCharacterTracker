@@ -111,7 +111,7 @@ function Brag:Refresh()
         if class then
             local parts = {}
             for r, role in ipairs(class.roles) do
-                parts[r] = (role.on and "|cA08CFF" or "|c8A86B0") .. role.key .. "|r"
+                parts[r] = (role.on and "|cA08CFF" or "|c8A86B0") .. CT.Roster.PickText(role.key) .. "|r"
             end
             slot.name:SetText(class.name)
             slot.roles:SetText(table.concat(parts, "  "))
