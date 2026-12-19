@@ -160,7 +160,7 @@ function Settings:Build()
     local panel = {
         type = "panel",
         name = "Fury's Character Tracker",
-        displayName = "|cA08CFFFury's Character Tracker|r",
+        displayName = "|c" .. CT.Theme.HEX.VIOLET .. "Fury's Character Tracker|r",
         author = "Furyous",
         version = CT.version,
         website = "https://www.esoui.com/downloads/info5078.html",
@@ -230,6 +230,7 @@ function Settings:Build()
             text = GetString(FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2) }
     end
     for _, o in ipairs(CT.Theme.ChatOptions()) do options[#options + 1] = o end   -- 2026.12.11: Chat messages
+    for _, o in ipairs(CT.Theme.ThemeOptions()) do options[#options + 1] = o end   -- 2026.12.19: Theme (Fury's theme / ESO theme)
     options = Boxes(options)   -- 1.9.6: each feature in its own box
     CT.Theme.MoreOptions(options)   -- 1.5.7: the other Fury addons, at the very end (open)
     self.panel = LAM:RegisterAddonPanel("FurysCharacterTracker_Settings", panel)

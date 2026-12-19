@@ -157,7 +157,7 @@ local function OnAddOnLoaded(_, addonName)
     T.Window(FurysCharacterTracker_Text, { bg = "BG" })
     T.SkinAll(FurysCharacterTracker_Text)   -- 1.9.10: its text box in the Fury Night look
     T.Window(FurysCharacterTracker_Details, { bg = "BG", bar = 66 })
-    T.Window(FurysCharacterTracker_Brag, { bg = "BG", bar = 92, center = true, font = "$(ANTIQUE_FONT)|36|soft-shadow-thick" })
+    T.Window(FurysCharacterTracker_Brag, { bg = "BG", bar = 92, center = true, font = T.Font("$(ANTIQUE_FONT)|36|soft-shadow-thick") })
     -- 1.9.20 (Albert: the board showed through the card in his screenshot): the brag card is made
     -- for screenshots, so its middle is solid. The edges still fade like every Fury window.
     -- Its whole card also draws above the board: a window's text draws over another window's

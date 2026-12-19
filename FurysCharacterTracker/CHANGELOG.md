@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.19.02
+- **New: Theme box.** Pick "Fury's theme" or the "ESO theme" (the game's own look) for all Fury addons at once, or for Character Tracker alone. Its board, timers, details, brag card and chat lines follow it after a reload of the UI. Needs LibFury 2026.12.19.05.
+
 ## 2026.12.19.01
 - **Ready for other languages: German, French, Spanish, Russian, Japanese and Chinese.** The addon shows its texts in the language your game client uses. Every text moved into lang/en.lua, with one file per language next to it. English is unchanged.
 - Saved data and the Excel export keep their English words (roles, gear picks, skill line names, column headers): they are keys. The board, the details window, the brag card and Copy for Discord show them in your language.

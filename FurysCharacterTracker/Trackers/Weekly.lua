@@ -23,7 +23,8 @@ local STARTED, COMPLETED = 1, 2
 -- The leaderboard rewards are mailed to the accounts on the final standings, and a leaderboard
 -- holds this many places (Update 48). A place past it, or no place, needs a better run.
 local REWARD_PLACES = 500
-local AMBER = "|cFFC857"
+-- Amber follows the theme (CT.Theme is made in UI/Fury.lua, which loads after this file).
+local function AMBER() return "|c" .. CT.Theme.HEX.WARN end
 
 -- One saved board: nil when never read, { over = true } when its week has ended since the read,
 -- else { endsAt =, score =, place =, state =, credited =, name = }.
@@ -108,7 +109,7 @@ local function BoardColumn(def)
              foot = function()
                  local board = AccountBoard(def.id)
                  local text = ScoreText(board)
-                 return NeedsBetterRun(board) and (AMBER .. text .. "|r") or text
+                 return NeedsBetterRun(board) and (AMBER() .. text .. "|r") or text
              end,
              tip = function(e) return BoardTip(e.c, def) end }
 end
@@ -127,7 +128,7 @@ function CT.WeeklySummary(now)
     if not soonest then return GetString(FURYSCHARACTERTRACKER_NOTHING_READ_FOR_THIS_WEEK_YET) end
     parts[#parts + 1] = GetString(FURYSCHARACTERTRACKER_THE_WEEK_ENDS_IN_2) .. U.Duration(soonest - now)
     parts[#parts + 1] = GetString(FURYSCHARACTERTRACKER_BOTTOM_ROW_THIS_ACCOUNT_S_BEST)
-    if #redo > 0 then parts[#parts + 1] = AMBER .. GetString(FURYSCHARACTERTRACKER_NEEDS_A_BETTER_RUN_FOR_THE) .. table.concat(redo, ", ") .. "|r" end
+    if #redo > 0 then parts[#parts + 1] = AMBER() .. GetString(FURYSCHARACTERTRACKER_NEEDS_A_BETTER_RUN_FOR_THE) .. table.concat(redo, ", ") .. "|r" end
     return table.concat(parts, "  ·  ")
 end
 

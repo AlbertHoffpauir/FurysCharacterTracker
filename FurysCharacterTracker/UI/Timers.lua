@@ -19,6 +19,7 @@ end
 local function SetupRow(control, row)
     local text = CT.Pages.TimerRow(row, GetTimeStamp())
     local rgb = text.waiting and AMBER or TEXT
+    CT.ThemeRow(control, "FurysCharacterTracker_TimerRow")
     control:GetNamedChild("Stripe"):SetHidden(not row.stripe)
     Paint(control:GetNamedChild("Name"), text.name, TEXT)
     Paint(control:GetNamedChild("Craft"), text.craft, TEXT)

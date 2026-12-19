@@ -98,7 +98,7 @@ function Win:BuildTabs()
     local parent = FurysCharacterTracker_WindowViews
     for i, view in ipairs(CT.VIEWS) do
         local label = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_WindowTab" .. i, parent, CT_LABEL)
-        label:SetFont("$(ANTIQUE_FONT)|16|soft-shadow-thin")
+        label:SetFont(CT.Theme.Font("$(ANTIQUE_FONT)|16|soft-shadow-thin"))
         label:SetText(view.title)
         label:SetHorizontalAlignment(TEXT_ALIGN_CENTER)
         label:SetVerticalAlignment(TEXT_ALIGN_CENTER)
@@ -169,6 +169,7 @@ function Win:Initialize()
     end)
 
     ZO_ScrollList_AddDataType(self.list, ROW_TYPE, "FurysCharacterTracker_Row", ROW_HEIGHT, function(control, data)
+        CT.ThemeRow(control, "FurysCharacterTracker_Row")
         self:SetupRow(control, data)
     end)
 
@@ -336,7 +337,7 @@ local function EnsureCells(row, count)
     for i = #row.cells + 1, count do
         local label = WINDOW_MANAGER:CreateControl(base .. "Cell" .. i, row, CT_LABEL)
         label:SetDrawLayer(DL_TEXT)
-        label:SetFont("$(ANTIQUE_FONT)|18|soft-shadow-thin")
+        label:SetFont(CT.Theme.Font("$(ANTIQUE_FONT)|18|soft-shadow-thin"))
         label:SetVerticalAlignment(TEXT_ALIGN_CENTER)
         label:SetWrapMode(TEXT_WRAP_MODE_ELLIPSIS)
         label:SetMouseEnabled(true)
@@ -405,7 +406,7 @@ local function PaintCell(cell, column, e)
     cell.label:SetText(text)
     -- 1.9.17 (Albert: numbers on the violet tiles looked blurry): dark text on a light tile gets no
     -- shadow. The thick shadow drew a dark halo around dark letters, which read as a blur.
-    cell.label:SetFont(look.maxed and FONT_ON_TILE or "$(ANTIQUE_FONT)|18|soft-shadow-thin")
+    cell.label:SetFont(CT.Theme.Font(look.maxed and FONT_ON_TILE or "$(ANTIQUE_FONT)|18|soft-shadow-thin"))
     local rgb = (look.maxed and INK) or (look.warn and T.RGB.WARN) or (look.pick and PICK) or (look.dim and DIM) or TEXT
     cell.label:SetColor(rgb[1], rgb[2], rgb[3], 1)
 end
@@ -546,7 +547,7 @@ local function SetupUnreadRow(row, data, columns)
             end
             cell.label:SetHorizontalAlignment(TEXT_ALIGN_LEFT)
             cell.label:SetText(text)
-            cell.label:SetFont("$(ANTIQUE_FONT)|18|soft-shadow-thin")
+            cell.label:SetFont(CT.Theme.Font("$(ANTIQUE_FONT)|18|soft-shadow-thin"))
             cell.label:SetColor(DIM[1], DIM[2], DIM[3], 1)
             cell.label.furyRow = row
             cell.label.furyUnread, cell.label.furyUnreadTip = info, tip
@@ -585,7 +586,7 @@ function Win:SetupTotals(totals)
         if self.columns[i] then
             HideRects(cell)
             cell.label:SetText(totals[i])
-            cell.label:SetFont("$(ANTIQUE_FONT)|18|soft-shadow-thick")
+            cell.label:SetFont(CT.Theme.Font("$(ANTIQUE_FONT)|18|soft-shadow-thick"))
             cell.label:SetColor(VIOLET[1], VIOLET[2], VIOLET[3], 1)
             cell.label:SetMouseEnabled(false)
         end
@@ -675,7 +676,7 @@ local function FitColumns(columns, entries)
         Win.measure = measure
     end
     local function Width(font, text)
-        measure:SetFont(font)
+        measure:SetFont(CT.Theme.Font(font))
         text = tostring(text or ""):gsub("|c%x%x%x%x%x%x", ""):gsub("|r", "")
         local icons = 0
         text = text:gsub("|t(%d+):[^|]*|t", function(size) icons = icons + tonumber(size); return "" end)
