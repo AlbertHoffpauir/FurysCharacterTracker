@@ -213,7 +213,7 @@ for _, def in ipairs(Daily.CRAFTS) do
             local craft = U.CraftName(def.craft)
             local text = state == Daily.NONE and string.format(GetString(FURYSCHARACTERTRACKER_CRAFT_WRIT_NOT_TAKEN_TODAY), craft)
                 or string.format(GetString(FURYSCHARACTERTRACKER_WRIT_2), craft, ({ GetString(FURYSCHARACTERTRACKER_STARTED_2), GetString(FURYSCHARACTERTRACKER_READY_TO_DELIVER), GetString(FURYSCHARACTERTRACKER_DONE_TODAY) })[state], U.DayTime(entry.at))
-            return text .. string.format(GetString(FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME), os.date("%I:%M %p", Daily.LastReset(world) + 86400))
+            return text .. string.format(GetString(FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME), (CT.Theme and CT.Theme.OsDate or os.date)("%I:%M %p", Daily.LastReset(world) + 86400))
         end }
 end
 columns[#columns + 1] = {
