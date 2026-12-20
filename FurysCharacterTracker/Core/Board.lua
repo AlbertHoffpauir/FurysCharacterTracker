@@ -210,7 +210,7 @@ function Board.Summary(view, entries, unread)
         return CT.WalletSummary(data)
     elseif view.id == "daily" and CT.view then
         local now = GetTimeStamp()
-        summary = U.Count(count, GetString(FURYSCHARACTERTRACKER_CHARACTER), GetString(FURYSCHARACTERTRACKER_CHARACTERS)) .. string.format(GetString(FURYSCHARACTERTRACKER_WRITS_RESET_AT_YOUR_TIME), os.date("%I:%M %p", CT.Daily.LastReset(CT.view.world, now) + 86400))
+        summary = U.Count(count, GetString(FURYSCHARACTERTRACKER_CHARACTER), GetString(FURYSCHARACTERTRACKER_CHARACTERS)) .. string.format(GetString(FURYSCHARACTERTRACKER_WRITS_RESET_AT_YOUR_TIME), (CT.Theme and CT.Theme.OsDate or os.date)("%I:%M %p", CT.Daily.LastReset(CT.view.world, now) + 86400))
         local challenges = CT.ChallengeText(data, now)
         if challenges then summary = summary .. "  ·  " .. challenges end
     elseif view.id == "weekly" then

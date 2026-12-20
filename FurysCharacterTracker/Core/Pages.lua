@@ -110,7 +110,7 @@ end
 
 -- "Sat Nov 21, 03:15 PM"
 function Pages.When(timestamp)
-    if CT.Theme and CT.Theme.Time then return os.date("%a %b %d, ", timestamp) .. CT.Theme.Time(timestamp) end
+    if CT.Theme and CT.Theme.Time then return CT.Theme.OsDate("%a %b %d, ", timestamp) .. CT.Theme.Time(timestamp) end
     return os.date("%a %b %d, %I:%M %p", timestamp)
 end
 
@@ -263,7 +263,7 @@ function Pages.Brag()
         subtitle = string.format(GetString(FURYSCHARACTERTRACKER_OF_CLASSES), count, #s.classOrder, CLASS_COUNT, CT.view and CT.view.world or ""),
         tiles = tiles, classes = classes, classCount = CLASS_COUNT,
         coverageTitle = everything and (GetString(FURYSCHARACTERTRACKER_EVERY_CLASS_EVERY_ROLE)) or GetString(FURYSCHARACTERTRACKER_CLASSES_ROLES),
-        date = os.date("%B %d, %Y", GetTimeStamp()), credit = "Fury's Character Tracker v" .. CT.version,
+        date = (CT.Theme and CT.Theme.OsDate or os.date)("%B %d, %Y", GetTimeStamp()), credit = "Fury's Character Tracker v" .. CT.version,
     }
 end
 

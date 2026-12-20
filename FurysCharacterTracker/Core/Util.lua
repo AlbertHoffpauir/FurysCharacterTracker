@@ -18,7 +18,7 @@ end
 function U.DayTime(timestamp)
     -- 1.9.10: in the game, the clock picked in Fury's Command Center (12 or 24 hour). The offline
     -- viewer has no Theme and keeps the 12-hour form.
-    if CT.Theme and CT.Theme.Time then return os.date("%a ", timestamp) .. CT.Theme.Time(timestamp) end
+    if CT.Theme and CT.Theme.Time then return CT.Theme.OsDate("%a ", timestamp) .. CT.Theme.Time(timestamp) end
     return os.date("%a %I:%M %p", timestamp)
 end
 
