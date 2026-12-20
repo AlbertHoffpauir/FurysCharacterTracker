@@ -66,27 +66,27 @@ Más cosas que puedes hacer:
 - Haz clic en el título de una columna para ordenar por ella. Haz clic otra vez para invertir el orden. Un tercer clic vuelve a tu propio orden.
 - Haz clic en el nombre de un personaje para ver todo lo guardado sobre él.
 - Clic derecho en una fila para su menú: detalles, subir o bajar, añadir una nota, copiar para Discord o quitarlo.
-- La fila de abajo cuenta cuántos personajes tienen cada columna al máximo. En Monedero y CP y en Progreso las suma.
+- La fila de abajo cuenta cuántos personajes tienen cada columna al máximo. En Monedero y PC y en Progreso las suma.
 - Las filas tenues de abajo son personajes aún sin leer. Inicia sesión una vez con ellos.
 
 ## Qué muestra cada pestaña
 
 - **Resumen**: el vistazo rápido. Cuántas líneas de habilidades de cada tipo están al máximo, además de puntos de habilidad, investigación, compañeros, equitación, puntos de logro y horas jugadas.
-- **Clase**: nivel, raza, alianza y las tres líneas de habilidades de clase que usa cada personaje. Si usas subclases, también lo muestra. Pasa el cursor sobre una línea para ver de qué clase viene. **Build** dice Pura o Subclase. Una build de clase pura recibe la maestría de clase. Con subclase se pierde.
+- **Clase**: nivel, raza, alianza y las tres líneas de habilidades de clase que usa cada personaje. Si usas subclases, también lo muestra. Pasa el cursor sobre una línea para ver de qué clase viene. **Arquetipo** dice Pura o Subclase. Un arquetipo de clase pura recibe la maestría de clase. Con subclase se pierde.
 - **Armas, Armadura, Gremios y AvA, Mundo, Artesanía**: el rango de cada línea de habilidades.
 - **Investigación**: rasgos de artesanía conocidos en Herrería, Sastrería, Carpintería y Joyería, ranuras de investigación en uso y el tiempo hasta que termine la siguiente investigación. Pasa el cursor sobre un oficio para ver qué se está investigando y cada rasgo que aún falta. Los temporizadores cuentan para todos los personajes, no solo para el que estás usando.
 - **Diario**: lo que cada personaje aún puede hacer hoy. Encargos de artesanía (empezados, listos para entregar o hechos), la siguiente lección de equitación, ranuras de investigación libres, y la primera mazmorra aleatoria, campo de batalla y partida de Tales of Tribute del día (esas dan una gran bonificación). La línea sobre el tablero muestra tus empeños diarios y semanales. Los encargos se reconocen en todos los idiomas del juego.
 - **Semanal**: las clasificaciones semanales. Primero la prueba de esta semana (algunas semanas una arena de grupo) y la arena de esta semana, con los nombres que usa el juego. Luego el Archivo Infinito (en solitario y en dúo), los campos de batalla y el nivel de recompensa en tu campaña principal de Cyrodiil. Cada fila muestra quién hizo qué esta semana. La fila de abajo es la mejor puntuación y puesto de tu cuenta. Una clasificación guarda una puntuación por cuenta, y las recompensas son para los 500 primeros. **Ámbar** significa una puntuación fuera de los 500 primeros, para que sepas qué partida repetir. La línea sobre el tablero cuenta el tiempo hasta el reinicio semanal. Todo se borra solo cuando empieza una nueva semana.
-- **Colecciones**: recetas, planos de mobiliario, motivos, escritura, equitación, compañeros y tiempo jugado.
+- **Colecciones**: recetas, planos de mobiliario, motivos, escribanía, equitación, compañeros y tiempo jugado.
 - **Puntos de habilidad**: dónde están los puntos de habilidad que te faltan. Fragmentos celestes (pasa el cursor sobre la celda para ver qué zonas aún tienen alguno), eventos de grupo de mazmorras públicas y rango de la Guerra de Alianzas.
-- **Monedero y CP**: oro, Tel Var, puntos de alianza, vales de encargo y espacio en la bolsa por personaje, con totales. También los puntos de campeón gastados en cada árbol. La línea sobre el tablero muestra tu banco y lo que comparte toda la cuenta, como cristales de transmutación, llaves de los Intrépidos, sellos de empeño y gemas de corona.
+- **Monedero y PC**: oro, Tel Var, puntos de alianza, vales de encargo y espacio en la bolsa por personaje, con totales. También los puntos de campeón gastados en cada árbol. La línea sobre el tablero muestra tu banco y lo que comparte toda la cuenta, como cristales de transmutación, llaves de los Intrépidos, sellos de empeño y gemas de corona.
 - **Progreso**: lo que cada personaje ha ganado en los últimos 7 y 30 días: oro, horas jugadas, puntos de habilidad, puntos de logro y rasgos. El addon guarda una línea por cada día que juegas con un personaje, así que las cifras aparecen a partir de tu segundo día.
 - **Roles y equipo**: haz clic en una celda azul para elegir un rol (Tanque, Sanador, DPS, dos cualesquiera o los tres), el tipo de equipo para DPS y para tanque o sanador (Conjunto de prueba, Conjunto fabricado, Conjunto de mundo, Mixto, Ninguno) y una raza prevista. **Lleva puesto** muestra los conjuntos que llevaba el personaje la última vez que se leyó (pasa el cursor sobre la celda para ver cada ranura). **Nota** es para cualquier cosa que quieras recordar.
 
 ## Los botones bajo el tablero
 
 - **Temporizadores de investigación** (`/fct timers`, o una tecla): cada investigación en curso, una línea cada una, la más próxima primero. Las investigaciones terminadas y las ranuras libres están arriba en ámbar.
-- **Tarjeta para presumir** (`/fct brag`, o una tecla): tus mejores cifras en una pantalla, hecha para una captura. Horas jugadas, puntos de campeón, puntos de habilidad, líneas de habilidades al máximo, rasgos investigados, grandes maestros artesanos, escritura, compañeros, equitación, piezas de conjunto, estilos de atuendo y los roles que juegas en cada clase.
+- **Tarjeta para presumir** (`/fct brag`, o una tecla): tus mejores cifras en una pantalla, hecha para una captura. Horas jugadas, puntos de campeón, puntos de habilidad, líneas de habilidades al máximo, rasgos investigados, grandes maestros artesanos, escribanía, compañeros, equitación, piezas de conjunto, estilos de atuendo y los roles que juegas en cada clase.
 - **Copiar para Discord**: la pestaña que estás viendo, como texto. Se abre ya seleccionada. Pulsa Ctrl+C y pégala donde quieras. Para un solo personaje, haz clic derecho en su fila.
 - **Exportar a Excel** (`/fct export`): mira Herramientas de Windows más abajo.
 - **Leer este personaje** (`/fct scan`): vuelve a leer ahora mismo el personaje con el que estás.
@@ -153,15 +153,15 @@ En un Mac, o sin las herramientas: las filas de exportación están en el archiv
 
 **Mi línea de vampiro u hombre lobo ha desaparecido en el juego pero sigue en el tablero.** El juego oculta esas líneas cuando te curas, así que el tablero conserva el mejor rango que ha visto.
 
-**¿Por qué la Guerra de Alianzas muestra solo una línea?** Muestra Asalto. Apoyo sube de rango con ella. Del mismo modo, Antigüedades muestra Excavación, y Adivinación sube de rango con ella.
+**¿Por qué la Guerra de Alianzas muestra solo una línea?** Muestra Asalto. Apoyo sube de rango con ella. Del mismo modo, Antigüedades muestra Excavación, y Videncia sube de rango con ella.
 
-**¿Cuándo cuenta un compañero?** El compañero se comparte en toda tu cuenta, pero cada personaje tiene que terminar la primera misión del compañero para usarlo. Cuenta una vez hecha esa misión con ese personaje, o una vez que has llamado a ese compañero con ese personaje. El nivel y la afinidad se guardan mientras el compañero está fuera.
+**¿Cuándo cuenta un compañero?** El compañero se comparte en toda tu cuenta, pero cada personaje tiene que terminar la primera misión del compañero para usarlo. Cuenta una vez hecha esa misión con ese personaje, o una vez que has llamado a ese compañero con ese personaje. El nivel y la relación se guardan mientras el compañero está fuera.
 
 **¿Qué muestra Lleva puesto?** Lo que llevaba el personaje la última vez que se leyó. El addon nunca cambia tu equipo.
 
 **¿Qué cuenta Pruebas?** Las misiones de prueba entregadas en los últimos 7 días.
 
-**¿Escritura y motivos?** Escritura cuenta los grimorios y textos conocidos. Motivos cuenta los estilos conocidos por completo, con el recuento propio del juego. Puede diferir en uno o dos de addons de artesanía que cuentan los capítulos a mano.
+**¿Escribanía y motivos?** Escribanía cuenta los grimorios y escrituras conocidos. Motivos cuenta los estilos conocidos por completo, con el recuento propio del juego. Puede diferir en uno o dos de addons de artesanía que cuentan los capítulos a mano.
 
 **¿Funciona en mi idioma?** Sí. Las líneas de habilidades, los encargos y las misiones de compañeros se reconocen por los números de ID propios del juego, así que funciona en cualquier idioma del juego. Los nombres del tablero están en inglés.
 
@@ -179,12 +179,12 @@ Con [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) insta
 
 ## Más de Fury
 
-- [Fury's Account Sync](https://www.esoui.com/downloads/info5106.html): iguala tus otras cuentas de este PC con la principal: ajustes, teclas, ajustes de addons y configuraciones.
-- [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html): más configuraciones que ranuras en la armería: variantes ilimitadas de habilidades, barras, atributos, equipo y puntos de campeón, cargadas con una lista paso a paso.
+- [Fury's Account Sync](https://www.esoui.com/downloads/info5106.html): iguala tus otras cuentas de este PC con la principal: ajustes, teclas, ajustes de addons y arquetipos.
+- [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html): más arquetipos que ranuras en la armería: variantes ilimitadas de habilidades, barras, atributos, equipo y puntos de campeón, cargadas con una lista paso a paso.
 - [Fury's Command Center](https://www.esoui.com/downloads/info5131.html): una pequeña barra con recuentos en vivo de todos tus addons de Fury (solicitudes, alertas del banco, encargos, espacio en la bolsa y más), y una ventana con una tarjeta para cada uno.
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html): el kit del oficial: alertas del banco, informes de miembros e inactividad, totales semanales del comerciante, rifas, inscripciones a eventos y reclutamiento.
 - [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html): cada objeto que tienes en una lista, en todos tus personajes, el banco y tus casas, con exportación a Excel.
-- [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html): pequeñas comodidades del día a día: Seleccionar todo al desmontar, un aviso de picada al pescar con el cebo correcto, un aviso de cola y un bloqueo para todo lo que llevas.
+- [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html): pequeñas comodidades del día a día: Seleccionar todo al desmantelar, un aviso de picada al pescar con el cebo correcto, un aviso de cola y un bloqueo para todo lo que llevas.
 - [Fury's Tank Toolset](https://www.esoui.com/downloads/info5134-FurysTankTools.html): para tanques: un aviso cuando tu objetivo no está provocado, una lista de provocaciones con temporizadores, un medidor, una página con tu mitigación frente a los límites y un análisis completo de cada combate que puedes guardar.
 
 Todos gratis en ESOUI y en Minion.

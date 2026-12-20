@@ -66,7 +66,7 @@ Autres choses possibles :
 - Cliquez sur un titre de colonne pour trier par celle-ci. Cliquez encore pour inverser l'ordre. Un troisième clic remet votre propre ordre.
 - Cliquez sur le nom d'un personnage pour voir tout ce qui est enregistré sur lui.
 - Clic droit sur une ligne pour son menu : détails, monter ou descendre, ajouter une note, copier pour Discord, ou le retirer.
-- La ligne du bas compte combien de personnages ont chaque colonne au maximum. Sur Bourse et CP et Progression, elle fait la somme.
+- La ligne du bas compte combien de personnages ont chaque colonne au maximum. Sur Bourse et PC et Progression, elle fait la somme.
 - Les lignes pâles en bas sont des personnages pas encore lus. Connectez-vous une fois sur eux.
 
 ## Ce que montre chaque onglet
@@ -75,18 +75,18 @@ Autres choses possibles :
 - **Classe** : niveau, race, alliance et les trois lignes de compétences de classe qu'utilise chaque personnage. Si vous utilisez les sous-classes, il le montre aussi. Laissez la souris sur une ligne pour voir de quelle classe elle vient. **Build** indique Pure ou Sous-classe. Un build de classe pure obtient la maîtrise de classe. Les sous-classes y renoncent.
 - **Armes, Armure, Guildes et AvA, Monde, Artisanat** : le rang de chaque ligne de compétences.
 - **Recherche** : traits d'artisanat connus pour Forge, Couture, Travail du bois et Joaillerie, emplacements de recherche utilisés, et le temps avant la fin de la prochaine recherche. Laissez la souris sur un métier pour voir ce qui est en recherche et chaque trait encore manquant. Les minuteurs décomptent pour chaque personnage, pas seulement celui sur lequel vous êtes.
-- **Quotidien** : ce que chaque personnage peut encore faire aujourd'hui. Commandes d'artisanat (commencées, prêtes à rendre, ou faites), la prochaine leçon d'équitation, les emplacements de recherche libres, et le premier donjon aléatoire, champ de bataille et match de Tales of Tribute du jour (ils donnent un gros bonus). La ligne au-dessus du tableau montre vos aspirations quotidiennes et hebdomadaires. Les commandes sont reconnues dans toutes les langues du jeu.
+- **Quotidien** : ce que chaque personnage peut encore faire aujourd'hui. Commandes d'artisanat (commencées, prêtes à rendre, ou faites), la prochaine leçon d'équitation, les emplacements de recherche libres, et le premier donjon aléatoire, champ de bataille et match de Récits de Gloires du jour (ils donnent un gros bonus). La ligne au-dessus du tableau montre vos défis journaliers et hebdomadaires. Les commandes sont reconnues dans toutes les langues du jeu.
 - **Hebdomadaire** : les classements hebdomadaires. D'abord l'épreuve de la semaine (certaines semaines une arène de groupe) et l'arène de la semaine, nommées comme le jeu les nomme. Puis l'Archive infinie (solo et duo), les champs de bataille, et le palier de récompense de votre campagne d'origine de Cyrodiil. Chaque ligne montre qui a fait quoi cette semaine. La ligne du bas est le meilleur score et la place de votre compte. Un classement garde un score par compte, et les récompenses vont aux 500 premiers. **Ambre** signifie un score hors des 500 premiers, pour que vous sachiez quelle course refaire. La ligne au-dessus décompte jusqu'à la réinitialisation hebdomadaire. Tout s'efface tout seul quand une nouvelle semaine commence.
-- **Collections** : recettes, plans d'ameublement, motifs, calligraphie, équitation, compagnons et temps de jeu.
+- **Collections** : recettes, plans d'ameublement, motifs, écriture, équitation, compagnons et temps de jeu.
 - **Points de compétence** : où sont vos points de compétence manquants. Éclats célestes (laissez la souris dessus pour voir quelles zones en ont encore), événements de groupe des donjons publics, et rang de Guerre d'Alliance.
-- **Bourse et CP** : or, Tel Var, points d'Alliance, bons de commande et place dans le sac par personnage, avec les totaux. Aussi les points de champion dépensés dans chaque arbre. La ligne au-dessus montre votre banque et ce que tout le compte partage, comme les cristaux de transmutation, les clés des Indomptables, les sceaux d'aspiration et les gemmes à couronnes.
+- **Bourse et PC** : or, Tel Var, points d'Alliance, bons de commande et place dans le sac par personnage, avec les totaux. Aussi les points de champion dépensés dans chaque arbre. La ligne au-dessus montre votre banque et ce que tout le compte partage, comme les cristaux de transmutation, les clés des Indomptables, les sceaux d'aspiration et les gemmes à couronnes.
 - **Progression** : ce que chaque personnage a gagné sur les 7 et 30 derniers jours : or, heures jouées, points de compétence, points de succès et traits. L'addon enregistre une ligne pour chaque jour où vous jouez un personnage, donc les nombres apparaissent à partir de votre deuxième jour.
 - **Rôles et équipement** : cliquez sur une cellule bleue pour choisir un rôle (Tank, Soigneur, DPS, deux au choix, ou les trois), le type d'équipement pour le DPS et pour le tank ou soigneur (Ensemble d'épreuve, Ensemble fabriqué, Ensemble de zone, Mixte, Aucun) et une race prévue. **Porté** montre les ensembles que le personnage portait la dernière fois qu'il a été lu (laissez la souris dessus pour voir chaque emplacement). **Note** sert à tout ce que vous voulez retenir.
 
 ## Les boutons sous le tableau
 
 - **Minuteurs de recherche** (`/fct timers`, ou une touche) : chaque recherche en cours, une ligne chacune, la plus proche d'abord. Les recherches terminées et les emplacements libres sont en haut, en ambre.
-- **Palmarès** (`/fct brag`, ou une touche) : vos meilleurs nombres sur un seul écran, fait pour une capture d'écran. Heures jouées, points de champion, points de compétence, lignes de compétences au maximum, traits recherchés, grands maîtres artisans, calligraphie, compagnons, équitation, objets d'ensemble, styles de tenue, et les rôles que vous jouez sur chaque classe.
+- **Palmarès** (`/fct brag`, ou une touche) : vos meilleurs nombres sur un seul écran, fait pour une capture d'écran. Heures jouées, points de champion, points de compétence, lignes de compétences au maximum, traits recherchés, grands maîtres artisans, écriture, compagnons, équitation, objets d'ensemble, styles de tenue, et les rôles que vous jouez sur chaque classe.
 - **Copier pour Discord** : l'onglet que vous regardez, en texte. Il s'ouvre déjà sélectionné. Appuyez sur Ctrl+C, puis collez-le n'importe où. Pour un seul personnage, faites un clic droit sur sa ligne.
 - **Exporter vers Excel** (`/fct export`) : voir Outils Windows plus bas.
 - **Lire ce personnage** (`/fct scan`) : relit tout de suite le personnage sur lequel vous êtes.
@@ -103,7 +103,7 @@ L'addon peut vous prévenir dans le chat quand une recherche se termine ou qu'un
 
 ## Réglages
 
-Ouvrez-les avec l'engrenage en haut du tableau, ou Paramètres > Extensions > Fury's Character Tracker, ou `/fct settings`. Chaque fonction a sa boîte. Cliquez sur une boîte pour l'ouvrir.
+Ouvrez-les avec l'engrenage en haut du tableau, ou Réglages > Extensions > Fury's Character Tracker, ou `/fct settings`. Chaque fonction a sa boîte. Cliquez sur une boîte pour l'ouvrir.
 
 - **Alertes pendant le jeu** : les alertes de recherche et d'équitation, le résumé à la connexion, et leur niveau de détail.
 - **Tableau** : ouvrir le tableau à chaque connexion, et remettre chaque fenêtre au milieu de l'écran.
@@ -155,13 +155,13 @@ Sur Mac, ou sans les outils : les lignes d'export sont dans le fichier de donné
 
 **Pourquoi Guerre d'Alliance ne montre qu'une ligne ?** Elle montre Assaut. Soutien progresse avec. De la même façon, Antiquités montre Excavation, et Divination progresse avec.
 
-**Quand un compagnon compte-t-il ?** Le compagnon est partagé par tout votre compte, mais chaque personnage doit terminer la première quête du compagnon pour l'utiliser. Il compte une fois cette quête faite sur ce personnage, ou une fois que vous avez appelé ce compagnon sur ce personnage. Le niveau et l'affinité sont enregistrés pendant que le compagnon est présent.
+**Quand un compagnon compte-t-il ?** Le compagnon est partagé par tout votre compte, mais chaque personnage doit terminer la première quête du compagnon pour l'utiliser. Il compte une fois cette quête faite sur ce personnage, ou une fois que vous avez appelé ce compagnon sur ce personnage. Le niveau et la relation sont enregistrés pendant que le compagnon est présent.
 
 **Que montre Porté ?** Ce que le personnage portait la dernière fois qu'il a été lu. L'addon ne change jamais votre équipement.
 
 **Que compte Épreuves ?** Les quêtes d'épreuve rendues au cours des 7 derniers jours.
 
-**Calligraphie et motifs ?** Calligraphie compte les grimoires et scripts connus. Motifs compte les styles connus en entier, avec le décompte du jeu lui-même. Il peut y avoir un ou deux d'écart avec les addons d'artisanat qui comptent les chapitres à la main.
+**Écriture et motifs ?** Écriture compte les grimoires et scripts connus. Motifs compte les styles connus en entier, avec le décompte du jeu lui-même. Il peut y avoir un ou deux d'écart avec les addons d'artisanat qui comptent les chapitres à la main.
 
 **Est-ce que ça fonctionne dans ma langue ?** Oui. Les lignes de compétences, les commandes et les quêtes de compagnons sont reconnues par les numéros d'ID du jeu lui-même, donc cela fonctionne dans toutes les langues du jeu. Les noms sur le tableau sont en anglais.
 
@@ -171,7 +171,7 @@ Sur Mac, ou sans les outils : les lignes d'export sont dans le fichier de donné
 
 ## Facultatif : Fury's Command Center
 
-Avec [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) installé, cet addon affiche des nombres sur la barre du Command Center et une carte dans sa fenêtre. Les commandes ouvertes aujourd'hui et les aspirations quotidiennes restantes sont activées dès le départ. **Prêt pour vous** (activez-le dans les paramètres du Command Center) compte les personnages avec un emplacement de recherche libre, les leçons d'équitation disponibles, les récompenses quotidiennes en attente, les personnages avec des points de compétence à dépenser, et les hebdomadaires restantes. Laissez la souris dessus pour voir la liste. Avec la boîte de réception du Command Center activée, les alertes de recherche et d'équitation y laissent aussi une ligne.
+Avec [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) installé, cet addon affiche des nombres sur la barre du Command Center et une carte dans sa fenêtre. Les commandes ouvertes aujourd'hui et les défis journaliers restants sont activés dès le départ. **Prêt pour vous** (activez-le dans les réglages du Command Center) compte les personnages avec un emplacement de recherche libre, les leçons d'équitation disponibles, les récompenses quotidiennes en attente, les personnages avec des points de compétence à dépenser, et les hebdomadaires restantes. Laissez la souris dessus pour voir la liste. Avec la boîte de réception du Command Center activée, les alertes de recherche et d'équitation y laissent aussi une ligne.
 
 ## Données enregistrées
 
@@ -179,8 +179,8 @@ Avec [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) inst
 
 ## Plus de Fury
 
-- [Fury's Account Sync](https://www.esoui.com/downloads/info5106.html) : alignez vos autres comptes sur ce PC sur votre compte principal : paramètres, raccourcis, paramètres d'addons et builds.
-- [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html) : plus de builds que l'armurerie n'a d'emplacements : variantes illimitées de compétences, barres, attributs, équipement et points de champion, chargées avec une liste de contrôle étape par étape.
+- [Fury's Account Sync](https://www.esoui.com/downloads/info5106.html) : alignez vos autres comptes sur ce PC sur votre compte principal : réglages, raccourcis, réglages des addons et archétypes.
+- [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html) : plus d'archétypes que l'armurerie n'a d'emplacements : variantes illimitées de compétences, barres, caractéristiques, équipement et points de champion, chargées avec une liste de contrôle étape par étape.
 - [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) : une petite barre de compteurs en direct de tous vos addons Fury (candidatures, alertes de banque, commandes, place dans le sac et plus), et une fenêtre avec une carte pour chacun.
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html) : la boîte à outils de l'officier : alertes de banque, rapports de membres et d'inactivité, totaux hebdomadaires du marchand, tombolas, inscriptions aux événements et recrutement.
 - [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html) : chaque objet que vous possédez dans une seule liste, sur tous vos personnages, la banque et vos maisons, avec export vers Excel.

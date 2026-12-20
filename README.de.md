@@ -10,7 +10,7 @@
 **Jeder Charakter auf all deinen Accounts, an einem Ort.**
 <!-- /md-only -->
 
-Dieses Addon bringt alle deine Charaktere auf eine große Tafel. Du siehst, wer heute noch Schriebe zu erledigen hat, wessen Forschung fertig ist, wie viel Gold jeder hat, welche Fertigkeitslinien maximal sind, und vieles mehr. Du musst dich nicht auf jedem Charakter einloggen, um nachzusehen. Es liest alles direkt aus dem Spiel, von selbst.
+Dieses Addon bringt alle deine Charaktere auf eine große Tafel. Du siehst, wer heute noch Schriebe zu erledigen hat, wessen Analyse fertig ist, wie viel Gold jeder hat, welche Fertigkeitslinien maximal sind, und vieles mehr. Du musst dich nicht auf jedem Charakter einloggen, um nachzusehen. Es liest alles direkt aus dem Spiel, von selbst.
 
 ## Was du brauchst
 
@@ -42,12 +42,12 @@ Hier starten ist eine kurze Tour, die dich Schritt für Schritt durch das Addon 
 - Der letzte Schritt zeigt dir, was du eingeschaltet hast.
 - Noch einmal? Klicke **Hier starten** in der Titelleiste der Tafel, oder gib `/fct start` ein.
 
-Die Schritte: was das Addon tut, wie man die Tafel öffnet, wie man sie liest, was jeder Reiter zeigt, Meldungen beim Spielen, was beim Einloggen passiert, nette Extras (Forschungstimer, Prahlkarte, Für Discord kopieren), auswählen, was erfasst wird, und die Windows-Tools.
+Die Schritte: was das Addon tut, wie man die Tafel öffnet, wie man sie liest, was jeder Reiter zeigt, Meldungen beim Spielen, was beim Einloggen passiert, nette Extras (Analysetimer, Prahlkarte, Für Discord kopieren), auswählen, was erfasst wird, und die Windows-Tools.
 
 ## So öffnest du die Tafel
 
 - Gib `/fct` ein und drücke Enter.
-- Oder lege eine Taste fest: Drücke Esc, klicke **Steuerung**, dann **Fury's Addons**. Unter **Fury's Character Tracker** klicke das leere Feld neben der Tafel und drücke eine Taste. Dort kannst du auch Tasten für die Prahlkarte und die Forschungstimer festlegen.
+- Oder lege eine Taste fest: Drücke Esc, klicke **Steuerung**, dann **Fury's Addons**. Unter **Fury's Character Tracker** klicke das leere Feld neben der Tafel und drücke eine Taste. Dort kannst du auch Tasten für die Prahlkarte und die Analysetimer festlegen.
 - Gib `/fct` gefolgt von einem Reiternamen ein, um diesen Reiter direkt zu öffnen, zum Beispiel `/fct daily` oder `/fct wallet`.
 
 ## So liest du die Tafel
@@ -58,7 +58,7 @@ Jede Zeile ist ein Charakter. Jeder Reiter oben ist ein anderes Thema.
 - **Balken hinter einer Zahl**: wie weit es ist. Ein langer Balken heißt fast fertig.
 - **Blasser Strich**: noch nicht begonnen.
 - **Blau**: etwas, das du selbst gewählt hast, wie eine Rolle.
-- **Bernstein**: etwas wartet auf dich, wie eine fertige Forschung.
+- **Bernstein**: etwas wartet auf dich, wie eine fertige Analyse.
 
 Was du noch tun kannst:
 
@@ -71,23 +71,23 @@ Was du noch tun kannst:
 
 ## Was jeder Reiter zeigt
 
-- **Übersicht**: der schnelle Blick. Wie viele Fertigkeitslinien jeder Art maximal sind, dazu Fertigkeitspunkte, Forschung, Begleiter, Reiten, Errungenschaftspunkte und gespielte Stunden.
+- **Übersicht**: der schnelle Blick. Wie viele Fertigkeitslinien jeder Art maximal sind, dazu Fertigkeitspunkte, Analyse, Gefährten, Reiten, Errungenschaftspunkte und gespielte Stunden.
 - **Klasse**: Stufe, Rasse, Allianz und die drei Klassenfertigkeitslinien, die jeder Charakter nutzt. Wenn du Subklassen nutzt, zeigt es das auch. Halte die Maus über eine Linie, um zu sehen, aus welcher Klasse sie stammt. **Build** sagt Rein oder Subklasse. Ein reiner Klassenbuild bekommt die Klassenmeisterschaft. Subklassen geben sie auf.
 - **Waffen, Rüstung, Gilden & AvA, Welt, Handwerk**: der Rang jeder Fertigkeitslinie.
-- **Forschung**: bekannte Handwerkseigenschaften für Schmied, Schneider, Schreiner und Schmuck, belegte Forschungsplätze und die Zeit, bis die nächste Forschung fertig ist. Halte die Maus über ein Handwerk, um zu sehen, was erforscht wird und welche Eigenschaften noch fehlen. Die Timer laufen für jeden Charakter, nicht nur für den, auf dem du bist.
-- **Täglich**: was jeder Charakter heute noch tun kann. Handwerksschriebe (angenommen, bereit zur Abgabe oder erledigt), die nächste Reitstunde, freie Forschungsplätze, und das erste Zufallsverlies, Schlachtfeld und Tales-of-Tribute-Spiel des Tages (diese geben einen großen Bonus). Die Zeile über der Tafel zeigt deine täglichen und wöchentlichen Bestrebungen. Schriebe werden in jeder Spielsprache erkannt.
-- **Wöchentlich**: die wöchentlichen Bestenlisten. Zuerst die Prüfung dieser Woche (in manchen Wochen eine Gruppenarena) und die Arena dieser Woche, so benannt, wie das Spiel sie nennt. Dann das Unendliche Archiv (solo und Duo), Schlachtfelder und die Belohnungsstufe in deiner Cyrodiil-Heimatkampagne. Jede Zeile zeigt, wer diese Woche was gelaufen ist. Die unterste Zeile ist die beste Punktzahl und Platzierung deines Accounts. Eine Bestenliste behält eine Punktzahl pro Account, und Belohnungen gehen an die Top 500. **Bernstein** heißt eine Punktzahl außerhalb der Top 500, damit du weißt, welchen Lauf du wiederholen solltest. Die Zeile darüber zählt bis zum wöchentlichen Zurücksetzen herunter. Alles leert sich von selbst, wenn eine neue Woche beginnt.
-- **Sammlungen**: Rezepte, Einrichtungspläne, Stile, Skribieren, Reiten, Begleiter und Spielzeit.
+- **Analyse**: bekannte Handwerkseigenschaften für Schmiedekunst, Schneiderei, Schreinerei und Schmuckhandwerk, belegte Analyseplätze und die Zeit, bis die nächste Analyse fertig ist. Halte die Maus über ein Handwerk, um zu sehen, was analysiert wird und welche Eigenschaften noch fehlen. Die Timer laufen für jeden Charakter, nicht nur für den, auf dem du bist.
+- **Täglich**: was jeder Charakter heute noch tun kann. Handwerksschriebe (angenommen, bereit zur Abgabe oder erledigt), die nächste Reitstunde, freie Analyseplätze, und das erste Zufallsverlies, Schlachtfeld und die erste Partie Ruhmesgeschichten des Tages (diese geben einen großen Bonus). Die Zeile über der Tafel zeigt deine täglichen und wöchentlichen Bestrebungen. Schriebe werden in jeder Spielsprache erkannt.
+- **Wöchentlich**: die wöchentlichen Bestenlisten. Zuerst die Prüfung dieser Woche (in manchen Wochen eine Gruppenarena) und die Arena dieser Woche, so benannt, wie das Spiel sie nennt. Dann das Endlose Archiv (solo und Duo), Schlachtfelder und die Belohnungsstufe in deiner Cyrodiil-Heimatkampagne. Jede Zeile zeigt, wer diese Woche was gelaufen ist. Die unterste Zeile ist die beste Punktzahl und Platzierung deines Accounts. Eine Bestenliste behält eine Punktzahl pro Account, und Belohnungen gehen an die Top 500. **Bernstein** heißt eine Punktzahl außerhalb der Top 500, damit du weißt, welchen Lauf du wiederholen solltest. Die Zeile darüber zählt bis zum wöchentlichen Zurücksetzen herunter. Alles leert sich von selbst, wenn eine neue Woche beginnt.
+- **Sammlungen**: Rezepte, Einrichtungspläne, Stile, Schriftlehre, Reiten, Gefährten und Spielzeit.
 - **Fertigkeitspunkte**: wo deine fehlenden Fertigkeitspunkte sind. Himmelsscherben (halte die Maus darüber, um zu sehen, in welchen Zonen noch welche sind), Gruppenereignisse in öffentlichen Verliesen und der Allianzkriegsrang.
-- **Geldbörse & CP**: Gold, Tel Var, Allianzpunkte, Schriebscheine und Taschenplatz pro Charakter, mit Summen. Außerdem die in jedem Baum ausgegebenen Championpunkte. Die Zeile darüber zeigt deine Bank und was der ganze Account teilt, wie Transmutationskristalle, Unerschrockenen-Schlüssel, Siegel der Bestrebung und Kronenedelsteine.
+- **Geldbörse & CP**: Gold, Tel'Var, Allianzpunkte, Schriebscheine und Taschenplatz pro Charakter, mit Summen. Außerdem die in jedem Baum ausgegebenen Championpunkte. Die Zeile darüber zeigt deine Bank und was der ganze Account teilt, wie Transmutationskristalle, Unerschrockenen-Schlüssel, Siegel der Bestrebung und Kronenedelsteine.
 - **Fortschritt**: was jeder Charakter in den letzten 7 und 30 Tagen dazugewonnen hat: Gold, gespielte Stunden, Fertigkeitspunkte, Errungenschaftspunkte und Eigenschaften. Das Addon speichert eine Zeile für jeden Tag, an dem du einen Charakter spielst, also erscheinen Zahlen ab deinem zweiten Tag.
 - **Rollen & Ausrüstung**: Klicke eine blaue Zelle, um eine Rolle zu wählen (Tank, Heiler, DPS, zwei davon oder alle drei), die Art der Ausrüstung für DPS und für Tank oder Heiler (Prüfungsset, Handwerksset, Überlandset, Gemischt, Keine) und eine geplante Rasse. **Trägt** zeigt die Sets, die der Charakter trug, als er zuletzt gelesen wurde (halte die Maus darüber, um jeden Platz zu sehen). **Notiz** ist für alles, woran du dich erinnern willst.
 
 ## Die Knöpfe unter der Tafel
 
-- **Forschungstimer** (`/fct timers`, oder eine Taste): jede laufende Forschung, je eine Zeile, die nächste zuerst. Fertige Forschung und freie Plätze stehen oben in Bernstein.
-- **Prahlkarte** (`/fct brag`, oder eine Taste): deine besten Zahlen auf einem Bildschirm, gemacht für einen Screenshot. Gespielte Stunden, Championpunkte, Fertigkeitspunkte, maximale Fertigkeitslinien, erforschte Eigenschaften, Großmeister-Handwerker, Skribieren, Begleiter, Reiten, Set-Gegenstände, Outfitstile und die Rollen, die du in jeder Klasse spielst.
-- **Für Discord kopieren**: der Reiter, den du gerade ansiehst, als Text. Er öffnet sich schon markiert. Drücke Ctrl+C und füge ihn dann irgendwo ein. Für nur einen Charakter rechtsklicke seine Zeile.
+- **Analysetimer** (`/fct timers`, oder eine Taste): jede laufende Analyse, je eine Zeile, die nächste zuerst. Fertige Analysen und freie Plätze stehen oben in Bernstein.
+- **Prahlkarte** (`/fct brag`, oder eine Taste): deine besten Zahlen auf einem Bildschirm, gemacht für einen Screenshot. Gespielte Stunden, Championpunkte, Fertigkeitspunkte, maximale Fertigkeitslinien, analysierte Eigenschaften, Großmeister-Handwerker, Schriftlehre, Gefährten, Reiten, Set-Gegenstände, Monturstile und die Rollen, die du in jeder Klasse spielst.
+- **Für Discord kopieren**: der Reiter, den du gerade ansiehst, als Text. Er öffnet sich schon markiert. Drücke Strg+C und füge ihn dann irgendwo ein. Für nur einen Charakter rechtsklicke seine Zeile.
 - **Nach Excel exportieren** (`/fct export`): siehe Windows-Tools unten.
 - **Diesen Charakter lesen** (`/fct scan`): liest den Charakter, auf dem du bist, jetzt sofort erneut.
 
@@ -99,13 +99,13 @@ Der Knopf oben rechts auf der Tafel wählt, welchen Account und Server du ansieh
 
 ## Meldungen
 
-Das Addon kann dir im Chat sagen, wenn eine Forschung fertig ist oder eine Reitstunde bereit ist, auf jedem Charakter auf jedem Account auf diesem PC. Es kann dir auch beim Einloggen eine Zeile mit allem geben, was fertig wurde, während du weg warst. Diese sind anfangs aus. Schalte sie in der Anleitung Hier starten oder in den Einstellungen ein. `/fct alerts on` und `/fct alerts off` schalten beide Meldungen zusammen.
+Das Addon kann dir im Chat sagen, wenn eine Analyse fertig ist oder eine Reitstunde bereit ist, auf jedem Charakter auf jedem Account auf diesem PC. Es kann dir auch beim Einloggen eine Zeile mit allem geben, was fertig wurde, während du weg warst. Diese sind anfangs aus. Schalte sie in der Anleitung Hier starten oder in den Einstellungen ein. `/fct alerts on` und `/fct alerts off` schalten beide Meldungen zusammen.
 
 ## Einstellungen
 
 Öffne sie mit dem Zahnrad oben auf der Tafel, unter Einstellungen > Erweiterungen > Fury's Character Tracker oder mit `/fct settings`. Jede Funktion hat ihren eigenen Kasten. Klicke einen Kasten, um ihn zu öffnen.
 
-- **Meldungen beim Spielen**: die Forschungs- und Reitmeldungen, die Zusammenfassung beim Einloggen und wie gesprächig sie sind.
+- **Meldungen beim Spielen**: die Analyse- und Reitmeldungen, die Zusammenfassung beim Einloggen und wie gesprächig sie sind.
 - **Tafel**: die Tafel bei jedem Einloggen öffnen, und jedes Fenster zurück in die Mitte des Bildschirms setzen.
 - **Zu erfassende Reiter**: Entferne das Häkchen bei einem Reiter, den du nie nutzt. Er verschwindet von der Tafel, und nach einem Neuladen hört das Addon auf zu lesen, was nur dieser Reiter braucht. Jeder Reiter ist anfangs an.
 - **Zu erfassende Charaktere**: Entferne das Häkchen bei einem Charakter, den du nicht auf der Tafel willst. Er wird nicht gelesen, wenn du dich auf ihm einloggst. Jeder Charakter ist anfangs an.
@@ -120,7 +120,7 @@ Der Offline-Viewer und der Excel-Export laufen außerhalb des Spiels, also sind 
 2. Entpacke den Download in einen beliebigen Ordner, zum Beispiel Documents\Elder Scrolls Online.
 3. Das Spiel speichert nur, wenn du dich abmeldest oder /reloadui eingibst. Tu zuerst eines davon.
 
-**Offline-Viewer.** Doppelklicke auf **Open Offline Viewer.cmd**. Dieselbe Tafel öffnet sich in deinem Webbrowser, bei geschlossenem Spiel, für jeden Account und Server auf diesem PC. Sie hat jeden Reiter, Hier starten, die Forschungstimer, die Prahlkarte, Details und Für Discord kopieren.
+**Offline-Viewer.** Doppelklicke auf **Open Offline Viewer.cmd**. Dieselbe Tafel öffnet sich in deinem Webbrowser, bei geschlossenem Spiel, für jeden Account und Server auf diesem PC. Sie hat jeden Reiter, Hier starten, die Analysetimer, die Prahlkarte, Details und Für Discord kopieren.
 
 **Nach Excel exportieren.** Der einfache Weg: Öffne den Offline-Viewer und klicke **Save for Excel**. Der andere Weg: Doppelklicke einmal auf **Turn On Auto Export.cmd**. Danach klicke auf der Tafel **Nach Excel exportieren**. Die Oberfläche lädt neu, und ein paar Sekunden später liegt `ESO Characters.csv` in Documents\Elder Scrolls Online, eine Zeile pro Charakter für jeden Account.
 
@@ -131,39 +131,39 @@ Auf einem Mac oder ohne die Tools: Die Exportzeilen stehen in der gespeicherten 
 - `/fct` die Tafel öffnen oder schließen
 - `/fct start` die Anleitung Hier starten
 - `/fct guide` wie die Tafel funktioniert, auf einer Seite
-- `/fct daily`, `/fct wallet` und so weiter: diesen Reiter öffnen (`traits` für Forschung, `points` für Fertigkeitspunkte, `sets` für Rollen & Ausrüstung)
+- `/fct daily`, `/fct wallet` und so weiter: diesen Reiter öffnen (`traits` für Analyse, `points` für Fertigkeitspunkte, `sets` für Rollen & Ausrüstung)
 - `/fct brag` die Prahlkarte
-- `/fct timers` das Fenster mit den Forschungstimern
-- `/fct research` Forschungsplätze und Timer, im Chat
+- `/fct timers` das Fenster mit den Analysetimern
+- `/fct research` Analyseplätze und Timer, im Chat
 - `/fct unread` Charaktere, die nie gelesen wurden, von einer älteren Version gelesen wurden oder seit 7 Tagen nicht gelesen wurden (`/fct unread 30` für 30 Tage)
-- `/fct alerts on` oder `off` die Forschungs- und Reitmeldungen
+- `/fct alerts on` oder `off` die Analyse- und Reitmeldungen
 - `/fct scan` diesen Charakter jetzt erneut lesen
 - `/fct export` nach Excel exportieren
 - `/fct settings` die Einstellungsseite
 - `/fct tools` die Windows-Tools holen
-- `/fct ids` die eigenen ID-Nummern des Spiels für die erfassten Fertigkeitslinien und Begleiterquests (für Übersetzer)
+- `/fct ids` die eigenen ID-Nummern des Spiels für die erfassten Fertigkeitslinien und Gefährtenquests (für Übersetzer)
 
 ## Fragen
 
 **Ein Charakter fehlt.** Logge dich einmal mit dem Addon auf ihm ein. Wenn du ihn vorher entfernt hast, schalte ihn wieder ein unter Character-Tracker-Einstellungen > Zu erfassende Charaktere.
 
-**Die Zahlen sind alt.** Ein Charakter wird nur aktualisiert, wenn du dich auf ihm einloggst. Forschungs- und Reittimer laufen für alle weiter.
+**Die Zahlen sind alt.** Ein Charakter wird nur aktualisiert, wenn du dich auf ihm einloggst. Analyse- und Reittimer laufen für alle weiter.
 
 **Wie werden Fertigkeitspunkte gezählt?** Ausgegebene Punkte, so wie das Spiel sie zählt (Subklassen-Fertigkeiten kosten doppelt), plus noch nicht ausgegebene Punkte. Das Höchste, was du haben kannst, ist 586.
 
 **Meine Vampir- oder Werwolf-Linie ist im Spiel weg, aber noch auf der Tafel.** Das Spiel blendet diese Linien aus, wenn du geheilt bist, also behält die Tafel den besten Rang, den sie je gesehen hat.
 
-**Warum zeigt Allianzkrieg nur eine Linie?** Sie zeigt Sturmangriff. Unterstützung steigt mit. Genauso zeigt Altertümer Ausgrabung, und Sondierung steigt mit.
+**Warum zeigt Allianzkrieg nur eine Linie?** Sie zeigt Sturmangriff. Unterstützung steigt mit. Genauso zeigt Antiquitäten Ausgrabung, und Sondierung steigt mit.
 
-**Wann zählt ein Begleiter?** Der Begleiter wird von deinem ganzen Account geteilt, aber jeder Charakter muss die erste Quest des Begleiters abschließen, um ihn zu nutzen. Er zählt, sobald diese Quest dort erledigt ist, oder sobald du diesen Begleiter auf diesem Charakter gerufen hast. Stufe und Zuneigung werden gespeichert, während der Begleiter draußen ist.
+**Wann zählt ein Gefährte?** Der Gefährte wird von deinem ganzen Account geteilt, aber jeder Charakter muss die erste Quest des Gefährten abschließen, um ihn zu nutzen. Er zählt, sobald diese Quest dort erledigt ist, oder sobald du diesen Gefährten auf diesem Charakter gerufen hast. Stufe und Beziehung werden gespeichert, während der Gefährte draußen ist.
 
 **Was zeigt Trägt?** Was der Charakter trug, als er zuletzt gelesen wurde. Das Addon ändert nie deine Ausrüstung.
 
 **Was zählt Prüfungen?** Prüfungsquests, die in den letzten 7 Tagen abgegeben wurden.
 
-**Skribieren und Stile?** Skribieren zählt bekannte Grimoires und Skripte. Stile zählt vollständig bekannte Stile, mit der eigenen Zählung des Spiels. Das kann um eins oder zwei von Handwerks-Addons abweichen, die Kapitel von Hand zählen.
+**Schriftlehre und Stile?** Schriftlehre zählt bekannte Grimoires und Skripturen. Stile zählt vollständig bekannte Stile, mit der eigenen Zählung des Spiels. Das kann um eins oder zwei von Handwerks-Addons abweichen, die Kapitel von Hand zählen.
 
-**Funktioniert es in meiner Sprache?** Ja. Fertigkeitslinien, Schriebe und Begleiterquests werden über die eigenen ID-Nummern des Spiels erkannt, also funktioniert es in jeder Spielsprache. Namen auf der Tafel sind auf Englisch.
+**Funktioniert es in meiner Sprache?** Ja. Fertigkeitslinien, Schriebe und Gefährtenquests werden über die eigenen ID-Nummern des Spiels erkannt, also funktioniert es in jeder Spielsprache. Namen auf der Tafel sind auf Englisch.
 
 **Ich habe einen Charakter umbenannt.** Er behält seine Zeile. Um einen gelöschten Charakter zu entfernen, rechtsklicke ihn und wähle Entfernen.
 
@@ -171,7 +171,7 @@ Auf einem Mac oder ohne die Tools: Die Exportzeilen stehen in der gespeicherten 
 
 ## Optional: Fury's Command Center
 
-Mit installiertem [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) zeigt dieses Addon Zahlen auf der Leiste des Command Centers und eine Karte in seinem Fenster. Heute offene Schriebe und übrige tägliche Bestrebungen sind von Anfang an an. **Bereit für dich** (schalte es in den Einstellungen des Command Centers ein) zählt Charaktere mit einem freien Forschungsplatz, bereite Reitstunden, wartende tägliche Belohnungen, Charaktere mit Fertigkeitspunkten zum Ausgeben und übrige Wochenaufgaben. Halte die Maus darüber für die Liste. Mit eingeschaltetem Posteingang des Command Centers hinterlassen die Forschungs- und Reitmeldungen dort auch eine Zeile.
+Mit installiertem [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) zeigt dieses Addon Zahlen auf der Leiste des Command Centers und eine Karte in seinem Fenster. Heute offene Schriebe und übrige tägliche Bestrebungen sind von Anfang an an. **Bereit für dich** (schalte es in den Einstellungen des Command Centers ein) zählt Charaktere mit einem freien Analyseplatz, bereite Reitstunden, wartende tägliche Belohnungen, Charaktere mit Fertigkeitspunkten zum Ausgeben und übrige Wochenaufgaben. Halte die Maus darüber für die Liste. Mit eingeschaltetem Posteingang des Command Centers hinterlassen die Analyse- und Reitmeldungen dort auch eine Zeile.
 
 ## Gespeicherte Daten
 
@@ -180,7 +180,7 @@ Mit installiertem [Fury's Command Center](https://www.esoui.com/downloads/info51
 ## Mehr von Fury
 
 - [Fury's Account Sync](https://www.esoui.com/downloads/info5106.html): Bring deine anderen Accounts auf diesem PC auf den Stand deines Hauptaccounts: Einstellungen, Tastenbelegung, Addon-Einstellungen und Builds.
-- [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html): Mehr Builds, als das Arsenal Plätze hat: unbegrenzt viele Varianten von Fertigkeiten, Leisten, Attributen, Ausrüstung und Championpunkten, geladen mit einer Schritt-für-Schritt-Checkliste.
+- [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html): Mehr Zusammenstellungen, als das Arsenal Plätze hat: unbegrenzt viele Varianten von Fertigkeiten, Leisten, Attributen, Ausrüstung und Championpunkten, geladen mit einer Schritt-für-Schritt-Checkliste.
 - [Fury's Command Center](https://www.esoui.com/downloads/info5131.html): eine kleine Leiste mit Live-Zählern aus all deinen Fury-Addons (Bewerbungen, Bankwarnungen, Schriebe, Inventarplatz und mehr) und ein Fenster mit einer Karte für jedes.
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html): Ein Werkzeugkasten für Offiziere: Bankwarnungen, Mitglieder- und Inaktivitätsberichte, Händler-Wochensummen, Verlosungen, Event-Anmeldungen und Anwerbung.
 - [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html): Jeder Gegenstand, den du besitzt, in einer Liste, über alle Charaktere, die Bank und deine Häuser, mit Export nach Excel.
