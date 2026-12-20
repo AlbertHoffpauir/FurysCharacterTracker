@@ -14,7 +14,7 @@ Este addon pone todos tus personajes en un gran tablero. Puedes ver quién tiene
 
 ## Lo que necesitas
 
-Necesitas tres pequeñas bibliotecas. Son gratuitas, y el addon no se carga sin ellas. Minion 3 no añade las bibliotecas por ti, así que busca cada una en Minion e instálala.
+Necesitas tres pequeñas bibliotecas. Son gratuitas, y el addon no se carga sin ellas. Busca cada una en Minion e instálala.
 
 - [LibAddonMenu-2.0](https://www.esoui.com/downloads/info7-LibAddonMenu.html) (versión 43 o más reciente). Crea la página de ajustes.
 - [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.17.06 o más reciente). Contiene el aspecto, las ventanas emergentes y las ventanas de ajustes que comparten todos los addons de Fury.
