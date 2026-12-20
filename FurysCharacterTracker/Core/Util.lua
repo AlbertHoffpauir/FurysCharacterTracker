@@ -107,7 +107,7 @@ function U.Ago(timestamp)
     local days = U.DaysBetween(timestamp, GetTimeStamp())
     if days <= 0 then return GetString(FURYSCHARACTERTRACKER_TODAY) end
     if days == 1 then return GetString(FURYSCHARACTERTRACKER_YESTERDAY) end
-    return days .. GetString(FURYSCHARACTERTRACKER_DAYS_AGO)
+    return string.format(GetString(FURYSCHARACTERTRACKER_N_DAYS_AGO), days)
 end
 
 -- Splits "a|b|c" into { "a", "b", "c" } (empty parts kept).
