@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.19.05
+- **Translations use the game's own words.** German, French, Spanish, Russian, Japanese and Chinese texts now use the exact terms the game's client shows for its menus, windows, items, stats and qualities (for example German "Fundbericht", Spanish "gremio"). English is unchanged.
+
 ## 2026.12.19.04
 - ESO theme: maxed tiles are light grey and progress bars faint (they were solid white), and the legend and the Start here guide name those colors.
 
