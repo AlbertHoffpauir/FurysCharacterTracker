@@ -17,7 +17,7 @@
 小さなライブラリが3つ必要です。無料で、これがないとアドオンは読み込まれません。Minion でそれぞれを検索してインストールしてください。
 
 - [LibAddonMenu-2.0](https://www.esoui.com/downloads/info7-LibAddonMenu.html)（バージョン43以降）。設定ページを作ります。
-- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html)（2026.12.20.01以降）。すべての Fury アドオンが共有する見た目、ポップアップ、設定ウィンドウが入っています。
+- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html)（2026.12.20.02以降）。すべての Fury アドオンが共有する見た目、ポップアップ、設定ウィンドウが入っています。
 - [LibAsync](https://www.esoui.com/downloads/info2125-LibAsync.html)（3.1.6以降）、作者 votan、Sharlikran、Dack。アドオンの処理を分散させ、ゲームの動きを滑らかに保ちます。
 
 このアドオンはキーボードとマウス用です。ゲームパッドモード向けには作られておらず、テストもしていません。
