@@ -204,7 +204,7 @@ function Win:Initialize()
         self.footer[def.id] = button
     end
 
-    FurysCharacterTracker_WindowLegend:SetText(X.LEGEND)
+    FurysCharacterTracker_WindowLegend:SetText(X.LEGEND)   -- 2026.12.19.04: the ESO theme words it in UI/Fury.lua
     -- 1.5.6: the version sits in the title, and Start here right after it, as in every Fury addon.
     T.SetTitle(FurysCharacterTracker_Window, CT.displayName, CT.version)
     FurysCharacterTracker_WindowSubtitle:SetText("")
@@ -354,11 +354,13 @@ local function CellRect(cell, kind)
     if kind == "tile" then
         -- Above the row's stripe (level 3) and hover highlight (level 5), under the cell text.
         rect = T.Rect(name, cell.row, T.VIOLET, DL_BACKGROUND, 8)
-        rect:SetColor(VIOLET[1], VIOLET[2], VIOLET[3], 0.9)
+        -- 2026.12.19.04: the ESO theme's accent is the game's white text color, so its tile is a
+        -- light grey (white, mostly see-through) that the text stays readable on.
+        rect:SetColor(VIOLET[1], VIOLET[2], VIOLET[3], T.ESO and 0.32 or 0.9)
     else
         -- How far along an in-progress cell is: a faint bar from the left edge.
         rect = T.Rect(name, cell.row, T.VIOLET, DL_BACKGROUND, 7)
-        rect:SetColor(VIOLET[1], VIOLET[2], VIOLET[3], 0.24)
+        rect:SetColor(VIOLET[1], VIOLET[2], VIOLET[3], T.ESO and 0.12 or 0.24)
     end
     rect:SetAnchor(LEFT, cell.row, LEFT, cell.x or 6, 0)
     rect:SetDimensions(cell.w or 10, ROW_HEIGHT - 4)

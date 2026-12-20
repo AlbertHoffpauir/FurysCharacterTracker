@@ -854,3 +854,9 @@ ZO_CreateStringId("FURYSCHARACTERTRACKER_LINE_PROVISIONING", "Provisioning") -- 
 -- The words put into "%s challenges ..." on the Daily tab
 ZO_CreateStringId("FURYSCHARACTERTRACKER_KIND_DAILY", "daily") -- kind word inserted into endeavor lines | short | daily endeavors
 ZO_CreateStringId("FURYSCHARACTERTRACKER_KIND_WEEKLY", "weekly") -- kind word inserted into endeavor lines | short | weekly endeavors
+
+-- 2026.12.19.04: ESO theme wording (the maxed tile is light grey, your pick is white)
+ZO_CreateStringId("FURYSCHARACTERTRACKER_LEGEND_ESO", "|c%sLight|r tile maxed  ·  bar = how far along  ·  |c%s-|r none  ·  |c%swhite|r your pick  ·  |c%samber|r waiting on you  ·  click a name for details  ·  right-click for the menu") -- legend line under the board in the ESO theme, %s = color codes, keep all four in order | one line, ~200 chars, wraps | board colors (ESO theme)
+ZO_CreateStringId("FURYSCHARACTERTRACKER_TILE_LINE_ESO", "Light tile = maxed.   A bar behind a number = how far along.   Dim dash = not started.   White = your own pick.   Amber = waiting on you.") -- guide text line in the Start here guide, ESO theme | wraps | reading the board (ESO theme)
+ZO_CreateStringId("FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO", "1. A light tile means it's maxed. Nothing more to do there.") -- guide step line, ESO theme | no limit | board colors (ESO theme)
+ZO_CreateStringId("FURYSCHARACTERTRACKER_N4_WHITE_ESO", "4. White means something you picked yourself, like a role.") -- guide step line, ESO theme | no limit | board colors (ESO theme)

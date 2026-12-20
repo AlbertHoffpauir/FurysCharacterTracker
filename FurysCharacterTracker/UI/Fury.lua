@@ -12,6 +12,19 @@ LibFury:New({
     settings = function() A.Settings:Open() end,
 })
 
+-- 2026.12.19.04: in the ESO theme the maxed tile is light grey and "your pick" is the game's white,
+-- so the board's legend and the guide line that name the colors say so.
+if A.Theme.ESO and A.TEXT then
+    local H = A.Theme.HEX
+    A.TEXT.LEGEND = string.format(GetString(FURYSCHARACTERTRACKER_LEGEND_ESO), H.VIOLET, H.MUTED, H.BLUE, H.WARN)
+    local old, new = GetString(FURYSCHARACTERTRACKER_VIOLET_TILE_MAXED_A_BAR_BEHIND), GetString(FURYSCHARACTERTRACKER_TILE_LINE_ESO)
+    for _, def in ipairs(A.TEXT.START or {}) do
+        for i, line in ipairs(def.lines or {}) do
+            if line == old then def.lines[i] = new end
+        end
+    end
+end
+
 -- 2026.12.19: the ESO theme for the controls made in XML. T.Window does the window backdrops; this gives
 -- the other XML labels, text boxes and lines the game font and colors (Fury's theme keeps the XML look).
 local XML_LOOK = {

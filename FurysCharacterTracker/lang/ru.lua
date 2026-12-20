@@ -842,3 +842,9 @@ SafeAddString(FURYSCHARACTERTRACKER_LINE_ENCHANTING, "Зачарование", 1
 SafeAddString(FURYSCHARACTERTRACKER_LINE_PROVISIONING, "Снабжение", 1)
 SafeAddString(FURYSCHARACTERTRACKER_KIND_DAILY, "ежедневные", 1)
 SafeAddString(FURYSCHARACTERTRACKER_KIND_WEEKLY, "еженедельные", 1)
+
+-- 2026.12.19.04: ESO theme wording (the maxed tile is light grey, your pick is white)
+SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "|c%sСветлая|r ячейка — максимум  ·  полоса = прогресс  ·  |c%s-|r нет  ·  |c%sбелый|r ваш выбор  ·  |c%sянтарный|r ждёт вас  ·  щёлкните имя для подробностей  ·  правый щелчок — меню", 1)
+SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "Светлая ячейка = максимум.   Полоса за числом = прогресс.   Бледный прочерк = не начато.   Белый = ваш выбор.   Янтарный = ждёт вас.", 1)
+SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. Светлая ячейка — максимум. Там больше нечего делать.", 1)
+SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. Белый — то, что вы выбрали сами, например роль.", 1)
