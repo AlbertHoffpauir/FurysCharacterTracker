@@ -3,6 +3,9 @@
 ## 2026.12.19.04
 - ESO theme: maxed tiles are light grey and progress bars faint (they were solid white), and the legend and the Start here guide name those colors.
 
+## 2026.12.19.03
+- **German texts reviewed.** German wording corrected after a review, so terms match the game's own German. Every English text now carries a short note for translators. English is unchanged.
+
 ## 2026.12.19.02
 - **New: Theme box.** Pick "Fury's theme" or the "ESO theme" (the game's own look) for all Fury addons at once, or for Character Tracker alone. Its board, timers, details, brag card and chat lines follow it after a reload of the UI. Needs LibFury 2026.12.19.05.
 
