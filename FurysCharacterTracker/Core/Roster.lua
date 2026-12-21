@@ -204,7 +204,7 @@ function Roster:SetTracked(id, name, on, data)
     data.hidden = data.hidden or {}
     local hidden = data.hidden
     if on then
-        hidden[id] = nil
+        if id then hidden[id] = nil end   -- characters saved before 1.5.0 have no id
         if name then hidden[name] = nil end
     else
         hidden[id or name] = true

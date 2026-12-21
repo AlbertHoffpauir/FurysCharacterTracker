@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.21.01
+- Full code review, fixes: the settings' account list reads this account's live data (it could show an older copy); the Progress view fills from every part it needs; un-hiding a character with no id no longer errors; column widths follow your UI scale; the weekly question is asked once at a time.
+
 ## 2026.12.20.01
 - **Dates in your language.** Day and month names in dates on screen now come in the game's language instead of always English. English is unchanged. Needs LibFury 2026.12.20.02.
 - **Smoother translations.** Sentences in German, French, Spanish, Russian, Japanese and Chinese that were joined from older pieces were reread and reworded so they read as one natural sentence (word order, agreement, counts, punctuation). English is unchanged.

@@ -53,7 +53,7 @@ CT.VIEWS = {
     { id = "wallet", reads = { "wallet", "account" }, title = GetString(FURYSCHARACTERTRACKER_WALLET_CP), totals = GetString(FURYSCHARACTERTRACKER_TOTAL),
       tip = GetString(FURYSCHARACTERTRACKER_GOLD_TEL_VAR_ALLIANCE_POINTS_WRIT),
       columns = { "name", "class", "role", "gold", "telvar", "ap", "vouchers", "bag", "cp1", "cp2", "cp3" } },
-    { id = "progress", reads = { "progress" }, title = GetString(FURYSCHARACTERTRACKER_PROGRESS), totals = GetString(FURYSCHARACTERTRACKER_TOTAL),
+    { id = "progress", reads = { "progress", "wallet", "skills", "research" }, title = GetString(FURYSCHARACTERTRACKER_PROGRESS), totals = GetString(FURYSCHARACTERTRACKER_TOTAL),
       tip = GetString(FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_GAINED_IN_THE),
       columns = { "name", "class", "delta.gold.7", "delta.gold.30", "delta.playedHours.7", "delta.playedHours.30", "delta.skillPoints.7",
                   "delta.skillPoints.30", "delta.achievementPoints.7", "delta.achievementPoints.30", "delta.research.7", "delta.research.30",

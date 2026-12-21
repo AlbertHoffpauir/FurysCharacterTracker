@@ -682,7 +682,7 @@ local function FitColumns(columns, entries)
         text = tostring(text or ""):gsub("|c%x%x%x%x%x%x", ""):gsub("|r", "")
         local icons = 0
         text = text:gsub("|t(%d+):[^|]*|t", function(size) icons = icons + tonumber(size); return "" end)
-        return measure:GetStringWidth(text) + icons
+        return measure:GetStringWidth(text) / GetUIGlobalScale() + icons
     end
     local need, used, grows = {}, 12, {}
     for i, column in ipairs(columns) do

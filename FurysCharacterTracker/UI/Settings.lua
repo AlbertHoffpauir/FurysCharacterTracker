@@ -96,7 +96,10 @@ local function AccountRosters()
     for _, entry in ipairs(CT.Accounts()) do
         local data = CT.Profile(entry)
         if data then
-            list[#list + 1] = { entry = entry, data = data, home = data == CT.sv, characters = CT.Roster:AccountRoster(data) }
+            -- CT.sv is the saved-settings doorway, never the raw table: your own account is the
+            -- entry CT.Accounts() hands back as CT.home
+            local home = entry == CT.home
+            list[#list + 1] = { entry = entry, data = data, home = home, characters = CT.Roster:AccountRoster(home and CT.sv or data) }
         end
     end
     return list

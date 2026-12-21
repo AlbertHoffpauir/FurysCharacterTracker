@@ -257,9 +257,12 @@ local function Start(queue)
         Got(groupType == ENDLESS_DUNGEON_GROUP_TYPE_SOLO and "archiveSolo" or "archiveDuo")
     end)
     EVENT_MANAGER:RegisterForEvent(name, EVENT_BATTLEGROUND_LEADERBOARD_DATA_RECEIVED, function() Got("battleground") end)
+    local askPending = false
     local function Turnover()
         ready = {}
-        zo_callLater(Ask, 30000)
+        if askPending then return end   -- both weekly events fire together: one round of questions
+        askPending = true
+        zo_callLater(function() askPending = false Ask() end, 30000)
     end
     EVENT_MANAGER:RegisterForEvent(name, EVENT_RAID_OF_THE_WEEK_TURNOVER, Turnover)
     EVENT_MANAGER:RegisterForEvent(name, EVENT_ENDLESS_DUNGEON_OF_THE_WEEK_TURNOVER, Turnover)
