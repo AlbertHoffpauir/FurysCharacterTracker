@@ -73,6 +73,8 @@ if rawget(_G, "FurysArmory") then
             for i, key in ipairs(view.columns) do
                 if key == "classBuild" then table.insert(view.columns, i + 1, "armoryBuild") break end
             end
+            -- 2026.12.21.10 (Albert "yes"): Race, Alliance and Build give room to Armory build and Other class lines
+            view.widths = { race = 76, alliance = 104, classBuild = 74, armoryBuild = 200, classOther = 150 }
         end
     end
 end

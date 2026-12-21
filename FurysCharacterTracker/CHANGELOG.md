@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.21.10
+- Class tab with Fury's Armory Toolset installed: Race, Alliance and Build are narrower, so Armory build and Other class lines show more of their text.
+
 ## 2026.12.21.09
 - The Class tab's last columns (Maxed, Other class lines) no longer run past the window's edge with the Armory build column showing. A tab with more columns than fit now shares the room out, and a wider window gives every column more.
 

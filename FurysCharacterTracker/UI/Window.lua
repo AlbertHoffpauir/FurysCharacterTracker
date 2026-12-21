@@ -678,6 +678,24 @@ local function SpreadColumns(columns)
     return spread
 end
 
+-- 2026.12.21.10: a tab may give a column its own width (view.widths = { [column key] = width }).
+local function ViewWidths(columns, view)
+    if not view.widths then return columns end
+    local own = {}
+    for i, column in ipairs(columns) do
+        local width = view.widths[column.key]
+        if width then
+            local copy = {}
+            for k, v in pairs(column) do copy[k] = v end
+            copy.width = width
+            own[i] = copy
+        else
+            own[i] = column
+        end
+    end
+    return own
+end
+
 local function FitColumns(columns, entries)
     local measure = Win.measure
     if not measure then
@@ -747,7 +765,7 @@ function Win:Refresh()
         entries = SearchEntries(entries, columns, self.search:GetSearch())
         unread = T.SearchRows(unread, self.search:GetSearch(), function(info) return info.name end)
     end
-    columns = FitColumns(SpreadColumns(columns), entries)
+    columns = FitColumns(SpreadColumns(ViewWidths(columns, view)), entries)
     self.columns = columns
     local sort = Board.Sort(view)
 
