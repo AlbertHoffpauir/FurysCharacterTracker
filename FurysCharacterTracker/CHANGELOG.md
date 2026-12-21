@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.21.12
+- Big numbers use the grouping mark of your game language (12,345 in English, 12.345 in German).
+
 ## 2026.12.21.10
 - Class tab with Fury's Armory Toolset installed: Race, Alliance and Build are narrower, so Armory build and Other class lines show more of their text.
 

@@ -35,7 +35,7 @@ end
 
 -- 1234567 -> "1,234,567". Whole numbers only.
 function U.Comma(n)
-    return ZO_CommaDelimitNumber(math.floor((n or 0) + 0.5))
+    return LibFury.Num(math.floor((n or 0) + 0.5))
 end
 
 -- A whole number as text: "5", never "5.0" (the offline viewer's Lua writes whole decimals that way).
@@ -67,8 +67,8 @@ end
 -- "+1,234", "-56", "0"
 function U.Signed(n)
     n = math.floor((n or 0) + 0.5)
-    if n > 0 then return "+" .. ZO_CommaDelimitNumber(n) end
-    if n < 0 then return "-" .. ZO_CommaDelimitNumber(-n) end
+    if n > 0 then return "+" .. LibFury.Num(n) end
+    if n < 0 then return "-" .. LibFury.Num(-n) end
     return "0"
 end
 
@@ -79,7 +79,7 @@ function U.Short(n)
     if n < 0 then n = -n end
     if n >= 1000000 then return string.format("%s%.1fM", sign, math.floor(n / 100000) / 10) end
     if n >= 10000 then return string.format("%s%dk", sign, math.floor(n / 1000)) end
-    return sign .. ZO_CommaDelimitNumber(n)
+    return sign .. LibFury.Num(n)
 end
 
 -- "1 character", "3 characters"
