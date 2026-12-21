@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.21.08
+- With Fury's Armory Toolset installed, the Class tab has an Armory build column: the build that addon last loaded on each character.
+- Armory Toolset can ask which of your characters have a build's class skill lines.
+
 ## 2026.12.21.07
 - The board's tabs are now the shared Fury tabs, the same as in every other Fury window (bolder words when the tabs you track fit; the smaller words as before when they don't).
 - The same words work after every Fury command now: `/fct move` unlocks every Fury window on the game screen so you can drag it, and `options` or `config` open the settings like `settings` does. The help list ends with the same two lines in every Fury addon.

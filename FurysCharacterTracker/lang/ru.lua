@@ -791,5 +791,8 @@ FURYSCHARACTERTRACKER_SH_DONE_OFF = "Выключено: %s.",
 FURYSCHARACTERTRACKER_SH_DONE_NOTHING = "ничего",
 FURYSCHARACTERTRACKER_SH_DONE_NOTE = "Таблица работает, даже если всё выключено. Эти переключатели действуют сразу, без перезагрузки.",
 FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME = "Другие аккаунты на этом ПК: выпадающий список в левом нижнем углу таблицы переключает между ними.",
+FURYSCHARACTERTRACKER_ARMORY_BUILD = "Билд арсенала",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_HEAD = "Билд арсенала: билд, который Fury's Armory Toolset последним загрузил на этом персонаже.",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_NONE = "Билд ещё не записан. Войдите этим персонажем и загрузите билд через Fury's Armory Toolset.",
 }
 for id, text in pairs(strings) do SafeAddString(_G[id], text, 1) end

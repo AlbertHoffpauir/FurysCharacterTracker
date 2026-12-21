@@ -791,5 +791,8 @@ FURYSCHARACTERTRACKER_SH_DONE_OFF = "Ausgeschaltet: %s.",
 FURYSCHARACTERTRACKER_SH_DONE_NOTHING = "nichts",
 FURYSCHARACTERTRACKER_SH_DONE_NOTE = "Die Tafel funktioniert auch, wenn alle aus sind. Diese Schalter wirken sofort, ohne Neuladen.",
 FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME = "Andere Accounts auf diesem PC: Die Auswahlliste unten links auf der Tafel wechselt zwischen ihnen.",
+FURYSCHARACTERTRACKER_ARMORY_BUILD = "Arsenal-Build",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_HEAD = "Arsenal-Build: der Build, den Fury's Armory Toolset zuletzt auf diesem Charakter geladen hat.",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_NONE = "Noch kein Build vermerkt. Logge dich mit diesem Charakter ein und lade einen Build mit Fury's Armory Toolset.",
 }
 for id, text in pairs(strings) do SafeAddString(_G[id], text, 1) end

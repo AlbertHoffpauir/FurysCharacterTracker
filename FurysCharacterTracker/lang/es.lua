@@ -791,5 +791,8 @@ FURYSCHARACTERTRACKER_SH_DONE_OFF = "Desactivado: %s.",
 FURYSCHARACTERTRACKER_SH_DONE_NOTHING = "nada",
 FURYSCHARACTERTRACKER_SH_DONE_NOTE = "El tablero funciona aunque todos estén desactivados. Estos interruptores funcionan al instante, sin recargar.",
 FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME = "Otras cuentas de este PC: la lista desplegable de abajo a la izquierda del tablero cambia entre ellas.",
+FURYSCHARACTERTRACKER_ARMORY_BUILD = "Build de arsenal",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_HEAD = "Build de arsenal: la build que Fury's Armory Toolset cargó por última vez en este personaje.",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_NONE = "Aún no hay ninguna build anotada. Inicia sesión con este personaje y carga una build con Fury's Armory Toolset.",
 }
 for id, text in pairs(strings) do SafeAddString(_G[id], text, 1) end

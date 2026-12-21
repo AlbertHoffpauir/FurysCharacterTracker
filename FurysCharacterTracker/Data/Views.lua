@@ -64,3 +64,15 @@ CT.VIEWS = {
 
 CT.VIEW_BY_ID = {}
 for _, view in ipairs(CT.VIEWS) do CT.VIEW_BY_ID[view.id] = view end
+
+-- 2026.12.21.08 (one-product review, C2): with Armory Toolset installed the Class tab also shows each
+-- character's Armory build (the manifest loads that addon first when it is there).
+if rawget(_G, "FurysArmory") then
+    for _, view in ipairs(CT.VIEWS) do
+        if view.id == "class" then
+            for i, key in ipairs(view.columns) do
+                if key == "classBuild" then table.insert(view.columns, i + 1, "armoryBuild") break end
+            end
+        end
+    end
+end

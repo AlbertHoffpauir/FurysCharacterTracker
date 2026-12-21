@@ -791,5 +791,8 @@ FURYSCHARACTERTRACKER_SH_DONE_OFF = "オフ: %s。",
 FURYSCHARACTERTRACKER_SH_DONE_NOTHING = "なし",
 FURYSCHARACTERTRACKER_SH_DONE_NOTE = "すべてオフでもボードは使えます。これらのスイッチはすぐに反映され、リロードは不要です。",
 FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME = "このPCの他のアカウント: ボード左下のドロップダウンで切り替えます。",
+FURYSCHARACTERTRACKER_ARMORY_BUILD = "武具庫ビルド",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_HEAD = "武具庫ビルド: Fury's Armory Toolset がこのキャラクターで最後に読み込んだビルド。",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_NONE = "まだビルドが記録されていません。このキャラクターでログインし、Fury's Armory Toolset でビルドを読み込んでください。",
 }
 for id, text in pairs(strings) do SafeAddString(_G[id], text, 1) end

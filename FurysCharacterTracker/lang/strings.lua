@@ -805,5 +805,8 @@ FURYSCHARACTERTRACKER_SH_DONE_OFF = "Turned off: %s.",
 FURYSCHARACTERTRACKER_SH_DONE_NOTHING = "nothing",
 FURYSCHARACTERTRACKER_SH_DONE_NOTE = "The board works with all of them off. These switches work right away, with no reload.",
 FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME = "Other accounts on this PC: the drop-down at the bottom left of the board switches between them.",
+FURYSCHARACTERTRACKER_ARMORY_BUILD = "Armory build",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_HEAD = "Armory build: the build Fury's Armory Toolset last loaded on this character.",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_NONE = "No build noted yet. Log in on this character and load a build with Fury's Armory Toolset.",
 }
 for id, text in pairs(strings) do ZO_CreateStringId(id, text) end

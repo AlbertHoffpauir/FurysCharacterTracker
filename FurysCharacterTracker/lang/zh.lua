@@ -791,5 +791,8 @@ FURYSCHARACTERTRACKER_SH_DONE_OFF = "已关闭：%s。",
 FURYSCHARACTERTRACKER_SH_DONE_NOTHING = "无",
 FURYSCHARACTERTRACKER_SH_DONE_NOTE = "即使全部关闭，面板也能正常使用。这些开关立即生效，无需重载。",
 FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME = "这台电脑上的其他账号：用面板左下角的下拉列表在它们之间切换。",
+FURYSCHARACTERTRACKER_ARMORY_BUILD = "军械库配装",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_HEAD = "军械库配装：Fury's Armory Toolset 在此角色上最后加载的配装。",
+FURYSCHARACTERTRACKER_ARMORY_BUILD_NONE = "尚未记录配装。请登录此角色并用 Fury's Armory Toolset 加载一个配装。",
 }
 for id, text in pairs(strings) do SafeAddString(_G[id], text, 1) end

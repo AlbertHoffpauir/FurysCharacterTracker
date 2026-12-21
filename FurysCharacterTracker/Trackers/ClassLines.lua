@@ -74,6 +74,34 @@ local function LineColumn(index)
              end }
 end
 
+-- 2026.12.21.08 (one-product review, C2): for other Fury addons. Every character of the logged-in account
+-- with the class skill lines saved for it: { { id = "<character id>", name = "...", lines = { [lineId] = rank } } }.
+function CT.ClassLineIds()
+    local out = {}
+    for id, c in pairs((CT.sv and CT.sv.characters) or {}) do
+        if c.classLines then
+            local lines = {}
+            for _, text in ipairs(c.classLines) do
+                local p = U.Split(text, "|")
+                if tonumber(p[1]) then lines[tonumber(p[1])] = tonumber(p[3]) or 0 end
+            end
+            out[#out + 1] = { id = tostring(id), name = c.name or tostring(id), lines = lines }
+        end
+    end
+    return out
+end
+
+-- The build Armory Toolset last loaded on a character, or nil. Read when a cell is drawn.
+local function ArmoryBuild(e)
+    local armory = rawget(_G, "FurysArmory")
+    if not (armory and armory.BuildNames) then return nil end
+    local now = GetFrameTimeSeconds()
+    if not CT.armoryBuilds or CT.armoryBuildsAt ~= now then
+        CT.armoryBuilds, CT.armoryBuildsAt = armory.BuildNames(), now
+    end
+    return CT.armoryBuilds[tostring(e.id)]
+end
+
 CT.Track({
     id = "classLines",
     read = function(c)
@@ -106,6 +134,12 @@ CT.Track({
               if not e.c.classLines then return NOT_READ end
               return BuildText(e.c)
           end },
+        { key = "armoryBuild", title = GetString(FURYSCHARACTERTRACKER_ARMORY_BUILD), width = 170, align = "left",
+          head = GetString(FURYSCHARACTERTRACKER_ARMORY_BUILD_HEAD),
+          value = function(e) return ArmoryBuild(e) or "" end,
+          display = function(v) return v ~= "" and v or "-" end,
+          dim = function(v) return v == "" end,
+          tip = function(e) return ArmoryBuild(e) or GetString(FURYSCHARACTERTRACKER_ARMORY_BUILD_NONE) end },
         { key = "classMaxed", title = GetString(FURYSCHARACTERTRACKER_MAXED), width = 62, max = 3,
           head = string.format(GetString(FURYSCHARACTERTRACKER_MAXED_HOW_MANY_OF_THE_THREE_AT_RANK), MAX),
           value = function(e)
