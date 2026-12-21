@@ -38,25 +38,47 @@ local function Due(since, now)
         for _, craft in ipairs(sv.alertResearch ~= false and c.researchCrafts or {}) do
             for _, timer in ipairs(craft.timers or {}) do
                 if timer.endsAt > since and timer.endsAt <= now then
-                    due[#due + 1] = { at = timer.endsAt, view = "traits", text = string.format(GetString(FURYSCHARACTERTRACKER_RESEARCH_DONE), entry.name, suffix,
+                    due[#due + 1] = { at = timer.endsAt, view = "traits", who = entry.name .. suffix, text = string.format(GetString(FURYSCHARACTERTRACKER_RESEARCH_DONE), entry.name, suffix,
                                       timer.item, timer.trait, U.CraftName(craft.craft)) }
                 end
             end
         end
         if sv.alertRiding ~= false and c.ridingReadyAt and c.ridingReadyAt > since and c.ridingReadyAt <= now then
-            due[#due + 1] = { at = c.ridingReadyAt, view = "collections", text = string.format(GetString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2), entry.name, suffix) }
+            due[#due + 1] = { at = c.ridingReadyAt, view = "collections", who = entry.name .. suffix, text = string.format(GetString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2), entry.name, suffix) }
         end
     end)
     table.sort(due, function(a, b) return a.at < b.at end)
     return due
 end
 
+-- 2026.12.21.02 (Albert, C2): one line per kind and check. A single finish keeps its full line;
+-- several become "Research done on 4 characters: A, B, C, D", so a long play day can't fill the
+-- Command Center's inbox (it keeps 100 lines) and push older lines out.
+local function Batch(items, many, view)
+    if #items == 0 then return end
+    if #items == 1 then
+        U.Tell("alerts", "imp", items[1].text)
+        Inbox(items[1].text, view)
+        return
+    end
+    local names, seen = {}, {}
+    for _, item in ipairs(items) do
+        if not seen[item.who] then seen[item.who] = true names[#names + 1] = item.who end
+    end
+    local text = zo_strformat(GetString(many), #names, table.concat(names, ", "))
+    U.Tell("alerts", "imp", text)
+    Inbox(text, view)
+end
+
 function Alerts:Check()
     local now = GetTimeStamp()
+    local research, riding = {}, {}
     for _, item in ipairs(Due(self.since or now, now)) do
-        U.Tell("alerts", "imp", item.text)
-        Inbox(item.text, item.view)
+        local list = item.view == "traits" and research or riding
+        list[#list + 1] = item
     end
+    Batch(research, FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "traits")
+    Batch(riding, FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "collections")
     self.since = now
     CT.Timers:RefreshIfShown()
 end

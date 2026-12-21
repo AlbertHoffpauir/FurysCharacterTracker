@@ -837,3 +837,5 @@ ZO_CreateStringId("FURYSCHARACTERTRACKER_LEGEND_ESO", "|c%sLight|r tile maxed  Â
 ZO_CreateStringId("FURYSCHARACTERTRACKER_TILE_LINE_ESO", "Light tile = maxed.   A bar behind a number = how far along.   Dim dash = not started.   White = your own pick.   Amber = waiting on you.") -- guide text line in the Start here guide, ESO theme | wraps | reading the board (ESO theme)
 ZO_CreateStringId("FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO", "1. A light tile means it's maxed. Nothing more to do there.") -- guide step line, ESO theme | no limit | board colors (ESO theme)
 ZO_CreateStringId("FURYSCHARACTERTRACKER_N4_WHITE_ESO", "4. White means something you picked yourself, like a role.") -- guide step line, ESO theme | no limit | board colors (ESO theme)
+ZO_CreateStringId("FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH", "Research done on <<1>> characters: <<2>>") -- chat + inbox line; <<1>> count (2 or more), <<2>> character names | one line | research finished
+ZO_CreateStringId("FURYSCHARACTERTRACKER_RIDING_READY_BATCH", "Riding lesson ready on <<1>> characters: <<2>>") -- chat + inbox line; <<1>> count (2 or more), <<2>> character names | one line | riding lesson ready

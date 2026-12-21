@@ -48,7 +48,8 @@ CC:RegisterTile({
     glyph = "EsoUI/Art/Inventory/inventory_tabIcon_crafting_up.dds",
     essential = true,
     order = 10,
-    count = function() return select(2, OpenWrits()), "warn" end,
+    -- 2026.12.21.02 (Albert, C4): the number is characters, not writs (6 alts x 7 crafts showed 42)
+    count = function() return #(OpenWrits()), "warn" end,
     line = function()
         local list, total = OpenWrits()
         if total == 0 then return GetString(FURYSCHARACTERTRACKER_ALL_WRITS_DONE_TODAY) end
@@ -86,7 +87,7 @@ CC:RegisterTile({
     addon = ADDON,
     name = GetString(FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_LEFT),
     glyph = "EsoUI/Art/MainMenu/menuBar_journal_up.dds",
-    essential = true,
+    -- 2026.12.21.02 (Albert, C3): no longer on at install (Command Center keeps it on where it was)
     order = 20,
     count = function()
         local done, total = Endeavors()

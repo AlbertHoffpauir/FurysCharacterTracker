@@ -825,3 +825,5 @@ SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "|c%sСветлая|r ячейк
 SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "Светлая ячейка = максимум.   Полоса за числом = прогресс.   Бледный прочерк = не начато.   Белый = ваш выбор.   Янтарный = ждёт вас.", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. Светлая ячейка — максимум. Там больше нечего делать.", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. Белый — то, что вы выбрали сами, например роль.", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "Исследование готово (персонажей: <<1>>): <<2>>", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "Урок верховой езды готов (персонажей: <<1>>): <<2>>", 1)

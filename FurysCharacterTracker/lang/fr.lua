@@ -825,3 +825,5 @@ SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "Tuile |c%sclaire|r au max  ·  
 SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "Tuile claire = au max.   Barre derrière un nombre = avancement.   Tiret grisé = pas commencé.   Blanc = votre propre choix.   Ambre = vous attend.", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. Une tuile claire signifie que c'est au max. Plus rien à faire là.", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. Blanc signifie quelque chose que vous avez choisi vous-même, comme un rôle.", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "Recherche terminée sur <<1>> personnages : <<2>>", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "Leçon d'équitation prête sur <<1>> personnages : <<2>>", 1)

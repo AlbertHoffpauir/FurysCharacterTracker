@@ -825,3 +825,5 @@ SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "|c%s明るい|rタイル 最大
 SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "明るいタイル = 最大。   数字の後ろのバー = 進み具合。   薄いダッシュ = 未着手。   白 = 自分で選んだもの。   琥珀色 = 対応待ち。", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. 明るいタイルは最大という意味です。そこでやることはもうありません。", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. 白はロールのように自分で選んだものです。", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "<<1>>キャラクターで研究完了: <<2>>", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "<<1>>キャラクターで騎乗訓練の準備完了: <<2>>", 1)

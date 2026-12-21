@@ -825,3 +825,5 @@ SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "|c%s亮色|r格 满级  ·  进
 SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "亮色格 = 满级。   数字后面的进度条 = 完成程度。   暗色短横 = 未开始。   白色 = 你自己的选择。   琥珀色 = 等你处理。", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. 亮色格表示已满级。那里不需要再做什么了。", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. 白色表示你自己选择的内容，例如定位。", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "<<1>>个角色研究完成: <<2>>", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "<<1>>个角色可以上骑术课: <<2>>", 1)

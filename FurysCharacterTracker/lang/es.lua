@@ -825,3 +825,5 @@ SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "Casilla |c%sclara|r al máximo 
 SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "Casilla clara = al máximo.   Una barra tras un número = cuánto lleva.   Guion atenuado = sin empezar.   Blanco = tu propia elección.   Ámbar = te espera.", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. Una casilla clara significa que está al máximo. Ahí no queda nada por hacer.", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. Blanco significa algo que elegiste tú, como un rol.", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "Investigación terminada en <<1>> personajes: <<2>>", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "Lección de equitación lista en <<1>> personajes: <<2>>", 1)

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.21.02
+- Research and riding alerts: when several finish in the same minute, one chat line (and one Command Center inbox line) names them all instead of one line each.
+- Command Center: Writs open today counts characters, not writs. Daily endeavors left is no longer on at install (the Command Center keeps it on where it was).
+
 ## 2026.12.21.01
 - Full code review, fixes: the settings' account list reads this account's live data (it could show an older copy); the Progress view fills from every part it needs; un-hiding a character with no id no longer errors; column widths follow your UI scale; the weekly question is asked once at a time.
 

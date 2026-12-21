@@ -825,3 +825,5 @@ SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "|c%sHelle|r Kachel maximal  · 
 SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "Helle Kachel = maximal.   Ein Balken hinter einer Zahl = Fortschritt.   Blasser Strich = nicht begonnen.   Weiß = deine eigene Wahl.   Orange = wartet auf dich.", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. Eine helle Kachel bedeutet: maximiert. Dort gibt es nichts mehr zu tun.", 1)
 SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. Weiß heißt etwas, das du selbst gewählt hast, wie eine Rolle.", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "Analyse fertig auf <<1>> Charakteren: <<2>>", 1)
+SafeAddString(FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "Reitstunde bereit auf <<1>> Charakteren: <<2>>", 1)
