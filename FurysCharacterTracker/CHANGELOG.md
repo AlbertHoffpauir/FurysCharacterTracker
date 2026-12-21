@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.21.09
+- The Class tab's last columns (Maxed, Other class lines) no longer run past the window's edge with the Armory build column showing. A tab with more columns than fit now shares the room out, and a wider window gives every column more.
+
 ## 2026.12.21.08
 - With Fury's Armory Toolset installed, the Class tab has an Armory build column: the build that addon last loaded on each character.
 - Armory Toolset can ask which of your characters have a build's class skill lines.

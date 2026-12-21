@@ -652,17 +652,27 @@ end
 -- may stay cut (Albert: "focus on numbers").
 -- 1.9.15: in a window wider than the old one, the extra room is shared out over the columns
 -- in proportion to their widths.
+-- 2026.12.21.09 (Albert: "the maxed and other class just keep jumping outside the window"): a tab whose
+-- columns add up to more than the row (the Class tab with the Armory build column) shares the
+-- row's room out in proportion too, so the last columns never run past the edge.
 local function SpreadColumns(columns)
-    local extra = RowWidth() - ROW_WIDTH
-    if extra <= 0 then return columns end
     local total = 0
     for _, column in ipairs(columns) do total = total + column.width end
     if total == 0 then return columns end
+    local gaps = 12 + (#columns - 1) * GAP
+    local over = total > ROW_WIDTH - gaps
+    local extra = RowWidth() - ROW_WIDTH
+    if not over and extra <= 0 then return columns end
+    local room = RowWidth() - gaps
     local spread = {}
     for i, column in ipairs(columns) do
         local copy = {}
         for k, v in pairs(column) do copy[k] = v end
-        copy.width = column.width + zo_floor(extra * column.width / total)
+        if over then
+            copy.width = zo_floor(column.width * room / total)
+        else
+            copy.width = column.width + zo_floor(extra * column.width / total)
+        end
         spread[i] = copy
     end
     return spread
