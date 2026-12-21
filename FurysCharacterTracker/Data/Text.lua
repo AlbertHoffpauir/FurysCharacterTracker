@@ -91,7 +91,8 @@ X.START = {
         { GetString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR),
           viewer = GetString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR_2) },
         { GetString(FURYSCHARACTERTRACKER_KEYS_FOR_THE_BOARD_AND_ITS), viewer = false },
-        GetString(FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_ON_THIS_PC_THE),
+        -- 2026.12.21.06: in game the account picker is a drop-down under the board; in the offline viewer it is at the top right.
+        { GetString(FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME), viewer = GetString(FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_ON_THIS_PC_THE) },
         { GetString(FURYSCHARACTERTRACKER_OFFLINE_VIEWER_AND_EXCEL_EXPORT_THE), url = true, viewer = false },
     } },
 }

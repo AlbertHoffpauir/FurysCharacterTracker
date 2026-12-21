@@ -1,3 +1,5 @@
+![Fury's Character Tracker](docs/images/banner.png)
+
 # Fury's Character Tracker
 
 [English](README.md) | [Deutsch](README.de.md) | **Français** | [Español](README.es.md) | [Русский](README.ru.md) | [日本語](README.jp.md) | [简体中文](README.zh.md)
@@ -17,7 +19,7 @@ Cet addon met tous vos personnages sur un seul grand tableau. Vous voyez qui a e
 Il vous faut trois petites bibliothèques. Elles sont gratuites, et l'addon ne se charge pas sans elles. Cherchez chacune dans Minion et installez-la.
 
 - [LibAddonMenu-2.0](https://www.esoui.com/downloads/info7-LibAddonMenu.html) (version 43 ou plus récente). Elle crée la page de paramètres.
-- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.20.02 ou plus récente). Elle contient l'apparence, les fenêtres et les fenêtres de paramètres que partagent tous les addons de Fury.
+- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.21.07 ou plus récente). Elle contient l'apparence, les fenêtres et les fenêtres de paramètres que partagent tous les addons de Fury.
 - [LibAsync](https://www.esoui.com/downloads/info2125-LibAsync.html) (3.1.6 ou plus récente), par votan, Sharlikran et Dack. Elle répartit le travail de l'addon pour que votre jeu reste fluide.
 
 L'addon est conçu pour le clavier et la souris. Il n'est ni conçu ni testé pour le mode manette.
@@ -39,10 +41,21 @@ Commencer ici est une courte visite qui vous présente l'addon une étape à la 
 - Il s'ouvre tout seul la première fois que vous ouvrez le tableau.
 - Vous pouvez faire **Retour**, **Suivant** ou **Passer** à tout moment.
 - Rien ne s'active tout seul. Certains interrupteurs sont marqués **(suggéré)** comme un bon premier essai, mais chacun reste désactivé jusqu'à ce que vous cliquiez dessus.
-- La dernière étape vous dit ce que vous avez activé.
+- La dernière étape liste ce qui est activé et ce qui est désactivé.
 - Vous le voulez encore ? Cliquez sur **Commencer ici** dans la barre de titre du tableau, ou tapez `/fct start`.
 
-Les étapes : ce que fait l'addon, comment ouvrir le tableau, comment le lire, ce que montre chaque onglet, les alertes pendant le jeu, ce qui se passe à la connexion, les extras amusants (minuteurs de recherche, palmarès, Copier pour Discord), le choix de ce qu'il faut suivre, et les outils Windows.
+Les dix étapes :
+
+1. **Bienvenue** : ce que fait l'addon.
+2. **Ouvrir le tableau** : `/fct`, le bouton ou une touche.
+3. **Remplir le tableau** : connectez-vous une fois sur chaque personnage.
+4. **Que reste-t-il à faire aujourd'hui ?** : l'onglet Quotidien, avec un bouton qui l'ouvre.
+5. **Comment lire le tableau** : ce que signifient les couleurs.
+6. **Trouver et trier** : la case Rechercher, le tri et les détails d'un personnage.
+7. **Faites-le vôtre** : les notes, votre propre ordre des lignes et vos choix dans l'onglet Rôles et équipement.
+8. **Laissez-le vous prévenir** : les deux alertes, le résumé à la connexion, l'ouverture du tableau à la connexion et le nombre de lignes de chat.
+9. **Bonus** : les minuteurs de recherche, le palmarès et où trouver le reste.
+10. **Tout est prêt** : ce qui est activé et désactivé, avec des boutons vers le tableau, les réglages et le guide en une page.
 
 ## Comment ouvrir le tableau
 
@@ -68,6 +81,8 @@ Autres choses possibles :
 - Clic droit sur une ligne pour son menu : détails, monter ou descendre, ajouter une note, copier pour Discord, ou le retirer.
 - La ligne du bas compte combien de personnages ont chaque colonne au maximum. Sur Bourse et PC et Progression, elle fait la somme.
 - Les lignes pâles en bas sont des personnages pas encore lus. Connectez-vous une fois sur eux.
+- Tapez dans la case **Rechercher** sous le tableau pour ne montrer que les lignes qui correspondent : un nom, ou n'importe quoi qu'affiche une colonne de cet onglet.
+- Faites glisser le bord du tableau pour l'agrandir ou le réduire.
 
 ## Ce que montre chaque onglet
 
@@ -93,7 +108,7 @@ Autres choses possibles :
 
 ## Vos autres comptes
 
-Le bouton en haut à droite du tableau choisit quel compte et quel serveur vous regardez. Chaque compte qui joue sur ce PC enregistre dans le même fichier, donc chacun apparaît après s'être connecté une fois avec l'addon activé. Un autre compte montre ce qu'il a enregistré la dernière fois qu'il s'est déconnecté.
+La liste déroulante en bas à gauche du tableau, sous les lignes, choisit quel compte et quel serveur vous regardez. Chaque compte qui joue sur ce PC enregistre dans le même fichier, donc chacun apparaît après s'être connecté une fois avec l'addon activé. Un autre compte montre ce qu'il a enregistré la dernière fois qu'il s'est déconnecté.
 
 **Vous jouez avec deux fenêtres de jeu à la fois ?** Le jeu garde un seul fichier enregistré par addon pour tout le PC. Chaque fenêtre de jeu le lit à la connexion et l'écrit à la déconnexion, donc celle qui enregistre en dernier l'emporte. La progression de l'autre fenêtre depuis sa connexion est perdue. C'est vrai pour tout addon qui enregistre entre comptes. Laissez une fenêtre se déconnecter avant que l'autre se connecte.
 
@@ -111,6 +126,8 @@ Ouvrez-les avec l'engrenage en haut du tableau, ou Réglages > Extensions > Fury
 - **Personnages à suivre** : décochez un personnage que vous ne voulez pas sur le tableau. Il n'est pas lu quand vous vous y connectez. Chaque personnage est activé au départ.
 - **Outils Windows** : obtenir les outils, exporter vers Excel, et le fonctionnement de la visionneuse hors ligne.
 - **Messages du chat** : combien de lignes les addons de Fury écrivent dans le chat : Tout, Important seulement, ou Aucun.
+- **Thème** : le thème de Fury (bleu marine et violet) ou le thème ESO (l'apparence du jeu). Il vaut pour tous les addons de Fury à la fois et s'affiche après un rechargement.
+- **Tuiles du Command Center** : seulement si Fury's Command Center est installé. Indique où les tuiles de cet addon s'activent.
 
 ## Outils Windows (facultatif, téléchargement séparé)
 

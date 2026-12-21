@@ -1,3 +1,5 @@
+![Fury's Character Tracker](docs/images/banner.png)
+
 # Fury's Character Tracker
 
 [English](README.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | **Español** | [Русский](README.ru.md) | [日本語](README.jp.md) | [简体中文](README.zh.md)
@@ -17,7 +19,7 @@ Este addon pone todos tus personajes en un gran tablero. Puedes ver quién tiene
 Necesitas tres pequeñas bibliotecas. Son gratuitas, y el addon no se carga sin ellas. Busca cada una en Minion e instálala.
 
 - [LibAddonMenu-2.0](https://www.esoui.com/downloads/info7-LibAddonMenu.html) (versión 43 o más reciente). Crea la página de ajustes.
-- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.20.02 o más reciente). Contiene el aspecto, las ventanas emergentes y las ventanas de ajustes que comparten todos los addons de Fury.
+- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.21.07 o más reciente). Contiene el aspecto, las ventanas emergentes y las ventanas de ajustes que comparten todos los addons de Fury.
 - [LibAsync](https://www.esoui.com/downloads/info2125-LibAsync.html) (3.1.6 o más reciente), de votan, Sharlikran y Dack. Reparte el trabajo del addon para que tu juego siga fluido.
 
 El addon está hecho para teclado y ratón. No está diseñado ni probado para el modo mando.
@@ -39,10 +41,21 @@ Empieza aquí es un recorrido corto que te enseña el addon paso a paso. Cada pa
 - Se abre sola la primera vez que abres el tablero.
 - Puedes ir **Atrás**, **Siguiente** o **Saltar** en cualquier momento.
 - Nada se activa solo. Algunos interruptores llevan la marca **(recomendado)** como buen primer intento, pero cada uno sigue desactivado hasta que haces clic en él.
-- El último paso te dice qué has activado.
+- El último paso enumera lo que está activado y lo que está desactivado.
 - ¿Otra vez? Haz clic en **Empieza aquí** en la barra de título del tablero, o escribe `/fct start`.
 
-Los pasos: qué hace el addon, cómo abrir el tablero, cómo leerlo, qué muestra cada pestaña, avisos mientras juegas, qué pasa al iniciar sesión, extras divertidos (temporizadores de investigación, tarjeta para presumir, Copiar para Discord), elegir qué seguir y las herramientas de Windows.
+Los diez pasos:
+
+1. **Bienvenida**: qué hace el addon.
+2. **Abrir el tablero**: `/fct`, el botón o una tecla.
+3. **Llenar el tablero**: inicia sesión una vez con cada personaje.
+4. **¿Qué queda por hacer hoy?**: la pestaña Diario, con un botón que la abre.
+5. **Cómo leer el tablero**: qué significan los colores.
+6. **Buscar y ordenar**: la casilla Buscar, la ordenación y los detalles de un personaje.
+7. **Hazlo tuyo**: notas, tu propio orden de filas y tus elecciones en la pestaña Roles y equipo.
+8. **Deja que te avise**: los dos avisos, el resumen al iniciar sesión, abrir el tablero al iniciar sesión y cuántas líneas de chat recibes.
+9. **Extras**: los temporizadores de investigación, la tarjeta para presumir y dónde está lo demás.
+10. **Todo listo**: lo que está activado y desactivado, con botones al tablero, a los ajustes y a la guía de una página.
 
 ## Cómo abrir el tablero
 
@@ -68,6 +81,8 @@ Más cosas que puedes hacer:
 - Clic derecho en una fila para su menú: detalles, subir o bajar, añadir una nota, copiar para Discord o quitarlo.
 - La fila de abajo cuenta cuántos personajes tienen cada columna al máximo. En Monedero y PC y en Progreso las suma.
 - Las filas tenues de abajo son personajes aún sin leer. Inicia sesión una vez con ellos.
+- Escribe en la casilla **Buscar** bajo el tablero para mostrar solo las filas que coinciden: un nombre, o cualquier cosa que diga una columna de esa pestaña.
+- Arrastra el borde del tablero para hacerlo más grande o más pequeño.
 
 ## Qué muestra cada pestaña
 
@@ -93,7 +108,7 @@ Más cosas que puedes hacer:
 
 ## Tus otras cuentas
 
-El botón de arriba a la derecha del tablero elige qué cuenta y servidor estás viendo. Todas las cuentas que juegan en este PC guardan en el mismo archivo, así que cada una aparece después de iniciar sesión una vez con el addon activado. Otra cuenta muestra lo que guardó la última vez que cerró sesión.
+La lista desplegable de abajo a la izquierda del tablero, bajo las filas, elige qué cuenta y servidor estás viendo. Todas las cuentas que juegan en este PC guardan en el mismo archivo, así que cada una aparece después de iniciar sesión una vez con el addon activado. Otra cuenta muestra lo que guardó la última vez que cerró sesión.
 
 **¿Juegas con dos ventanas del juego a la vez?** El juego guarda un archivo por addon para todo el PC. Cada ventana del juego lo lee al iniciar sesión y lo escribe al cerrar sesión, así que gana la que guarda la última. El progreso de la otra ventana desde su inicio de sesión se pierde. Esto pasa con todos los addons que guardan datos entre cuentas. Deja que una ventana cierre sesión antes de que la otra la inicie.
 
@@ -111,6 +126,8 @@ El addon puede avisarte en el chat cuando termina una investigación o una lecci
 - **Personajes que seguir**: desmarca un personaje que no quieras en el tablero. No se lee cuando inicias sesión con él. Todos los personajes empiezan activados.
 - **Herramientas de Windows**: conseguir las herramientas, exportar a Excel y cómo funciona el visor sin conexión.
 - **Mensajes del chat**: cuántas líneas de chat escriben los addons de Fury: Todo, Solo lo importante o Nada.
+- **Tema**: el tema de Fury (azul marino y violeta) o el tema de ESO (el aspecto del juego). Vale para todos los addons de Fury a la vez y se ve tras recargar.
+- **Fichas del Command Center**: solo con Fury's Command Center instalado. Dice dónde se activan las fichas de este addon.
 
 ## Herramientas de Windows (opcionales, descarga aparte)
 

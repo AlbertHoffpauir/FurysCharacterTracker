@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.21.06
+- **Start here guide rebuilt.** Ten short steps in plain words, one subject each: open the board, fill it, the Daily tab (with a button that opens it), the colors, the Search box and sorting, your own notes and picks (with a button to Roles & gear), the alerts and the login options in one step, and the extras. "What each tab shows", "Pick what to track" and "Windows tools" are now one pointer line each. The last step lists what is on and what is off.
+- Fixed texts: the account picker is the drop-down at the bottom left of the board (the guide and "How the board works" said top right); keys are under Controls > Fury's Addons (/fct help and "How the board works" still named the old place); "How the board works" no longer says every alert starts off.
+- All seven languages. Texts the guide no longer uses were removed.
+
 ## 2026.12.21.05
 - A change the tracker was still waiting to read (a few seconds after it happens, or after a fight) is now saved when you log out or /reloadui; before, it could be lost.
 - The daily writ reset time on the board follows the 12 or 24 hour clock picked in Fury's Command Center.

@@ -1,3 +1,5 @@
+![Fury's Character Tracker](docs/images/banner.png)
+
 # Fury's Character Tracker
 
 **English** | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Русский](README.ru.md) | [日本語](README.jp.md) | [简体中文](README.zh.md)
@@ -15,7 +17,7 @@ This addon puts all your characters on one big board. You can see who still has 
 You need three small libraries. They are free, and the addon won't load without them. In Minion, search for each one and install it.
 
 - [LibAddonMenu-2.0](https://www.esoui.com/downloads/info7-LibAddonMenu.html) (version 43 or newer). It makes the settings page.
-- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.20.02 or newer). It holds the look, pop-ups and settings windows that all Fury addons share.
+- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.21.07 or newer). It holds the look, pop-ups and settings windows that all Fury addons share.
 - [LibAsync](https://www.esoui.com/downloads/info2125-LibAsync.html) (3.1.6 or newer), by votan, Sharlikran and Dack. It spreads the addon's work out so your game stays smooth.
 
 The addon is made for keyboard and mouse. It is not built or tested for gamepad mode.
@@ -37,10 +39,21 @@ Start here is a short tour that walks you through the addon one step at a time. 
 - It opens by itself the first time you open the board.
 - You can go **Back**, **Next** or **Skip** at any time.
 - Nothing turns on by itself. Some switches are tagged **(suggested)** as a good first try, but each one stays off until you click it.
-- The last step tells you what you turned on.
+- The last step lists what is on and what is off.
 - Want it again? Click **Start here** in the board's title bar, or type `/fct start`.
 
-The steps: what the addon does, how to open the board, how to read it, what each tab shows, alerts while you play, what happens when you log in, fun extras (research timers, brag card, Copy for Discord), picking what to track, and the Windows tools.
+The ten steps:
+
+1. **Welcome**: what the addon does.
+2. **Open the board**: `/fct`, the button, or a key.
+3. **Fill the board**: log in on each character once.
+4. **What is left to do today?**: the Daily tab, with a button that opens it.
+5. **How to read the board**: what the colors mean.
+6. **Find and sort**: the Search box, sorting, and a character's details.
+7. **Make it yours**: notes, your own row order, and your picks on the Roles & gear tab.
+8. **Let it tell you**: the two alerts, the summary at login, opening the board at login, and how many chat lines you get.
+9. **Extras**: research timers, the brag card, and where to find the rest.
+10. **You're all set**: what is on and what is off, with buttons to the board, the settings and the one-page guide.
 
 ## How to open the board
 
@@ -66,6 +79,8 @@ More things you can do:
 - Right-click a row for its menu: details, move up or down, add a note, copy for Discord, or remove it.
 - The bottom row counts how many characters have each column maxed. On Wallet & CP and Progress it adds them up.
 - Dim rows at the bottom are characters not read yet. Log in on them once.
+- Type in the **Search** box under the board to show only the rows that match: a name, or anything a column on that tab says.
+- Drag the edge of the board to make it bigger or smaller.
 
 ## What each tab shows
 
@@ -91,7 +106,7 @@ More things you can do:
 
 ## Your other accounts
 
-The button at the top right of the board picks which account and server you are looking at. Every account that plays on this PC saves into the same file, so each one shows up after it logs in once with the addon on. Another account shows what it saved the last time it logged out.
+The drop-down at the bottom left of the board, under the rows, picks which account and server you are looking at. Every account that plays on this PC saves into the same file, so each one shows up after it logs in once with the addon on. Another account shows what it saved the last time it logged out.
 
 **Playing two game windows at once?** The game keeps one saved file per addon for the whole PC. Each game window reads it when it logs in and writes it when it logs out, so the one that saves last wins. The other window's progress since its login is lost. This is true for every addon that saves across accounts. Let one window log out before the other logs in.
 
@@ -109,6 +124,8 @@ Open them with the gear at the top of the board, or Settings > Addons > Fury's C
 - **Characters to track**: untick a character you don't want on the board. It is not read when you log in on it. Every character starts on.
 - **Windows tools**: get the tools, export to Excel, and how the offline viewer works.
 - **Chat messages**: how many chat lines Fury addons print: All, Important only, or None.
+- **Theme**: Fury's theme (navy and violet) or the ESO theme (the game's own look). It is for every Fury addon at once and shows after a reload.
+- **Command Center tiles**: only with Fury's Command Center installed. It says where this addon's tiles are switched.
 
 ## Windows tools (optional, separate download)
 

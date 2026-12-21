@@ -4,6 +4,9 @@
 -- guide it replaced is still there, as "How the board works" (last step, and /fct guide).
 -- 2026.12.18.01: rewritten in plain words, one idea per step, every feature covered. The switches
 -- and buttons stay in the steps so you try things while you read.
+-- 2026.12.21.06: rebuilt after the review. The Daily tab, the Search box, notes and picks get a step;
+-- "What each tab shows", "Pick what to track" and "Windows tools" became pointer lines; alerts and
+-- login are one step; the last step lists what is on and what is off.
 local CT = FurysCharacterTracker
 local X = CT.TEXT
 local Walk = {}
@@ -40,32 +43,60 @@ local function Add(controls, more)
     return controls
 end
 
+-- A button that opens the board (on one tab if `view` is given) next to the guide.
+local function BoardButton(name, tooltip, view)
+    return { type = "button", name = name, tooltip = tooltip,
+        func = function()
+            CT.sv.startShown = true   -- the guide is already open: don't restart it on step 1
+            CT.Window:Show(view)
+        end }
+end
+
 local function StepWelcome()
     return { title = GetString(FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER), note = NOTE_FIRST,
-        intro = GetString(FURYSCHARACTERTRACKER_THIS_ADDON_PUTS_EVERY_CHARACTER_YOU),
+        intro = GetString(FURYSCHARACTERTRACKER_SH_WELCOME_INTRO),
         controls = Lines({
-            GetString(LIBFURY_W_HERE_IS_THE_WHOLE_IDEA_IN),
-            GetString(FURYSCHARACTERTRACKER_N1_LOG_IN_ON_EACH_OF),
-            GetString(FURYSCHARACTERTRACKER_N2_TYPE_FCT_IN_CHAT_AND),
-            GetString(FURYSCHARACTERTRACKER_N3_LOOK_AT_THE_BOARD_ANY),
-            GetString(FURYSCHARACTERTRACKER_THAT_S_IT_YOU_NEVER_HAVE),
+            GetString(FURYSCHARACTERTRACKER_SH_WELCOME_1),
+            GetString(FURYSCHARACTERTRACKER_SH_WELCOME_2),
+            GetString(FURYSCHARACTERTRACKER_SH_WELCOME_3),
         }) }
 end
 
 local function StepOpen()
-    return { title = GetString(FURYSCHARACTERTRACKER_HOW_TO_OPEN_THE_BOARD),
-        intro = GetString(FURYSCHARACTERTRACKER_THERE_ARE_THREE_WAYS_TO_OPEN),
+    return { title = GetString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD),
+        intro = GetString(FURYSCHARACTERTRACKER_SH_OPEN_INTRO),
         controls = Add(Lines({
             GetString(FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND),
-            GetString(FURYSCHARACTERTRACKER_N2_SET_A_KEY_PRESS_ESC),
-            GetString(FURYSCHARACTERTRACKER_N3_CLICK_THE_BUTTON_BELOW_TRY),
+            GetString(FURYSCHARACTERTRACKER_SH_OPEN_2),
         }), {
-            { type = "button", name = GetString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD), tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO),
-              func = function()
-                  CT.sv.startShown = true   -- the guide is already open: don't restart it on step 1
-                  CT.Window:Show()
-              end },
+            BoardButton(GetString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD), GetString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO)),
+            { type = "description", text = GetString(FURYSCHARACTERTRACKER_SH_OPEN_KEY) },
         }) }
+end
+
+local function StepFill()
+    return { title = GetString(FURYSCHARACTERTRACKER_SH_FILL_TITLE),
+        intro = GetString(FURYSCHARACTERTRACKER_SH_FILL_INTRO),
+        controls = Lines({
+            GetString(FURYSCHARACTERTRACKER_SH_FILL_1),
+            GetString(FURYSCHARACTERTRACKER_SH_FILL_2),
+            GetString(FURYSCHARACTERTRACKER_SH_FILL_3),
+            GetString(FURYSCHARACTERTRACKER_SH_FILL_UNREAD),
+        }) }
+end
+
+local function StepDaily()
+    return { title = GetString(FURYSCHARACTERTRACKER_SH_DAILY_TITLE),
+        intro = GetString(FURYSCHARACTERTRACKER_SH_DAILY_INTRO),
+        controls = Add({
+            BoardButton(GetString(FURYSCHARACTERTRACKER_SH_DAILY_BUTTON), GetString(FURYSCHARACTERTRACKER_SH_DAILY_BUTTON_TIP), "daily"),
+        }, Lines({
+            GetString(FURYSCHARACTERTRACKER_SH_DAILY_1),
+            GetString(FURYSCHARACTERTRACKER_SH_DAILY_2),
+            GetString(FURYSCHARACTERTRACKER_SH_DAILY_3),
+            GetString(FURYSCHARACTERTRACKER_SH_DAILY_4),
+            GetString(FURYSCHARACTERTRACKER_SH_DAILY_5),
+        })) }
 end
 
 local function StepRead()
@@ -78,54 +109,51 @@ local function StepRead()
             GetString(CT.Theme.ESO and FURYSCHARACTERTRACKER_N4_WHITE_ESO or FURYSCHARACTERTRACKER_N4_BLUE_MEANS_SOMETHING_YOU_PICKED),
             GetString(FURYSCHARACTERTRACKER_N5_AMBER_MEANS_SOMETHING_IS_WAITING),
             GetString(FURYSCHARACTERTRACKER_STUCK_ON_WHAT_SOMETHING_MEANS_REST),
-            GetString(FURYSCHARACTERTRACKER_CLICK_A_COLUMN_TITLE_TO_SORT),
-            GetString(FURYSCHARACTERTRACKER_DIM_ROWS_AT_THE_BOTTOM_ARE),
         }) }
 end
 
-local function StepTabs()
-    return { title = GetString(FURYSCHARACTERTRACKER_WHAT_EACH_TAB_SHOWS),
-        intro = GetString(FURYSCHARACTERTRACKER_YOU_DON_T_NEED_TO_LEARN),
-        controls = Lines({
-            GetString(FURYSCHARACTERTRACKER_OVERVIEW_THE_QUICK_LOOK_HOW_MANY),
-            GetString(FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_AND_THE_CLASS),
-            GetString(FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING_2),
-            GetString(FURYSCHARACTERTRACKER_RESEARCH_CRAFTING_TRAITS_KNOWN_AND_HOW),
-            GetString(FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL_2),
-            GetString(FURYSCHARACTERTRACKER_WEEKLY_WHO_RAN_THIS_WEEK_S),
-            GetString(FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_MOTIFS_COMPANIONS_AND_TIME),
-            GetString(FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_SKILL_POINTS),
-            GetString(FURYSCHARACTERTRACKER_WALLET_CP_GOLD_OTHER_MONEY_BAG),
-            GetString(FURYSCHARACTERTRACKER_PROGRESS_WHAT_EACH_CHARACTER_GAINED_IN),
-            GetString(FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_NOTES_ON),
+local function StepFind()
+    return { title = GetString(FURYSCHARACTERTRACKER_SH_FIND_TITLE), note = NOTE_MIDDLE,
+        intro = GetString(FURYSCHARACTERTRACKER_SH_FIND_INTRO),
+        controls = Add(Lines({
+            GetString(FURYSCHARACTERTRACKER_SH_FIND_1),
+            GetString(FURYSCHARACTERTRACKER_SH_FIND_2),
+            GetString(FURYSCHARACTERTRACKER_SH_FIND_3),
+        }), {
+            BoardButton(GetString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD), GetString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO)),
         }) }
 end
 
-local function StepAlerts()
-    return { title = GetString(FURYSCHARACTERTRACKER_ALERTS_WHILE_YOU_PLAY), note = NOTE_MIDDLE,
-        intro = GetString(FURYSCHARACTERTRACKER_THE_ADDON_CAN_TELL_YOU_IN),
+local function StepYours()
+    return { title = GetString(FURYSCHARACTERTRACKER_SH_YOURS_TITLE),
+        intro = GetString(FURYSCHARACTERTRACKER_SH_YOURS_INTRO),
+        controls = Add(Lines({
+            GetString(FURYSCHARACTERTRACKER_SH_YOURS_1),
+            GetString(CT.Theme.ESO and FURYSCHARACTERTRACKER_SH_YOURS_2_ESO or FURYSCHARACTERTRACKER_SH_YOURS_2),
+        }), {
+            BoardButton(GetString(FURYSCHARACTERTRACKER_SH_YOURS_BUTTON), GetString(FURYSCHARACTERTRACKER_SH_YOURS_BUTTON_TIP), "sets"),
+            { type = "description", text = GetString(FURYSCHARACTERTRACKER_SH_YOURS_MORE) },
+        }) }
+end
+
+local function StepTell()
+    return { title = GetString(FURYSCHARACTERTRACKER_SH_TELL_TITLE),
+        intro = GetString(FURYSCHARACTERTRACKER_SH_TELL_INTRO),
         controls = {
             Checkbox("alertResearch", true),
             Checkbox("alertRiding", true),
+            Checkbox("loginNotice", true),
+            { type = "description", text = GetString(FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT) },
+            Checkbox("openAtLogin"),
+            { type = "description", text = GetString(FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF) },
             CT.Theme.ChatLines("alerts", GetString(FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE)),
             { type = "description", text = GetString(FURYSCHARACTERTRACKER_CHAT_LINES_PICK_NONE_IF_YOU) },
         } }
 end
 
-local function StepLogin()
-    return { title = GetString(FURYSCHARACTERTRACKER_WHEN_YOU_LOG_IN),
-        intro = GetString(FURYSCHARACTERTRACKER_TWO_THINGS_THE_ADDON_CAN_DO),
-        controls = {
-            Checkbox("loginNotice", true),
-            { type = "description", text = GetString(FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT) },
-            Checkbox("openAtLogin"),
-            { type = "description", text = GetString(FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF) },
-        } }
-end
-
 local function StepExtras()
-    return { title = GetString(FURYSCHARACTERTRACKER_FUN_EXTRAS_TO_TRY),
-        intro = GetString(FURYSCHARACTERTRACKER_UNDER_THE_BOARD_ARE_A_FEW),
+    return { title = GetString(FURYSCHARACTERTRACKER_SH_EXTRAS_TITLE),
+        intro = GetString(FURYSCHARACTERTRACKER_SH_EXTRAS_INTRO),
         controls = {
             { type = "description", text = GetString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS) },
             { type = "button", name = GetString(FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS), tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO),
@@ -133,51 +161,32 @@ local function StepExtras()
             { type = "description", text = GetString(FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON) },
             { type = "button", name = GetString(FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD), tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT),
               func = function() CT.Brag:Show() end },
-            { type = "description", text = GetString(FURYSCHARACTERTRACKER_COPY_FOR_DISCORD_UNDER_THE_BOARD) },
-            { type = "description", text = GetString(FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_THE_BUTTON_AT_THE) },
-        } }
-end
-
-local function StepTrack()
-    return { title = GetString(FURYSCHARACTERTRACKER_PICK_WHAT_TO_TRACK_OPTIONAL),
-        intro = GetString(FURYSCHARACTERTRACKER_DON_T_WANT_EVERY_TAB_OR),
-        controls = Lines({
-            GetString(FURYSCHARACTERTRACKER_N1_OPEN_CHARACTER_TRACKER_SETTINGS_BUTTON),
-            GetString(FURYSCHARACTERTRACKER_N2_CLICK_THE_TABS_TO_TRACK),
-            GetString(FURYSCHARACTERTRACKER_N3_CLICK_THE_CHARACTERS_TO_TRACK),
-            GetString(FURYSCHARACTERTRACKER_EVERYTHING_STARTS_ON_SO_YOU_ONLY),
-        }) }
-end
-
-local function StepTools()
-    return { title = GetString(FURYSCHARACTERTRACKER_WINDOWS_TOOLS_OPTIONAL),
-        intro = GetString(FURYSCHARACTERTRACKER_WANT_TO_SEE_YOUR_BOARD_WITH),
-        controls = {
-            { type = "button", name = GetString(LIBFURY_W_GET_THE_WINDOWS_TOOLS),
+            { type = "description", text = GetString(FURYSCHARACTERTRACKER_SH_EXTRAS_TABS) },
+            { type = "description", text = GetString(FURYSCHARACTERTRACKER_SH_EXTRAS_ACCOUNTS) },
+            { type = "description", text = GetString(FURYSCHARACTERTRACKER_SH_EXTRAS_COPY) },
+            { type = "description", text = GetString(FURYSCHARACTERTRACKER_SH_EXTRAS_TOOLS) },
+            { type = "button", name = GetString(LIBFURY_W_GET_THE_WINDOWS_TOOLS), width = "half",
               tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB),
               func = function() RequestOpenUnsafeURL(CT.toolsUrl) end },
-            { type = "description", text = GetString(FURYSCHARACTERTRACKER_N1_DOWNLOAD_THE_ZIP_AND_UNZIP) },
-            { type = "description", text = GetString(FURYSCHARACTERTRACKER_N2_DOUBLE_CLICK_OPEN_OFFLINE_VIEWER) },
-            { type = "description", text = GetString(FURYSCHARACTERTRACKER_N3_IN_THE_VIEWER_CLICK_SAVE) },
         } }
 end
 
 local function StepDone()
+    -- What is on and what is off, by the names on the switches.
     local function Summary()
-        local names, total = {}, 0
+        local on, off = {}, {}
         for _, switch in ipairs(X.SWITCHES) do
-            total = total + 1
-            if CT.Pages.SwitchOn(switch) then names[#names + 1] = switch.label end
+            local list = CT.Pages.SwitchOn(switch) and on or off
+            list[#list + 1] = switch.label
         end
-        if #names == 0 then
-            return GetString(FURYSCHARACTERTRACKER_YOU_TURNED_NO_EXTRAS_ON_AND)
-        end
-        return string.format(GetString(FURYSCHARACTERTRACKER_YOU_TURNED_ON_OF_NOTHING_HERE), #names, total, table.concat(names, ", "))
+        local nothing = GetString(FURYSCHARACTERTRACKER_SH_DONE_NOTHING)
+        return string.format(GetString(FURYSCHARACTERTRACKER_SH_DONE_ON), #on > 0 and table.concat(on, ", ") or nothing) .. "\n"
+            .. string.format(GetString(FURYSCHARACTERTRACKER_SH_DONE_OFF), #off > 0 and table.concat(off, ", ") or nothing) .. "\n"
+            .. GetString(FURYSCHARACTERTRACKER_SH_DONE_NOTE)
     end
     return { title = GetString(LIBFURY_W_YOURE_ALL_SET), note = NOTE_LAST,
         controls = {
             { type = "description", text = Summary },
-            { type = "description", text = GetString(FURYSCHARACTERTRACKER_NEXT_LOG_IN_ON_EACH_OF) },
             { type = "button", name = GetString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD), width = "half",
               tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT),
               func = function() Walk:Hide() CT.Window:Show() end },
@@ -195,8 +204,8 @@ function Walk:Show()
     if not self.window then
         self.window = CT.Theme.SettingsWindow(nil, {
             title = GetString(FURYSCHARACTERTRACKER_FURY_S_CHARACTER_TRACKER_START_HERE), version = CT.version,
-            steps = { StepWelcome(), StepOpen(), StepRead(), StepTabs(), StepAlerts(), StepLogin(),
-                      StepExtras(), StepTrack(), StepTools(), StepDone() },
+            steps = { StepWelcome(), StepOpen(), StepFill(), StepDaily(), StepRead(), StepFind(),
+                      StepYours(), StepTell(), StepExtras(), StepDone() },
             onDone = function() CT.Refresh() end,
         })
     end

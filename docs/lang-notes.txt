@@ -660,16 +660,7 @@ FURYSCHARACTERTRACKER_THIS_GUIDE_TAKES_ABOUT_TWO_MINUTES	guide note text (first 
 FURYSCHARACTERTRACKER_HALFWAY_THERE_EVERYTHING_FROM_HERE_ON	guide note text (middle page) | long, wraps | setup guide
 FURYSCHARACTERTRACKER_THAT_S_THE_WHOLE_TOUR_EVERYTHING	guide note text (last page) | long, wraps | setup guide
 FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER	guide page title | one line, ~40 chars | setup guide welcome
-FURYSCHARACTERTRACKER_THIS_ADDON_PUTS_EVERY_CHARACTER_YOU	guide intro text | long, wraps | setup guide
-FURYSCHARACTERTRACKER_N1_LOG_IN_ON_EACH_OF	guide step line | no limit | setup guide
-FURYSCHARACTERTRACKER_N2_TYPE_FCT_IN_CHAT_AND	guide step line | no limit | setup guide, slash command
-FURYSCHARACTERTRACKER_N3_LOOK_AT_THE_BOARD_ANY	guide step line | no limit | setup guide
-FURYSCHARACTERTRACKER_THAT_S_IT_YOU_NEVER_HAVE	guide text line | no limit | setup guide
-FURYSCHARACTERTRACKER_HOW_TO_OPEN_THE_BOARD	guide page title | one line, ~40 chars | open the board
-FURYSCHARACTERTRACKER_THERE_ARE_THREE_WAYS_TO_OPEN	guide intro text | long, wraps | open the board
 FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND	guide step line | no limit | open the board, slash command
-FURYSCHARACTERTRACKER_N2_SET_A_KEY_PRESS_ESC	guide step line | no limit | key bindings (Controls menu)
-FURYSCHARACTERTRACKER_N3_CLICK_THE_BUTTON_BELOW_TRY	guide step line | no limit | open the board
 FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO	LAM button tooltip | long, wraps | open the board
 FURYSCHARACTERTRACKER_HOW_TO_READ_THE_BOARD	guide page title | one line, ~40 chars | reading the board
 FURYSCHARACTERTRACKER_EACH_ROW_IS_ONE_CHARACTER_EACH	guide intro text | long, wraps | reading the board, tab names
@@ -679,50 +670,15 @@ FURYSCHARACTERTRACKER_N3_A_DIM_DASH_MEANS_NOT	guide step line | no limit | board
 FURYSCHARACTERTRACKER_N4_BLUE_MEANS_SOMETHING_YOU_PICKED	guide step line | no limit | board colors
 FURYSCHARACTERTRACKER_N5_AMBER_MEANS_SOMETHING_IS_WAITING	guide step line | no limit | board colors
 FURYSCHARACTERTRACKER_STUCK_ON_WHAT_SOMETHING_MEANS_REST	guide text line | no limit | tooltips
-FURYSCHARACTERTRACKER_CLICK_A_COLUMN_TITLE_TO_SORT	guide text line | no limit | sorting and context menu
-FURYSCHARACTERTRACKER_DIM_ROWS_AT_THE_BOTTOM_ARE	guide text line | no limit | characters not scanned yet
-FURYSCHARACTERTRACKER_WHAT_EACH_TAB_SHOWS	guide page title | one line, ~40 chars | board tabs
-FURYSCHARACTERTRACKER_YOU_DON_T_NEED_TO_LEARN	guide intro text | long, wraps | board tabs
-FURYSCHARACTERTRACKER_OVERVIEW_THE_QUICK_LOOK_HOW_MANY	guide text line, starts with tab name | no limit | Overview tab
-FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_AND_THE_CLASS	guide text line, starts with tab name | no limit | Class tab
-FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING_2	guide text line, starts with tab names | no limit | skill line tabs
-FURYSCHARACTERTRACKER_RESEARCH_CRAFTING_TRAITS_KNOWN_AND_HOW	guide text line, starts with tab name | no limit | Research tab, crafting traits
-FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL_2	guide text line, starts with tab name | no limit | Daily tab
-FURYSCHARACTERTRACKER_WEEKLY_WHO_RAN_THIS_WEEK_S	guide text line, starts with tab name | no limit | Weekly tab, trial and arena
-FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_MOTIFS_COMPANIONS_AND_TIME	guide text line, starts with tab name | no limit | Collections tab
-FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_SKILL_POINTS	guide text line, starts with tab name | no limit | Skill points tab
-FURYSCHARACTERTRACKER_WALLET_CP_GOLD_OTHER_MONEY_BAG	guide text line, starts with tab name | no limit | Wallet & CP tab
-FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_NOTES_ON	guide text line, starts with tab name | no limit | Roles & gear tab
-FURYSCHARACTERTRACKER_THE_ADDON_CAN_TELL_YOU_IN	guide intro text | long, wraps | chat alerts
 FURYSCHARACTERTRACKER_CHAT_LINES_PICK_NONE_IF_YOU	guide description | long, wraps | chat alerts
-FURYSCHARACTERTRACKER_WHEN_YOU_LOG_IN	guide page title | one line, ~40 chars | login options
-FURYSCHARACTERTRACKER_TWO_THINGS_THE_ADDON_CAN_DO	guide intro text | long, wraps | login options
 FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT	guide description | long, wraps | login summary chat line
 FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF	guide description | long, wraps | open board at login
-FURYSCHARACTERTRACKER_FUN_EXTRAS_TO_TRY	guide page title | one line, ~40 chars | board extras
-FURYSCHARACTERTRACKER_UNDER_THE_BOARD_ARE_A_FEW	guide intro text | long, wraps | board extras buttons
 FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS	guide description | long, wraps | Research timers window
 FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS	LAM button in guide | ~30 chars, cut off | Research timers window
 FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO	tooltip: Show research timers button, setup guide | long, wraps | research timers, slash command
 FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON	text in setup guide (board tools step) | long, wraps | brag card summary screen
 FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD	button in the setup guide, full width | ~30 chars, cut off if longer | brag card summary screen
 FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT	tooltip: Show the brag card button, setup guide | long, wraps | brag card, slash command
-FURYSCHARACTERTRACKER_COPY_FOR_DISCORD_UNDER_THE_BOARD	text in setup guide (board tools step) | long, wraps | copy board tab as text for Discord
-FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_THE_BUTTON_AT_THE	text in setup guide (board tools step) | long, wraps | account and server picker on the board
-FURYSCHARACTERTRACKER_PICK_WHAT_TO_TRACK_OPTIONAL	step title in the setup guide window | one line, ~40 chars | choose tracked tabs and characters
-FURYSCHARACTERTRACKER_DON_T_WANT_EVERY_TAB_OR	step intro text in the setup guide | long, wraps | turn off tabs or characters to track
-FURYSCHARACTERTRACKER_N1_OPEN_CHARACTER_TRACKER_SETTINGS_BUTTON	step line in setup guide | long, wraps | open addon settings
-FURYSCHARACTERTRACKER_N2_CLICK_THE_TABS_TO_TRACK	step line in setup guide; Tabs to track = settings name | long, wraps | tracked tabs
-FURYSCHARACTERTRACKER_N3_CLICK_THE_CHARACTERS_TO_TRACK	step line in setup guide; Characters to track = settings name | long, wraps | tracked characters
-FURYSCHARACTERTRACKER_EVERYTHING_STARTS_ON_SO_YOU_ONLY	line in setup guide, after the numbered steps | long, wraps | tracked tabs and characters
-FURYSCHARACTERTRACKER_WINDOWS_TOOLS_OPTIONAL	step title in the setup guide window | one line, ~40 chars | separate Windows PC tools download
-FURYSCHARACTERTRACKER_WANT_TO_SEE_YOUR_BOARD_WITH	step intro text in the setup guide | long, wraps | offline viewer and Excel export tools
-FURYSCHARACTERTRACKER_N1_DOWNLOAD_THE_ZIP_AND_UNZIP	step line in setup guide; folder path stays English | long, wraps | installing the Windows tools
-FURYSCHARACTERTRACKER_N2_DOUBLE_CLICK_OPEN_OFFLINE_VIEWER	step line in setup guide; file name stays English | long, wraps | offline board viewer in a web browser
-FURYSCHARACTERTRACKER_N3_IN_THE_VIEWER_CLICK_SAVE	step line in setup guide; Save for Excel is an English button, viewer | long, wraps | Excel export
-FURYSCHARACTERTRACKER_YOU_TURNED_NO_EXTRAS_ON_AND	last-step summary in setup guide, no alerts picked | long, wraps | optional alerts
-FURYSCHARACTERTRACKER_YOU_TURNED_ON_OF_NOTHING_HERE	last-step summary in setup guide; %d of %d, then list of extras | long, wraps | optional alerts
-FURYSCHARACTERTRACKER_NEXT_LOG_IN_ON_EACH_OF	last-step text in setup guide | long, wraps | first data read per character
 FURYSCHARACTERTRACKER_OPENS_CHARACTER_TRACKER_SETTINGS_WHERE_EVERY	tooltip: Open settings button, setup guide | long, wraps | addon settings, slash command
 FURYSCHARACTERTRACKER_ONE_PAGE_ON_READING_THE_BOARD	tooltip: How the board works button, setup guide | long, wraps | board help page, slash command
 FURYSCHARACTERTRACKER_WANT_THIS_GUIDE_AGAIN_LATER_CLICK	last-step text in setup guide; Start here = title bar button | long, wraps | reopen the guide
@@ -786,3 +742,51 @@ FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO	guide step line, ESO theme | no limit | 
 FURYSCHARACTERTRACKER_N4_WHITE_ESO	guide step line, ESO theme | no limit | board colors (ESO theme)
 FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH	chat + inbox line; <<1>> count (2 or more), <<2>> character names | one line | research finished
 FURYSCHARACTERTRACKER_RIDING_READY_BATCH	chat + inbox line; <<1>> count (2 or more), <<2>> character names | one line | riding lesson ready
+FURYSCHARACTERTRACKER_SH_WELCOME_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_WELCOME_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_WELCOME_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_WELCOME_3	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_OPEN_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_OPEN_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_OPEN_KEY	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FILL_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FILL_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FILL_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FILL_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FILL_3	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FILL_UNREAD	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_BUTTON	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_BUTTON_TIP	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_3	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_4	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DAILY_5	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FIND_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FIND_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FIND_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FIND_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_FIND_3	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_YOURS_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_YOURS_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_YOURS_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_YOURS_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_YOURS_2_ESO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_YOURS_BUTTON	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_YOURS_BUTTON_TIP	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_YOURS_MORE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_TELL_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_TELL_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_EXTRAS_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_EXTRAS_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_EXTRAS_TABS	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_EXTRAS_ACCOUNTS	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_EXTRAS_COPY	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_EXTRAS_TOOLS	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DONE_ON	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DONE_OFF	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DONE_NOTHING	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_DONE_NOTE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide

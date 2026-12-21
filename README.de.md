@@ -1,3 +1,5 @@
+![Fury's Character Tracker](docs/images/banner.png)
+
 # Fury's Character Tracker
 
 [English](README.md) | **Deutsch** | [Français](README.fr.md) | [Español](README.es.md) | [Русский](README.ru.md) | [日本語](README.jp.md) | [简体中文](README.zh.md)
@@ -17,7 +19,7 @@ Dieses Addon bringt alle deine Charaktere auf eine große Tafel. Du siehst, wer 
 Du brauchst drei kleine Bibliotheken. Sie sind kostenlos, und ohne sie lädt das Addon nicht. Suche in Minion nach jeder einzelnen und installiere sie.
 
 - [LibAddonMenu-2.0](https://www.esoui.com/downloads/info7-LibAddonMenu.html) (Version 43 oder neuer). Sie erstellt die Einstellungsseite.
-- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.20.02 oder neuer). Sie enthält den Look, die Fenster und Einstellungsfenster, die alle Fury-Addons teilen.
+- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.21.07 oder neuer). Sie enthält den Look, die Fenster und Einstellungsfenster, die alle Fury-Addons teilen.
 - [LibAsync](https://www.esoui.com/downloads/info2125-LibAsync.html) (3.1.6 oder neuer), von votan, Sharlikran und Dack. Sie verteilt die Arbeit des Addons, damit dein Spiel flüssig bleibt.
 
 Das Addon ist für Tastatur und Maus gemacht. Für den Gamepad-Modus ist es weder gebaut noch getestet.
@@ -39,10 +41,21 @@ Hier starten ist eine kurze Tour, die dich Schritt für Schritt durch das Addon 
 - Sie öffnet sich von selbst, wenn du die Tafel zum ersten Mal öffnest.
 - Du kannst jederzeit **Zurück**, **Weiter** oder **Überspringen** wählen.
 - Nichts schaltet sich von selbst ein. Manche Schalter sind als **(empfohlen)** markiert, als guter erster Versuch, aber jeder bleibt aus, bis du ihn anklickst.
-- Der letzte Schritt zeigt dir, was du eingeschaltet hast.
+- Der letzte Schritt listet auf, was ein- und was ausgeschaltet ist.
 - Noch einmal? Klicke **Hier starten** in der Titelleiste der Tafel, oder gib `/fct start` ein.
 
-Die Schritte: was das Addon tut, wie man die Tafel öffnet, wie man sie liest, was jeder Reiter zeigt, Meldungen beim Spielen, was beim Einloggen passiert, nette Extras (Analysetimer, Prahlkarte, Für Discord kopieren), auswählen, was erfasst wird, und die Windows-Tools.
+Die zehn Schritte:
+
+1. **Willkommen**: was das Addon tut.
+2. **Tafel öffnen**: `/fct`, der Knopf oder eine Taste.
+3. **Die Tafel füllen**: einmal auf jedem Charakter einloggen.
+4. **Was ist heute noch zu tun?**: der Reiter Täglich, mit einem Knopf, der ihn öffnet.
+5. **So liest du die Tafel**: was die Farben bedeuten.
+6. **Finden und sortieren**: das Feld Suchen, Sortieren und die Details eines Charakters.
+7. **Mach sie zu deiner**: Notizen, deine eigene Reihenfolge und deine Wahl auf dem Reiter Rollen & Ausrüstung.
+8. **Lass es dir Bescheid sagen**: die zwei Meldungen, die Zusammenfassung beim Einloggen, Tafel beim Einloggen öffnen und wie viele Chatzeilen du bekommst.
+9. **Extras**: Analysetimer, die Prahlkarte und wo du den Rest findest.
+10. **Alles bereit**: was ein- und was ausgeschaltet ist, mit Knöpfen zur Tafel, zu den Einstellungen und zur einseitigen Anleitung.
 
 ## So öffnest du die Tafel
 
@@ -68,6 +81,8 @@ Was du noch tun kannst:
 - Rechtsklicke eine Zeile für ihr Menü: Details, nach oben oder nach unten, eine Notiz hinzufügen, für Discord kopieren oder entfernen.
 - Die unterste Zeile zählt, wie viele Charaktere jede Spalte maximiert haben. Auf Geldbörse & CP und Fortschritt zählt sie alles zusammen.
 - Blasse Zeilen unten sind Charaktere, die noch nicht gelesen wurden. Logge dich einmal auf ihnen ein.
+- Tippe in das Feld **Suchen** unter der Tafel, um nur die passenden Zeilen zu zeigen: ein Name oder irgendetwas, das eine Spalte auf diesem Reiter zeigt.
+- Ziehe am Rand der Tafel, um sie größer oder kleiner zu machen.
 
 ## Was jeder Reiter zeigt
 
@@ -93,7 +108,7 @@ Was du noch tun kannst:
 
 ## Deine anderen Accounts
 
-Der Knopf oben rechts auf der Tafel wählt, welchen Account und Server du ansiehst. Jeder Account, der auf diesem PC spielt, speichert in dieselbe Datei, also erscheint jeder, nachdem er sich einmal mit dem Addon eingeloggt hat. Ein anderer Account zeigt, was er beim letzten Abmelden gespeichert hat.
+Die Auswahlliste unten links auf der Tafel, unter den Zeilen, wählt, welchen Account und Server du ansiehst. Jeder Account, der auf diesem PC spielt, speichert in dieselbe Datei, also erscheint jeder, nachdem er sich einmal mit dem Addon eingeloggt hat. Ein anderer Account zeigt, was er beim letzten Abmelden gespeichert hat.
 
 **Spielst du mit zwei Spielfenstern gleichzeitig?** Das Spiel behält eine Speicherdatei pro Addon für den ganzen PC. Jedes Spielfenster liest sie beim Einloggen und schreibt sie beim Abmelden, also gewinnt das Fenster, das zuletzt speichert. Der Fortschritt des anderen Fensters seit seinem Einloggen geht verloren. Das gilt für jedes Addon, das über Accounts hinweg speichert. Lass ein Fenster sich abmelden, bevor sich das andere einloggt.
 
@@ -111,6 +126,8 @@ Das Addon kann dir im Chat sagen, wenn eine Analyse fertig ist oder eine Reitstu
 - **Zu erfassende Charaktere**: Entferne das Häkchen bei einem Charakter, den du nicht auf der Tafel willst. Er wird nicht gelesen, wenn du dich auf ihm einloggst. Jeder Charakter ist anfangs an.
 - **Windows-Tools**: die Tools holen, nach Excel exportieren, und wie der Offline-Viewer funktioniert.
 - **Chatnachrichten**: wie viele Chatzeilen Fury-Addons ausgeben: Alle, Nur wichtige oder Keine.
+- **Design**: Fury-Design (Marineblau und Violett) oder ESO-Design (das Aussehen des Spiels). Es gilt für alle Fury-Addons zugleich und zeigt sich nach einem Neuladen.
+- **Command-Center-Kacheln**: nur mit installiertem Fury's Command Center. Hier steht, wo die Kacheln dieses Addons geschaltet werden.
 
 ## Windows-Tools (optional, separater Download)
 
