@@ -616,7 +616,10 @@ function Win:Warm()
     if self.warmed or not CT.sv.boardOpened or not self.control:IsHidden() then return end
     self.warmed = true
     local view = CurrentView()
-    local count = zo_max(#Board.Columns(view), 3)
+    -- 2026.12.21.04 (ESO Profiler: the first click on another tab took 0.34 s, making cells): the
+    -- rows get as many cells as the widest tab you track, not only the tab the board opens on.
+    local count = 3
+    for _, other in ipairs(Board.Views()) do count = zo_max(count, #Board.Columns(other)) end
     local entries, unread = Board.Rows(view)
     local fit = math.ceil(self.list:GetHeight() / ROW_HEIGHT) + 1
     if fit < 2 then fit = 20 end
