@@ -1,6 +1,8 @@
-![Fury's Character Tracker](docs/images/banner.png)
+![Fury's Character Toolset](docs/images/banner.png)
 
-# Fury's Character Tracker
+# Fury's Character Toolset
+
+Formerly Fury's Character Tracker. Its folder in AddOns is still `FurysCharacterTracker`.
 
 **English** | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Русский](README.ru.md) | [日本語](README.jp.md) | [简体中文](README.zh.md)
 
@@ -58,7 +60,7 @@ The ten steps:
 ## How to open the board
 
 - Type `/fct` and press Enter.
-- Or set a key: press Esc, click **Controls**, then click **Fury's Addons**. Under **Fury's Character Tracker**, click the empty box next to the board and press a key. You can also set keys for the brag card and the research timers there.
+- Or set a key: press Esc, click **Controls**, then click **Fury's Addons**. Under **Fury's Character Toolset**, click the empty box next to the board and press a key. You can also set keys for the brag card and the research timers there.
 - Type `/fct` followed by a tab name to open that tab straight away, for example `/fct daily` or `/fct wallet`.
 
 ## How to read the board
@@ -116,7 +118,7 @@ The addon can tell you in chat when research finishes or a riding lesson is read
 
 ## Settings
 
-Open them with the gear at the top of the board, or Settings > Addons > Fury's Character Tracker, or `/fct settings`. Each feature has its own box. Click a box to open it.
+Open them with the gear at the top of the board, or Settings > Addons > Fury's Character Toolset, or `/fct settings`. Each feature has its own box. Click a box to open it.
 
 - **Alerts while you play**: the research and riding alerts, the summary at login, and how chatty they are.
 - **Board**: open the board every time you log in, and put every window back in the middle of the screen.
@@ -129,7 +131,7 @@ Open them with the gear at the top of the board, or Settings > Addons > Fury's C
 
 ## Windows tools (optional, separate download)
 
-The offline viewer and the Excel export run outside the game, so they are a separate free download called **Fury's Character Tracker Windows Tools**. You don't need them to use the board.
+The offline viewer and the Excel export run outside the game, so they are a separate free download called **Fury's Character Toolset Windows Tools**. You don't need them to use the board.
 
 1. In game, click **Get the Windows tools** in the settings, or type `/fct tools`. The game asks before it opens your browser. You can also use the link on the ESOUI page.
 2. Unzip the download into any folder, for example Documents\Elder Scrolls Online.
@@ -160,7 +162,7 @@ On a Mac, or without the tools: the export rows are in the saved data file, as l
 
 ## Questions
 
-**A character is missing.** Log in on it once with the addon on. If you removed it before, turn it back on in Character Tracker settings > Characters to track.
+**A character is missing.** Log in on it once with the addon on. If you removed it before, turn it back on in Character Toolset settings > Characters to track.
 
 **The numbers are old.** A character only updates when you log in on it. Research and riding timers keep counting for all of them.
 
@@ -198,7 +200,7 @@ With [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) inst
 - [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html): more builds than the armory has slots: unlimited variations of skills, bars, attributes, gear and champion points, loaded with a step-by-step checklist.
 - [Fury's Command Center](https://www.esoui.com/downloads/info5131.html): a small strip of live counts from all your Fury addons (applications, bank alerts, writs, bag space and more), and one window with a card for each.
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html): an officer's toolkit: bank alerts, member and inactivity reports, trader week totals, raffles, event sign-ups and recruiting.
-- [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html): every item you own in one list, across all your characters, the bank and your houses, with export to Excel.
+- [Fury's Inventory Toolset](https://www.esoui.com/downloads/info5099.html): every item you own in one list, across all your characters, the bank and your houses, with export to Excel.
 - [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html): small comforts for everyday play: Select all when you deconstruct, a fishing bite alert with the right bait, a queue alert and a lock for everything you wear.
 - [Fury's Tank Toolset](https://www.esoui.com/downloads/info5134-FurysTankTools.html): for tanks: a warning when your target isn't taunted, a taunt list with timers, a meter, a page with your mitigation against the caps, and a full breakdown of every fight you can save.
 

@@ -1,6 +1,8 @@
-![Fury's Character Tracker](docs/images/banner.png)
+![Fury's Character Toolset](docs/images/banner.png)
 
-# Fury's Character Tracker
+# Fury's Character Toolset
+
+旧名 Fury's Character Tracker。AddOns 内のフォルダー名は今も `FurysCharacterTracker` です。
 
 [English](README.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Русский](README.ru.md) | **日本語** | [简体中文](README.zh.md)
 
@@ -60,7 +62,7 @@
 ## ボードの開き方
 
 - `/fct` と入力して Enter を押します。
-- またはキーを設定します: Esc を押して **操作** をクリックし、次に **Fury's Addons** をクリックします。**Fury's Character Tracker** の下で、ボードの横の空欄をクリックしてキーを押します。自慢カードと研究タイマーのキーもそこで設定できます。
+- またはキーを設定します: Esc を押して **操作** をクリックし、次に **Fury's Addons** をクリックします。**Fury's Character Toolset** の下で、ボードの横の空欄をクリックしてキーを押します。自慢カードと研究タイマーのキーもそこで設定できます。
 - `/fct` に続けてタブ名を入力すると、そのタブが直接開きます。たとえば `/fct daily` や `/fct wallet`。
 
 ## ボードの見方
@@ -118,7 +120,7 @@
 
 ## 設定
 
-ボード上部の歯車、設定 > アドオン > Fury's Character Tracker、または `/fct settings` で開きます。機能ごとに専用の欄があります。欄をクリックすると開きます。
+ボード上部の歯車、設定 > アドオン > Fury's Character Toolset、または `/fct settings` で開きます。機能ごとに専用の欄があります。欄をクリックすると開きます。
 
 - **プレイ中の通知**: 研究と騎乗の通知、ログイン時のまとめ、そして表示の多さ。
 - **ボード**: ログインのたびにボードを開く、すべてのウィンドウを画面中央に戻す。
@@ -131,7 +133,7 @@
 
 ## Windowsツール（任意、別途ダウンロード）
 
-オフラインビューアーとExcelエクスポートはゲームの外で動くので、**Fury's Character Tracker Windows Tools** という別の無料ダウンロードになっています。ボードを使うだけなら必要ありません。
+オフラインビューアーとExcelエクスポートはゲームの外で動くので、**Fury's Character Toolset Windows Tools** という別の無料ダウンロードになっています。ボードを使うだけなら必要ありません。
 
 1. ゲーム内で、設定の **Windowsツールを入手** をクリックするか、`/fct tools` と入力します。ブラウザーを開く前にゲームが確認します。ESOUI のページのリンクも使えます。
 2. ダウンロードしたものを任意のフォルダーに解凍します。たとえば Documents\Elder Scrolls Online。
@@ -162,7 +164,7 @@ Mac の場合やツールがない場合: エクスポート用の行は保存�
 
 ## よくある質問
 
-**キャラクターが表示されない。** アドオンをオンにして、そのキャラクターで一度ログインしてください。以前に外した場合は、Character Tracker の設定 > 追跡するキャラクター でオンに戻してください。
+**キャラクターが表示されない。** アドオンをオンにして、そのキャラクターで一度ログインしてください。以前に外した場合は、Character Toolset の設定 > 追跡するキャラクター でオンに戻してください。
 
 **数値が古い。** キャラクターが更新されるのは、そのキャラクターでログインしたときだけです。研究と騎乗のタイマーは全キャラクターでカウントを続けます。
 
@@ -200,7 +202,7 @@ Mac の場合やツールがない場合: エクスポート用の行は保存�
 - [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html): 武装の枠より多くのビルドを: スキル、バー、能力値、装備、チャンピオンポイントのバリエーションを無制限に。ステップごとのチェックリストで読み込みます。
 - [Fury's Command Center](https://www.esoui.com/downloads/info5131.html): すべての Fury アドオンのライブカウント（応募、銀行の警告、依頼、バッグの空きなど）を並べた小さなバーと、アドオンごとのカードが入ったウィンドウ1つ。
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html): オフィサーのための道具箱: 銀行の警告、メンバーと非アクティブのレポート、トレーダーの週間合計、くじ引き、イベント参加登録、募集。
-- [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html): 持っているすべてのアイテムを1つのリストに。全キャラクター、銀行、家をまたいで、Excel への書き出し付き。
+- [Fury's Inventory Toolset](https://www.esoui.com/downloads/info5099.html): 持っているすべてのアイテムを1つのリストに。全キャラクター、銀行、家をまたいで、Excel への書き出し付き。
 - [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html): 毎日のプレイを少し快適に: 解体時の「すべて選択」、正しい餌を教える釣りの当たり通知、キュー通知、身に着けているものすべてのロック。
 - [Fury's Tank Toolset](https://www.esoui.com/downloads/info5134-FurysTankTools.html): タンク向け: ターゲットが挑発されていないときの警告、タイマー付きの挑発リスト、メーター、上限に対するダメージ軽減のページ、保存できる戦闘ごとの詳しい内訳。
 

@@ -1,4 +1,4 @@
-# Fury's Character Tracker - Excel export
+# Fury's Character Toolset - Excel export
 # Reads the "FCT|" export lines from the addon's saved data and writes a CSV that opens straight
 # into Excel: one row per character, for every account that has logged out with the addon on.
 # The addon writes those lines when you log out, /reloadui, or click Export to Excel.

@@ -1,6 +1,8 @@
-![Fury's Character Tracker](docs/images/banner.png)
+![Fury's Character Toolset](docs/images/banner.png)
 
-# Fury's Character Tracker
+# Fury's Character Toolset
+
+原名 Fury's Character Tracker。AddOns 中的文件夹仍为 `FurysCharacterTracker`。
 
 [English](README.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Русский](README.ru.md) | [日本語](README.jp.md) | **简体中文**
 
@@ -60,7 +62,7 @@
 ## 如何打开面板
 
 - 输入 `/fct` 并按 Enter。
-- 或者设置一个按键：按 Esc，点击 **控制**，再点击 **Fury's Addons**。在 **Fury's Character Tracker** 下，点击面板旁边的空白框并按一个键。你也可以在那里为炫耀卡和研究计时设置按键。
+- 或者设置一个按键：按 Esc，点击 **控制**，再点击 **Fury's Addons**。在 **Fury's Character Toolset** 下，点击面板旁边的空白框并按一个键。你也可以在那里为炫耀卡和研究计时设置按键。
 - 输入 `/fct` 加上标签页名称，可以直接打开该标签页，例如 `/fct daily` 或 `/fct wallet`。
 
 ## 如何看懂面板
@@ -118,7 +120,7 @@
 
 ## 设置
 
-用面板顶部的齿轮打开，或通过 设置 > 插件 > Fury's Character Tracker，或输入 `/fct settings`。每个功能都有自己的框。点击一个框即可展开。
+用面板顶部的齿轮打开，或通过 设置 > 插件 > Fury's Character Toolset，或输入 `/fct settings`。每个功能都有自己的框。点击一个框即可展开。
 
 - **游戏中的提醒**：研究和骑术提醒、登录时的汇总，以及它们的消息多少。
 - **面板**：每次登录时打开面板，以及把所有窗口移回屏幕中央。
@@ -131,7 +133,7 @@
 
 ## Windows 工具（可选，单独下载）
 
-离线查看器和 Excel 导出在游戏之外运行，所以它们是一个单独的免费下载，名为 **Fury's Character Tracker Windows Tools**。使用面板并不需要它们。
+离线查看器和 Excel 导出在游戏之外运行，所以它们是一个单独的免费下载，名为 **Fury's Character Toolset Windows Tools**。使用面板并不需要它们。
 
 1. 在游戏中，点击设置里的 **获取 Windows 工具**，或输入 `/fct tools`。游戏会在打开浏览器之前先询问你。你也可以使用 ESOUI 页面上的链接。
 2. 把下载的文件解压到任意文件夹，例如 Documents\Elder Scrolls Online。
@@ -162,7 +164,7 @@
 
 ## 常见问题
 
-**少了一个角色。** 开启插件登录该角色一次。如果你之前移除过它，请在 Character Tracker 设置 > 要追踪的角色 中重新开启。
+**少了一个角色。** 开启插件登录该角色一次。如果你之前移除过它，请在 Character Toolset 设置 > 要追踪的角色 中重新开启。
 
 **数字是旧的。** 角色只有在你登录它时才会更新。研究和骑术计时对所有角色都会继续计时。
 
@@ -200,7 +202,7 @@
 - [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html)：比军械库槽位更多的配装：技能、技能栏、属性、装备和勇士点数的变体不限数量，并按分步清单加载。
 - [Fury's Command Center](https://www.esoui.com/downloads/info5131.html)：一条小小的图标条，实时显示你所有 Fury 插件的计数（申请、银行警报、委托、背包空间等），外加一个为每个插件各配一张卡片的窗口。
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html)：公会干部的工具箱：银行警报、成员和不活跃报告、商人周合计、抽奖、活动报名和招募。
-- [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html)：你拥有的每件物品都在一个列表中，涵盖所有角色、银行和你的住宅，并可导出到 Excel。
+- [Fury's Inventory Toolset](https://www.esoui.com/downloads/info5099.html)：你拥有的每件物品都在一个列表中，涵盖所有角色、银行和你的住宅，并可导出到 Excel。
 - [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html)：日常游戏的小便利：分解时“全选”、提示正确鱼饵的钓鱼咬钩提醒、排队提醒，以及锁定你穿戴的所有物品。
 - [Fury's Tank Toolset](https://www.esoui.com/downloads/info5134-FurysTankTools.html)：为坦克准备：目标未被嘲讽时的警告、带计时器的嘲讽列表、计量表、一页显示你的减伤与上限的对比，以及可保存的每场战斗完整分析。
 

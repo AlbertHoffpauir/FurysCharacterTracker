@@ -1,6 +1,8 @@
-![Fury's Character Tracker](docs/images/banner.png)
+![Fury's Character Toolset](docs/images/banner.png)
 
-# Fury's Character Tracker
+# Fury's Character Toolset
+
+Antes Fury's Character Tracker. Su carpeta en AddOns sigue siendo `FurysCharacterTracker`.
 
 [English](README.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | **Español** | [Русский](README.ru.md) | [日本語](README.jp.md) | [简体中文](README.zh.md)
 
@@ -60,7 +62,7 @@ Los diez pasos:
 ## Cómo abrir el tablero
 
 - Escribe `/fct` y pulsa Enter.
-- O asigna una tecla: pulsa Esc, haz clic en **Controles** y luego en **Fury's Addons**. En **Fury's Character Tracker**, haz clic en la casilla vacía junto al tablero y pulsa una tecla. Ahí también puedes asignar teclas para la tarjeta para presumir y los temporizadores de investigación.
+- O asigna una tecla: pulsa Esc, haz clic en **Controles** y luego en **Fury's Addons**. En **Fury's Character Toolset**, haz clic en la casilla vacía junto al tablero y pulsa una tecla. Ahí también puedes asignar teclas para la tarjeta para presumir y los temporizadores de investigación.
 - Escribe `/fct` seguido del nombre de una pestaña para abrir esa pestaña directamente, por ejemplo `/fct daily` o `/fct wallet`.
 
 ## Cómo leer el tablero
@@ -118,7 +120,7 @@ El addon puede avisarte en el chat cuando termina una investigación o una lecci
 
 ## Ajustes
 
-Ábrelos con el engranaje de arriba del tablero, o en Ajustes > Complementos > Fury's Character Tracker, o con `/fct settings`. Cada función tiene su propio recuadro. Haz clic en un recuadro para abrirlo.
+Ábrelos con el engranaje de arriba del tablero, o en Ajustes > Complementos > Fury's Character Toolset, o con `/fct settings`. Cada función tiene su propio recuadro. Haz clic en un recuadro para abrirlo.
 
 - **Avisos mientras juegas**: los avisos de investigación y equitación, el resumen al iniciar sesión y cuánto hablan.
 - **Tablero**: abrir el tablero cada vez que inicias sesión, y devolver todas las ventanas al centro de la pantalla.
@@ -131,7 +133,7 @@ El addon puede avisarte en el chat cuando termina una investigación o una lecci
 
 ## Herramientas de Windows (opcionales, descarga aparte)
 
-El visor sin conexión y la exportación a Excel funcionan fuera del juego, así que son una descarga gratuita aparte llamada **Fury's Character Tracker Windows Tools**. No las necesitas para usar el tablero.
+El visor sin conexión y la exportación a Excel funcionan fuera del juego, así que son una descarga gratuita aparte llamada **Fury's Character Toolset Windows Tools**. No las necesitas para usar el tablero.
 
 1. En el juego, haz clic en **Conseguir las herramientas de Windows** en los ajustes, o escribe `/fct tools`. El juego pregunta antes de abrir tu navegador. También puedes usar el enlace de la página de ESOUI.
 2. Descomprime la descarga en cualquier carpeta, por ejemplo Documents\Elder Scrolls Online.
@@ -162,7 +164,7 @@ En un Mac, o sin las herramientas: las filas de exportación están en el archiv
 
 ## Preguntas
 
-**Falta un personaje.** Inicia sesión una vez con él con el addon activado. Si lo quitaste antes, vuelve a activarlo en los ajustes de Character Tracker > Personajes que seguir.
+**Falta un personaje.** Inicia sesión una vez con él con el addon activado. Si lo quitaste antes, vuelve a activarlo en los ajustes de Character Toolset > Personajes que seguir.
 
 **Las cifras son antiguas.** Un personaje solo se actualiza cuando inicias sesión con él. Los temporizadores de investigación y equitación siguen contando para todos.
 
@@ -200,7 +202,7 @@ Con [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) insta
 - [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html): más arquetipos que ranuras en la armería: variantes ilimitadas de habilidades, barras, atributos, equipo y puntos de campeón, cargadas con una lista paso a paso.
 - [Fury's Command Center](https://www.esoui.com/downloads/info5131.html): una pequeña barra con recuentos en vivo de todos tus addons de Fury (solicitudes, alertas del banco, encargos, espacio en la bolsa y más), y una ventana con una tarjeta para cada uno.
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html): el kit del oficial: alertas del banco, informes de miembros e inactividad, totales semanales del comerciante, rifas, inscripciones a eventos y reclutamiento.
-- [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html): cada objeto que tienes en una lista, en todos tus personajes, el banco y tus casas, con exportación a Excel.
+- [Fury's Inventory Toolset](https://www.esoui.com/downloads/info5099.html): cada objeto que tienes en una lista, en todos tus personajes, el banco y tus casas, con exportación a Excel.
 - [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html): pequeñas comodidades del día a día: Seleccionar todo al desmantelar, un aviso de picada al pescar con el cebo correcto, un aviso de cola y un bloqueo para todo lo que llevas.
 - [Fury's Tank Toolset](https://www.esoui.com/downloads/info5134-FurysTankTools.html): para tanques: un aviso cuando tu objetivo no está provocado, una lista de provocaciones con temporizadores, un medidor, una página con tu mitigación frente a los límites y un análisis completo de cada combate que puedes guardar.
 

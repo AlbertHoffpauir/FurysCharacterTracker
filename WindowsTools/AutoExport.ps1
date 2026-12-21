@@ -1,4 +1,4 @@
-# Fury's Character Tracker - Auto Export
+# Fury's Character Toolset - Auto Export
 # Writes "ESO Characters.csv" to Documents\Elder Scrolls Online by itself, a few seconds after you
 # click Export to Excel in game. Nothing to run by hand once it is on.
 #

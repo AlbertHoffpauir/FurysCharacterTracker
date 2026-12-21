@@ -23,7 +23,7 @@
                     <AnchorFill />
                     <Edge edgeSize="2" />
                 </Backdrop>
-                <Label name="$(parent)Title" font="$(ANTIQUE_FONT)|24|soft-shadow-thick" color="ECEAF8" text="Fury's Character Tracker">
+                <Label name="$(parent)Title" font="$(ANTIQUE_FONT)|24|soft-shadow-thick" color="ECEAF8" text="Fury's Character Toolset">
                     <Anchor point="TOPLEFT" offsetX="18" offsetY="12" />
                 </Label>
                 <Label name="$(parent)Subtitle" font="$(ANTIQUE_FONT)|16|soft-shadow-thin" color="B4B0D8">

@@ -1,4 +1,4 @@
--- Settings page (Settings > Addons > Fury's Character Tracker), built with LibAddonMenu-2.0.
+-- Settings page (Settings > Addons > Fury's Character Toolset), built with LibAddonMenu-2.0.
 -- The gear button on the board and /fct settings open it.
 local CT = FurysCharacterTracker
 local U = CT.Util
@@ -159,8 +159,8 @@ end
 function Settings:Build()
     local panel = {
         type = "panel",
-        name = "Fury's Character Tracker",
-        displayName = "|c" .. CT.Theme.HEX.VIOLET .. "Fury's Character Tracker|r",
+        name = "Fury's Character Toolset",
+        displayName = "|c" .. CT.Theme.HEX.VIOLET .. "Fury's Character Toolset|r",
         author = "Furyous",
         version = CT.version,
         website = "https://www.esoui.com/downloads/info5078.html",

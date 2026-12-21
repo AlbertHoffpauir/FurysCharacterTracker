@@ -1,7 +1,7 @@
-Fury's Character Tracker - Windows Tools 1.9.5
+Fury's Character Toolset - Windows Tools 1.9.5
 ===============================================
 
-Optional helpers for the ESO addon Fury's Character Tracker. They run outside the game, on Windows,
+Optional helpers for the ESO addon Fury's Character Toolset. They run outside the game, on Windows,
 and only read the addon's saved data file:
   Documents\Elder Scrolls Online\live\SavedVariables\FurysCharacterTracker.lua      (NA megaserver)
   Documents\Elder Scrolls Online\liveeu\SavedVariables\FurysCharacterTracker.lua    (EU megaserver)

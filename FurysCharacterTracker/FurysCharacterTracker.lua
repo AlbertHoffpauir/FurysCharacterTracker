@@ -1,5 +1,5 @@
 -- shared
--- Fury's Character Tracker: the namespace, the saved data and its upgrade steps.
+-- Fury's Character Toolset: the namespace, the saved data and its upgrade steps.
 --
 -- How the addon is laid out:
 --   Data/        text shown on screen, the skill lines, the tabs of the board
@@ -17,8 +17,8 @@ FurysCharacterTracker = {}
 local CT = FurysCharacterTracker
 
 CT.name = "FurysCharacterTracker"
-CT.displayName = "Fury's Character Tracker"
-CT.version = "2026.12.21.12"
+CT.displayName = "Fury's Character Toolset"
+CT.version = "2026.12.21.13"
 -- The Windows tools (offline viewer, Excel export) can't ship in the ESOUI zip; this page has the download.
 CT.toolsUrl = "https://github.com/AlbertHoffpauir/FurysCharacterTracker#downloads"
 

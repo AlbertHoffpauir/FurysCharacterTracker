@@ -1,6 +1,8 @@
-![Fury's Character Tracker](docs/images/banner.png)
+![Fury's Character Toolset](docs/images/banner.png)
 
-# Fury's Character Tracker
+# Fury's Character Toolset
+
+Anciennement Fury's Character Tracker. Son dossier dans AddOns s'appelle toujours `FurysCharacterTracker`.
 
 [English](README.md) | [Deutsch](README.de.md) | **Français** | [Español](README.es.md) | [Русский](README.ru.md) | [日本語](README.jp.md) | [简体中文](README.zh.md)
 
@@ -60,7 +62,7 @@ Les dix étapes :
 ## Comment ouvrir le tableau
 
 - Tapez `/fct` et appuyez sur Entrée.
-- Ou définissez une touche : appuyez sur Échap, cliquez sur **Commandes**, puis sur **Fury's Addons**. Sous **Fury's Character Tracker**, cliquez sur la case vide à côté du tableau et appuyez sur une touche. Vous pouvez aussi y définir des touches pour le palmarès et les minuteurs de recherche.
+- Ou définissez une touche : appuyez sur Échap, cliquez sur **Commandes**, puis sur **Fury's Addons**. Sous **Fury's Character Toolset**, cliquez sur la case vide à côté du tableau et appuyez sur une touche. Vous pouvez aussi y définir des touches pour le palmarès et les minuteurs de recherche.
 - Tapez `/fct` suivi du nom d'un onglet pour ouvrir cet onglet directement, par exemple `/fct daily` ou `/fct wallet`.
 
 ## Comment lire le tableau
@@ -118,7 +120,7 @@ L'addon peut vous prévenir dans le chat quand une recherche se termine ou qu'un
 
 ## Réglages
 
-Ouvrez-les avec l'engrenage en haut du tableau, ou Réglages > Extensions > Fury's Character Tracker, ou `/fct settings`. Chaque fonction a sa boîte. Cliquez sur une boîte pour l'ouvrir.
+Ouvrez-les avec l'engrenage en haut du tableau, ou Réglages > Extensions > Fury's Character Toolset, ou `/fct settings`. Chaque fonction a sa boîte. Cliquez sur une boîte pour l'ouvrir.
 
 - **Alertes pendant le jeu** : les alertes de recherche et d'équitation, le résumé à la connexion, et leur niveau de détail.
 - **Tableau** : ouvrir le tableau à chaque connexion, et remettre chaque fenêtre au milieu de l'écran.
@@ -131,7 +133,7 @@ Ouvrez-les avec l'engrenage en haut du tableau, ou Réglages > Extensions > Fury
 
 ## Outils Windows (facultatif, téléchargement séparé)
 
-La visionneuse hors ligne et l'export vers Excel fonctionnent hors du jeu, ils sont donc un téléchargement gratuit séparé appelé **Fury's Character Tracker Windows Tools**. Vous n'en avez pas besoin pour utiliser le tableau.
+La visionneuse hors ligne et l'export vers Excel fonctionnent hors du jeu, ils sont donc un téléchargement gratuit séparé appelé **Fury's Character Toolset Windows Tools**. Vous n'en avez pas besoin pour utiliser le tableau.
 
 1. En jeu, cliquez sur **Obtenir les outils Windows** dans les réglages, ou tapez `/fct tools`. Le jeu demande avant d'ouvrir votre navigateur. Vous pouvez aussi utiliser le lien sur la page ESOUI.
 2. Décompressez le téléchargement dans n'importe quel dossier, par exemple Documents\Elder Scrolls Online.
@@ -162,7 +164,7 @@ Sur Mac, ou sans les outils : les lignes d'export sont dans le fichier de donné
 
 ## Questions
 
-**Un personnage manque.** Connectez-vous une fois sur lui avec l'addon activé. Si vous l'avez retiré avant, réactivez-le dans réglages de Character Tracker > Personnages à suivre.
+**Un personnage manque.** Connectez-vous une fois sur lui avec l'addon activé. Si vous l'avez retiré avant, réactivez-le dans réglages de Character Toolset > Personnages à suivre.
 
 **Les nombres sont anciens.** Un personnage ne se met à jour que quand vous vous connectez sur lui. Les minuteurs de recherche et d'équitation continuent de décompter pour tous.
 
@@ -200,7 +202,7 @@ Avec [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) inst
 - [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html) : plus d'archétypes que l'armurerie n'a d'emplacements : variantes illimitées de compétences, barres, caractéristiques, équipement et points de champion, chargées avec une liste de contrôle étape par étape.
 - [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) : une petite barre de compteurs en direct de tous vos addons Fury (candidatures, alertes de banque, commandes, place dans le sac et plus), et une fenêtre avec une carte pour chacun.
 - [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html) : la boîte à outils de l'officier : alertes de banque, rapports de membres et d'inactivité, totaux hebdomadaires du marchand, tombolas, inscriptions aux événements et recrutement.
-- [Fury's Inventory Ledger](https://www.esoui.com/downloads/info5099.html) : chaque objet que vous possédez dans une seule liste, sur tous vos personnages, la banque et vos maisons, avec export vers Excel.
+- [Fury's Inventory Toolset](https://www.esoui.com/downloads/info5099.html) : chaque objet que vous possédez dans une seule liste, sur tous vos personnages, la banque et vos maisons, avec export vers Excel.
 - [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html) : petits conforts du quotidien : Tout sélectionner au démontage, une alerte de touche à la pêche avec le bon appât, une alerte de file d'attente et un verrou pour tout ce que vous portez.
 - [Fury's Tank Toolset](https://www.esoui.com/downloads/info5134-FurysTankTools.html) : pour les tanks : une alerte quand votre cible n'est pas provoquée, une liste de provocations avec minuteurs, un compteur, une page de votre atténuation face aux plafonds, et une analyse complète de chaque combat, à enregistrer.
 
