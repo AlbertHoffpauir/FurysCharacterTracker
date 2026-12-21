@@ -47,6 +47,16 @@ function Scan:Queue(partId, soon)
     end)
 end
 
+-- The way out: a read that was asked for but is still waiting (a few seconds, or for combat to
+-- end) is done at once, so a change just before logout or /reloadui is saved.
+function Scan:FlushQueued()
+    if not waitingAll and next(waiting) == nil then return end
+    EVENT_MANAGER:UnregisterForUpdate(CT.name .. "Scan")
+    local parts = (not waitingAll) and waiting or nil
+    waiting, waitingAll = {}, false
+    self:Run(parts)
+end
+
 function Scan:Start()
     -- 2026.12.11.03: a character turned off in Settings > Characters to track is not read at all,
     -- and a part no tab on the board needs (Settings > Tabs to track) registers nothing.
@@ -66,6 +76,7 @@ function Scan:Start()
     -- and the rows for the Excel export are written once here instead of after every read.
     EVENT_MANAGER:RegisterForEvent(CT.name, EVENT_PLAYER_DEACTIVATED, function()
         self:FinishNow()   -- a read in steps that is under way is finished before the rows are written
+        self:FlushQueued() -- 2026.12.21.05: and a read still waiting for its moment is done now (lost at logout before)
         CT.Roster:UpdatePlayed(GetCurrentCharacterId(), GetSecondsPlayed())
         CT.Roster:BuildExportRows()
     end)

@@ -36,7 +36,9 @@ if ($On) {
     # A tiny .vbs in the Startup folder launches the watcher hidden at every Windows sign-in.
     $self = $MyInvocation.MyCommand.Path
     $vbs = "CreateObject(""WScript.Shell"").Run ""powershell.exe -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File """"$self"""" -Watch"", 0, False"
-    Set-Content -LiteralPath $startup -Value $vbs -Encoding ASCII
+    # Unicode (UTF-16 with a byte order mark, which Windows Script Host reads): a Windows user name
+    # with accents or other letters in the path would be broken in ASCII.
+    Set-Content -LiteralPath $startup -Value $vbs -Encoding Unicode
     Stop-Watchers
     Start-Process wscript.exe -ArgumentList "`"$startup`""
     Log 'Auto Export turned on'
@@ -96,7 +98,10 @@ while ($true) {
         try { [System.IO.File]::Open($outFile, 'OpenOrCreate', 'ReadWrite', 'None').Dispose() }
         catch { $target = Join-Path $outDir ("ESO Characters {0}.csv" -f (Get-Date -Format 'yyyy-MM-dd HHmm')) }
 
+        $global:LASTEXITCODE = 0
         & (Join-Path $dir 'ExportToExcel.ps1') -OutFile $target -NoOpen | Out-Null
+        # Only a finished export counts as done; a failed one is tried again at the next change.
+        if ($LASTEXITCODE -ne 0) { Log "Export failed (exit code $LASTEXITCODE)"; continue }
         Set-Content -LiteralPath $stateFile -Value $requested
         Log "Exported to $target"
     }

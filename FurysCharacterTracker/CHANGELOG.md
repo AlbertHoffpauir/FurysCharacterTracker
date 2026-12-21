@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.21.05
+- A change the tracker was still waiting to read (a few seconds after it happens, or after a fight) is now saved when you log out or /reloadui; before, it could be lost.
+- The daily writ reset time on the board follows the 12 or 24 hour clock picked in Fury's Command Center.
+- Windows tools: Turn On Auto Export now works when your Windows user name has accents or other letters, and Auto Export only marks an export as done when it really wrote the file (a failed one is tried again).
+
 ## 2026.12.21.04
 - The first click on another tab is quicker: the rows made ready after login now have cells for the widest tab you track, not only the tab the board opens on.
 

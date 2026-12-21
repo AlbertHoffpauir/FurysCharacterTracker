@@ -22,6 +22,12 @@ function U.DayTime(timestamp)
     return os.date("%a %I:%M %p", timestamp)
 end
 
+-- "03:15 PM" or "15:15": 2026.12.21.05, the clock picked in Fury's Command Center, like U.DayTime.
+function U.Clock(timestamp)
+    if CT.Theme and CT.Theme.Time then return CT.Theme.Time(timestamp) end
+    return os.date("%I:%M %p", timestamp)
+end
+
 function U.Plain(text)
     -- Strip the game's grammar markers ("Infuryate^Mx" -> "Infuryate").
     return zo_strformat("<<1>>", text or "")
