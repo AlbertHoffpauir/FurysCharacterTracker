@@ -116,9 +116,12 @@ local function Slash(arg)
         CT.Timers:Toggle()
     elseif arg == "ids" then
         CT.Scan:PrintIds()
+    elseif CT.Theme.SlashWord(arg) then
+        -- 2026.12.21.07 (one-product review, B2): the same words after every Fury command (LibFury): move, options
     else
         U.Print(GetString(LIBFURY_W_N_VN_COMMANDS_2), CT.displayName, CT.version)
         for _, line in ipairs(X.HELP) do U.Print(line) end
+        CT.Theme.SlashHelp("/fct", "move", "help")
     end
 end
 

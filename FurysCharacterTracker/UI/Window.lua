@@ -97,22 +97,14 @@ function Win:BuildTabs()
     self.tabs = {}
     local parent = FurysCharacterTracker_WindowViews
     for i, view in ipairs(CT.VIEWS) do
-        local label = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_WindowTab" .. i, parent, CT_LABEL)
-        label:SetFont(CT.Theme.Font(LibFury.FONT_16))
-        label:SetText(view.title)
-        label:SetHorizontalAlignment(TEXT_ALIGN_CENTER)
-        label:SetVerticalAlignment(TEXT_ALIGN_CENTER)
-        label:SetMouseEnabled(true)
-        -- The violet line under the tab you are on.
-        local line = T.Rect("FurysCharacterTracker_WindowTab" .. i .. "Line", parent, T.VIOLET, DL_CONTROLS, 2)
-        line:SetAnchor(BOTTOMLEFT, label, BOTTOMLEFT, 4, 2)
-        line:SetAnchor(BOTTOMRIGHT, label, BOTTOMRIGHT, -4, 2)
-        line:SetHeight(3)
-        local tab = { view = view, label = label, line = line }
-        label.furyEnter = function() if not tab.active then label:SetColor(TEXT[1], TEXT[2], TEXT[3], 1) end end
-        label.furyExit = function() self:PaintTab(tab) end
-        SetTip(label, function() return view.tip end)
-        label:SetHandler("OnMouseUp", function(_, _, upInside) if upInside then self:Show(view.id) end end)
+        -- 2026.12.21.07 (one-product review, A4): the shared Fury tab (LibFury T.Tab), the same as
+        -- every other Fury window: a button, with the violet line under the tab you are on. It
+        -- was a label drawn here. tab.label is that button; its text control is tab.text.
+        local button = T.Tab("FurysCharacterTracker_WindowTab" .. i, parent)
+        button:SetText(view.title)
+        local tab = { view = view, label = button, text = button:GetLabelControl() }
+        SetTip(button, function() return view.tip end)
+        button:SetHandler("OnClicked", function() self:Show(view.id) end)
         self.tabs[i] = tab
     end
     self:LayoutTabs()
@@ -130,10 +122,17 @@ function Win:LayoutTabs()
     -- 1.7.0: with many tabs the row can run out of room, so the space around each title
     -- shrinks until every tab fits.
     local pad, textWidth = 22, 0
-    for _, tab in ipairs(self.tabs) do
-        if shown[tab.view.id] then textWidth = textWidth + zo_round(tab.label:GetTextWidth()) end
-    end
     local room = parent:GetWidth()
+    -- 2026.12.21.07: the shared tab font first; when the tabs you track don't fit with it, the
+    -- smaller font this row had before.
+    for _, font in ipairs({ T.FONT_TAB, T.Font(LibFury.FONT_16) }) do
+        textWidth = 0
+        for _, tab in ipairs(self.tabs) do
+            tab.label:SetFont(font)
+            if shown[tab.view.id] then textWidth = textWidth + zo_round(tab.text:GetTextWidth()) end
+        end
+        if room <= 0 or textWidth + #ids * 10 <= room then break end
+    end
     if room > 0 and textWidth + #ids * (pad + 2) > room then
         pad = math.max(8, math.floor((room - textWidth) / #ids) - 2)
     end
@@ -143,20 +142,16 @@ function Win:LayoutTabs()
         tab.shown = shown[tab.view.id] == true
         label:SetHidden(not tab.shown)
         if tab.shown then
-            local width = zo_round(label:GetTextWidth()) + pad
+            local width = zo_round(tab.text:GetTextWidth()) + pad
             label:SetDimensions(width, 30)
             label:SetAnchor(LEFT, parent, LEFT, x, 0)
             x = x + width + 2
-        else
-            tab.line:SetHidden(true)
         end
     end
 end
 
 function Win:PaintTab(tab)
-    local rgb = tab.active and TEXT or SUB
-    tab.label:SetColor(rgb[1], rgb[2], rgb[3], 1)
-    tab.line:SetHidden(not tab.active)
+    T.TabActive(tab.label, tab.active == true)
 end
 
 function Win:Initialize()
