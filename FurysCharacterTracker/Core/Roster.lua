@@ -24,7 +24,7 @@ Roster.FIELDS = {
 -- 2026.12.19.01: the picks above are saved, compared and exported as these English words. This gives
 -- the text for the screen; a value it does not know (or nil) comes back as it is.
 local PICK_IDS = {
-    ["Tank"] = FURYSCHARACTERTRACKER_PICK_TANK, ["Healer"] = FURYSCHARACTERTRACKER_PICK_HEALER, ["DPS"] = FURYSCHARACTERTRACKER_PICK_DPS,
+    ["Tank"] = LIBFURY_W_TANK, ["Healer"] = FURYSCHARACTERTRACKER_PICK_HEALER, ["DPS"] = FURYSCHARACTERTRACKER_PICK_DPS,
     ["Tank/DPS"] = FURYSCHARACTERTRACKER_PICK_TANK_DPS, ["Tank/Healer"] = FURYSCHARACTERTRACKER_PICK_TANK_HEALER,
     ["DPS/Healer"] = FURYSCHARACTERTRACKER_PICK_DPS_HEALER, ["Tank/Healer/DPS"] = FURYSCHARACTERTRACKER_PICK_TANK_HEALER_DPS,
     ["Trial set"] = FURYSCHARACTERTRACKER_PICK_TRIAL_SET, ["Crafted set"] = FURYSCHARACTERTRACKER_PICK_CRAFTED_SET,

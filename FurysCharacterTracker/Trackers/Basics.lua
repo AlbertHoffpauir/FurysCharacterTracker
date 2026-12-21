@@ -52,10 +52,10 @@ CT.Track({
               if e.m.note then text = text .. "\n\n" .. string.format(GetString(FURYSCHARACTERTRACKER_NOTE_TEXT), e.m.note) end
               return text .. GetString(FURYSCHARACTERTRACKER_CLICK_FOR_DETAILS_RIGHT_CLICK_FOR)
           end },
-        { key = "class", title = GetString(FURYSCHARACTERTRACKER_CLASS), width = 120, align = "left", value = function(e) return e.c.class or "" end, icon = ClassIcon,
+        { key = "class", title = GetString(LIBFURY_W_CLASS), width = 120, align = "left", value = function(e) return e.c.class or "" end, icon = ClassIcon,
           head = GetString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_CLASS) },
         { key = "race", title = GetString(FURYSCHARACTERTRACKER_RACE), width = 96, align = "left", value = function(e) return e.c.race or "" end, head = GetString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_RACE) },
-        { key = "alliance", title = GetString(FURYSCHARACTERTRACKER_ALLIANCE), width = 120, align = "left", value = function(e) return e.c.alliance or "" end,
+        { key = "alliance", title = GetString(LIBFURY_W_ALLIANCE), width = 120, align = "left", value = function(e) return e.c.alliance or "" end,
           -- The badge says the rest: "Daggerfall Covenant" is shown as "Daggerfall".
           display = function(v) return (v:gsub(" Covenant$", ""):gsub(" Pact$", ""):gsub(" Dominion$", "")) end,
           icon = function(e) return ALLIANCE_ICONS[e.c.allianceId] end, head = GetString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_ALLIANCE),

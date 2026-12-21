@@ -15,10 +15,10 @@ CT.GROUPS = {
         { name = "Destruction Staff",   short = GetString(FURYSCHARACTERTRACKER_DESTRO),  max = 50 },
         { name = "Restoration Staff",   short = GetString(FURYSCHARACTERTRACKER_RESTO),   max = 50 },
     } },
-    { id = "armor", title = GetString(FURYSCHARACTERTRACKER_ARMOR), lines = {
-        { name = "Light Armor",  short = GetString(FURYSCHARACTERTRACKER_LIGHT),  max = 50 },
+    { id = "armor", title = GetString(LIBFURY_W_ARMOR), lines = {
+        { name = "Light Armor",  short = GetString(LIBFURY_W_LIGHT),  max = 50 },
         { name = "Medium Armor", short = GetString(FURYSCHARACTERTRACKER_MEDIUM), max = 50 },
-        { name = "Heavy Armor",  short = GetString(FURYSCHARACTERTRACKER_HEAVY),  max = 50 },
+        { name = "Heavy Armor",  short = GetString(LIBFURY_W_HEAVY),  max = 50 },
     } },
     { id = "guilds", title = GetString(FURYSCHARACTERTRACKER_GUILDS_AVA), short = GetString(FURYSCHARACTERTRACKER_GUILDS), lines = {
         { name = "Dark Brotherhood", short = GetString(FURYSCHARACTERTRACKER_DARK_BRO),  max = 12 },
@@ -33,7 +33,7 @@ CT.GROUPS = {
         { name = "Excavation",  short = GetString(FURYSCHARACTERTRACKER_ANTIQUITIES), max = 10 },  -- Scrying ranks with it
         { name = "Soul Magic",  short = GetString(FURYSCHARACTERTRACKER_SOUL_MAGIC),  max = 6 },
         { name = "Legerdemain", short = GetString(FURYSCHARACTERTRACKER_LEGERDEMAIN), max = 20 },
-        { name = "Vampire",     short = GetString(FURYSCHARACTERTRACKER_VAMPIRE),     max = 10, keepPeak = true },
+        { name = "Vampire",     short = GetString(LIBFURY_W_VAMPIRE),     max = 10, keepPeak = true },
         { name = "Werewolf",    short = GetString(FURYSCHARACTERTRACKER_WEREWOLF),    max = 10, keepPeak = true },
     } },
     { id = "crafting", title = GetString(FURYSCHARACTERTRACKER_CRAFTING), lines = {

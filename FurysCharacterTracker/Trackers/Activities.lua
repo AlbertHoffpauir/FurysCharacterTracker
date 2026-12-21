@@ -119,7 +119,7 @@ end
 local columns = {}
 for _, def in ipairs(REWARDS) do columns[#columns + 1] = RewardColumn(def) end
 columns[#columns + 1] = {
-    key = "trials", title = GetString(FURYSCHARACTERTRACKER_TRIALS), width = 96,
+    key = "trials", title = GetString(LIBFURY_W_TRIALS), width = 96,
     head = GetString(FURYSCHARACTERTRACKER_TRIALS_TRIAL_QUESTS_THIS_CHARACTER_HANDED),
     value = function(e) return #RecentTrials(e.c) end,
     display = function(v) return v == 0 and "-" or U.Whole(v) end, dim = function(v) return v == 0 end,

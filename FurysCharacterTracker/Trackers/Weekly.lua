@@ -326,6 +326,6 @@ CT.Track({
         local campaign = Campaign(e.c, now)
         if campaign and not campaign.over and campaign.tier > 0 then items[#items + 1] = { string.format(GetString(FURYSCHARACTERTRACKER_CYRODIIL_CAMPAIGN), campaign.name), string.format(GetString(FURYSCHARACTERTRACKER_TIER_N), campaign.tier) } end
         if #items == 0 then return nil end
-        return { { id = "weekly", title = GetString(FURYSCHARACTERTRACKER_THIS_WEEK), items = items } }
+        return { { id = "weekly", title = GetString(LIBFURY_W_THIS_WEEK), items = items } }
     end,
 })

@@ -36,7 +36,7 @@ function Timers:Build()
     ZO_ScrollList_AddDataType(self.list, ROW_TYPE, "FurysCharacterTracker_TimerRow", 26, SetupRow)
 
     local header = FurysCharacterTracker_TimersHeader
-    local titles = { { "Name", GetString(FURYSCHARACTERTRACKER_CHARACTER_2) }, { "Craft", GetString(FURYSCHARACTERTRACKER_CRAFT) }, { "Item", GetString(FURYSCHARACTERTRACKER_ITEM_2) }, { "Trait", GetString(SI_SMITHING_HEADER_TRAIT) }, { "Left", GetString(FURYSCHARACTERTRACKER_TIME_LEFT) }, { "Ends", GetString(FURYSCHARACTERTRACKER_FINISHES) } }
+    local titles = { { "Name", GetString(FURYSCHARACTERTRACKER_CHARACTER_2) }, { "Craft", GetString(FURYSCHARACTERTRACKER_CRAFT) }, { "Item", GetString(LIBFURY_W_ITEM) }, { "Trait", GetString(SI_SMITHING_HEADER_TRAIT) }, { "Left", GetString(FURYSCHARACTERTRACKER_TIME_LEFT) }, { "Ends", GetString(FURYSCHARACTERTRACKER_FINISHES) } }
     -- 2026.12.11.01 (list standard): every heading sorts (click again to turn it around, a third
     -- click goes back to "needs you first"), and a search box sits in the title bar.
     self.heads = {}
@@ -51,7 +51,7 @@ function Timers:Build()
         T.Tip(label, GetString(FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2))
         self.heads[title[1]] = { label = label, text = title[2] }
     end
-    self.search = T.SearchBox("FurysCharacterTracker_TimersSearch", FurysCharacterTracker_Timers, 220, GetString(FURYSCHARACTERTRACKER_SEARCH),
+    self.search = T.SearchBox("FurysCharacterTracker_TimersSearch", FurysCharacterTracker_Timers, 220, GetString(LIBFURY_W_SEARCH),
         function() self:Refresh() end, GetString(FURYSCHARACTERTRACKER_TYPE_PART_OF_A_CHARACTER_CRAFT))
     self.search:SetAnchor(TOPRIGHT, FurysCharacterTracker_Timers, TOPRIGHT, -52, 12)
     FurysCharacterTracker_TimersLegend:SetText(GetString(FURYSCHARACTERTRACKER_AMBER_NEEDS_YOU_DONE_OR_IDLE))

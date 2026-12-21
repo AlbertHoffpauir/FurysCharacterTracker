@@ -117,7 +117,7 @@ local function Slash(arg)
     elseif arg == "ids" then
         CT.Scan:PrintIds()
     else
-        U.Print(GetString(FURYSCHARACTERTRACKER_V_COMMANDS), CT.displayName, CT.version)
+        U.Print(GetString(LIBFURY_W_N_VN_COMMANDS_2), CT.displayName, CT.version)
         for _, line in ipairs(X.HELP) do U.Print(line) end
     end
 end

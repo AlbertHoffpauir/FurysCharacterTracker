@@ -19,8 +19,8 @@ function Window:Build()
     Box():SetMultiLine(true)
     Box():SetNewLineEnabled(true)
     local parent, Button = FurysCharacterTracker_TextButtons, CT.Window.Button
-    self.selectAll = Button("FurysCharacterTracker_TextSelect", parent, GetString(FURYSCHARACTERTRACKER_SELECT_ALL), 150,
-                            GetString(FURYSCHARACTERTRACKER_SELECTS_ALL_THE_TEXT_THEN_PRESS), function() self:Select() end)
+    self.selectAll = Button("FurysCharacterTracker_TextSelect", parent, GetString(LIBFURY_W_SELECT_ALL), 150,
+                            GetString(LIBFURY_W_SELECTS_ALL_THE_TEXT_THEN_PRESS), function() self:Select() end)
     self.selectAll:SetAnchor(RIGHT, parent, RIGHT, 0, 0)
     self.save = Button("FurysCharacterTracker_TextSave", parent, GetString(FURYSCHARACTERTRACKER_SAVE_NOTE), 150, GetString(FURYSCHARACTERTRACKER_SAVES_THE_NOTE_AND_CLOSES_THIS), function() self:SaveNote() end)
     self.save:SetAnchor(RIGHT, parent, RIGHT, 0, 0)
@@ -58,7 +58,7 @@ end
 
 -- `text` to copy, with `note` as the line above it.
 function Window:ShowCopy(text, note)
-    self:Open(GetString(FURYSCHARACTERTRACKER_COPY_FOR_DISCORD), note or GetString(FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN_2), text, MAX_COPY_CHARS, false)
+    self:Open(GetString(LIBFURY_W_COPY_FOR_DISCORD), note or GetString(FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN_2), text, MAX_COPY_CHARS, false)
     Box():SelectAll()
 end
 

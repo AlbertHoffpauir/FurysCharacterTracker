@@ -29,60 +29,44 @@ end
 -- the other XML labels, text boxes and lines the game font and colors (Fury's theme keeps the XML look).
 local XML_LOOK = {
     { "FurysCharacterTracker_BragInnerLine", nil, "EDGE" },
-    { "FurysCharacterTracker_BragTitle", "$(ANTIQUE_FONT)|30|soft-shadow-thick", "TEXT" },
-    { "FurysCharacterTracker_BragSubtitle", "$(ANTIQUE_FONT)|18|soft-shadow-thin", "SUB" },
-    { "FurysCharacterTracker_BragCoverageTitle", "$(ANTIQUE_FONT)|18|soft-shadow-thick", "TEXT" },
-    { "FurysCharacterTracker_BragFooter", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
-    { "FurysCharacterTracker_BragFooterLeft", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
-    { "FurysCharacterTracker_DetailsTitle", "$(ANTIQUE_FONT)|24|soft-shadow-thick", "TEXT" },
-    { "FurysCharacterTracker_DetailsSubtitle", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
-    { "FurysCharacterTracker_TextTitle", "$(ANTIQUE_FONT)|24|soft-shadow-thick", "TEXT" },
-    { "FurysCharacterTracker_TextHint", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
-    { "FurysCharacterTracker_TextEditBox", "$(ANTIQUE_FONT)|18|soft-shadow-thin", nil },
-    { "FurysCharacterTracker_TimersTitle", "$(ANTIQUE_FONT)|24|soft-shadow-thick", "TEXT" },
-    { "FurysCharacterTracker_TimersSubtitle", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
-    { "FurysCharacterTracker_TimersSummary", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
+    { "FurysCharacterTracker_BragTitle", LibFury.FONT_30_THICK, "TEXT" },
+    { "FurysCharacterTracker_BragSubtitle", LibFury.FONT_18, "SUB" },
+    { "FurysCharacterTracker_BragCoverageTitle", LibFury.FONT_18_THICK, "TEXT" },
+    { "FurysCharacterTracker_BragFooter", LibFury.FONT_16, "SUB" },
+    { "FurysCharacterTracker_BragFooterLeft", LibFury.FONT_16, "SUB" },
+    { "FurysCharacterTracker_DetailsTitle", LibFury.FONT_24_THICK, "TEXT" },
+    { "FurysCharacterTracker_DetailsSubtitle", LibFury.FONT_16, "SUB" },
+    { "FurysCharacterTracker_TextTitle", LibFury.FONT_24_THICK, "TEXT" },
+    { "FurysCharacterTracker_TextHint", LibFury.FONT_16, "SUB" },
+    { "FurysCharacterTracker_TextEditBox", LibFury.FONT_18, nil },
+    { "FurysCharacterTracker_TimersTitle", LibFury.FONT_24_THICK, "TEXT" },
+    { "FurysCharacterTracker_TimersSubtitle", LibFury.FONT_16, "SUB" },
+    { "FurysCharacterTracker_TimersSummary", LibFury.FONT_16, "SUB" },
     { "FurysCharacterTracker_TimersHeaderLine", nil, "EDGE" },
-    { "FurysCharacterTracker_TimersLegend", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
-    { "FurysCharacterTracker_WindowTitle", "$(ANTIQUE_FONT)|24|soft-shadow-thick", "TEXT" },
-    { "FurysCharacterTracker_WindowSubtitle", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
+    { "FurysCharacterTracker_TimersLegend", LibFury.FONT_16, "SUB" },
+    { "FurysCharacterTracker_WindowTitle", LibFury.FONT_24_THICK, "TEXT" },
+    { "FurysCharacterTracker_WindowSubtitle", LibFury.FONT_16, "SUB" },
     { "FurysCharacterTracker_WindowViewsLine", nil, "EDGE" },
-    { "FurysCharacterTracker_WindowSummary", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
+    { "FurysCharacterTracker_WindowSummary", LibFury.FONT_16, "SUB" },
     { "FurysCharacterTracker_WindowHeaderLine", nil, "EDGE" },
     { "FurysCharacterTracker_WindowTotalsLine", nil, "EDGE" },
-    { "FurysCharacterTracker_WindowLegend", "$(ANTIQUE_FONT)|16|soft-shadow-thin", "SUB" },
+    { "FurysCharacterTracker_WindowLegend", LibFury.FONT_16, "SUB" },
 }
 local ROW_LOOK = {
     FurysCharacterTracker_TimerRow = {
         { "Stripe", nil, "STRIPE" },
         { "Highlight", nil, "HOVER" },
-        { "Name", "$(ANTIQUE_FONT)|18|soft-shadow-thin", nil },
-        { "Craft", "$(ANTIQUE_FONT)|18|soft-shadow-thin", nil },
-        { "Item", "$(ANTIQUE_FONT)|18|soft-shadow-thin", nil },
-        { "Trait", "$(ANTIQUE_FONT)|18|soft-shadow-thin", nil },
-        { "Left", "$(ANTIQUE_FONT)|18|soft-shadow-thick", nil },
-        { "Ends", "$(ANTIQUE_FONT)|18|soft-shadow-thin", nil },
+        { "Name", LibFury.FONT_18, nil },
+        { "Craft", LibFury.FONT_18, nil },
+        { "Item", LibFury.FONT_18, nil },
+        { "Trait", LibFury.FONT_18, nil },
+        { "Left", LibFury.FONT_18_THICK, nil },
+        { "Ends", LibFury.FONT_18, nil },
     },
     FurysCharacterTracker_Row = {
         { "Stripe", nil, "STRIPE" },
         { "Highlight", nil, "HOVER" },
     },
 }
-local function Look(control, font, color)
-    if not control then return end
-    local T = A.Theme
-    if font then control:SetFont(T.Font(font)) end
-    if color then control:SetColor(T[color]:UnpackRGBA()) end
-end
--- A row made from an XML template: call once when the row is made.
-function A.ThemeRow(row, template)
-    if not A.Theme.ESO or row.furyThemed then return end
-    row.furyThemed = true
-    for _, s in ipairs(ROW_LOOK[template] or {}) do Look(row:GetNamedChild(s[1]), s[2], s[3]) end
-end
-EVENT_MANAGER:RegisterForEvent("FurysCharacterTrackerTheme", EVENT_ADD_ON_LOADED, function(_, name)
-    if name ~= "FurysCharacterTracker" then return end
-    EVENT_MANAGER:UnregisterForEvent("FurysCharacterTrackerTheme", EVENT_ADD_ON_LOADED)
-    if not A.Theme.ESO then return end
-    for _, s in ipairs(XML_LOOK) do Look(_G[s[1]], s[2], s[3]) end
-end)
+-- 2026.12.21: LibFury does the ESO-theme restyle of the XML controls listed above.
+A.ThemeRow = A.Theme.ThemeXml("FurysCharacterTracker", XML_LOOK, ROW_LOOK)

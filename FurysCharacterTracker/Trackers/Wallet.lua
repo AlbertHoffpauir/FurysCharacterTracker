@@ -94,7 +94,7 @@ local function ChampionTree(index)
                      local tree = c and c.cp and c.cp[index]
                      if tree then return tree.name end
                  end
-                 return string.format(GetString(FURYSCHARACTERTRACKER_CP_TREE_N), index)
+                 return string.format(GetString(LIBFURY_W_CP_N), index)
              end,
              head = GetString(FURYSCHARACTERTRACKER_CHAMPION_POINTS_SPENT_IN_THIS_TREE),
              -- Champion Points are shared by the account, so there is nothing to add up on the Total row.
@@ -120,7 +120,7 @@ CT.Track({
         EVENT_MANAGER:AddFilterForEvent(CT.name .. "Bag", EVENT_INVENTORY_SINGLE_SLOT_UPDATE, REGISTER_FILTER_INVENTORY_UPDATE_REASON, INVENTORY_UPDATE_REASON_DEFAULT)
     end,
     columns = {
-        Money("gold", GetString(FURYSCHARACTERTRACKER_GOLD), 112, "gold", GetString(FURYSCHARACTERTRACKER_GOLD_CARRIED)), Money("telvar", GetString(FURYSCHARACTERTRACKER_TEL_VAR_2), 88, "telvar", GetString(FURYSCHARACTERTRACKER_TEL_VAR_STONES_CARRIED)),
+        Money("gold", GetString(LIBFURY_W_GOLD), 112, "gold", GetString(FURYSCHARACTERTRACKER_GOLD_CARRIED)), Money("telvar", GetString(FURYSCHARACTERTRACKER_TEL_VAR_2), 88, "telvar", GetString(FURYSCHARACTERTRACKER_TEL_VAR_STONES_CARRIED)),
         Money("ap", GetString(FURYSCHARACTERTRACKER_AP), 100, "ap", GetString(FURYSCHARACTERTRACKER_ALLIANCE_POINTS_HELD)), Money("vouchers", GetString(FURYSCHARACTERTRACKER_VOUCHERS), 96, "vouchers", GetString(FURYSCHARACTERTRACKER_WRIT_VOUCHERS_HELD)),
         { key = "bag", title = GetString(FURYSCHARACTERTRACKER_BAG), width = 84, bar = false, value = function(e) return e.c.bagUsed or 0 end,
           head = GetString(FURYSCHARACTERTRACKER_BAG_BACKPACK_SLOTS_USED_OUT_OF),
@@ -132,7 +132,7 @@ CT.Track({
     sections = function(e)
         local c = e.c
         local section = { title = GetString(FURYSCHARACTERTRACKER_WALLET_CP), items = {
-            { GetString(FURYSCHARACTERTRACKER_GOLD), CT.Theme.Secret(U.Comma(c.gold)) }, { GetString(FURYSCHARACTERTRACKER_TEL_VAR_2), U.Comma(c.telvar) }, { GetString(FURYSCHARACTERTRACKER_ALLIANCE_POINTS_2), U.Comma(c.ap) }, { GetString(FURYSCHARACTERTRACKER_WRIT_VOUCHERS_2), U.Comma(c.vouchers) },
+            { GetString(LIBFURY_W_GOLD), CT.Theme.Secret(U.Comma(c.gold)) }, { GetString(FURYSCHARACTERTRACKER_TEL_VAR_2), U.Comma(c.telvar) }, { GetString(FURYSCHARACTERTRACKER_ALLIANCE_POINTS_2), U.Comma(c.ap) }, { GetString(FURYSCHARACTERTRACKER_WRIT_VOUCHERS_2), U.Comma(c.vouchers) },
             { GetString(FURYSCHARACTERTRACKER_BAG), c.bagSize and (U.Whole(c.bagUsed) .. " / " .. U.Whole(c.bagSize)) or "-" } } }
         for _, t in ipairs(c.cp or {}) do
             section.items[#section.items + 1] = { t.name, U.Whole(t.spent) .. " / " .. U.Whole(t.spent + t.unspent), done = t.unspent == 0 and t.spent > 0 }

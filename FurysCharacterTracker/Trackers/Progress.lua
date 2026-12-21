@@ -6,7 +6,7 @@ local U = CT.Util
 local H = CT.History
 
 local FIELDS = {
-    { field = "gold", title = GetString(FURYSCHARACTERTRACKER_GOLD), what = GetString(FURYSCHARACTERTRACKER_GOLD_CARRIED), width = 96, short = true },
+    { field = "gold", title = GetString(LIBFURY_W_GOLD), what = GetString(FURYSCHARACTERTRACKER_GOLD_CARRIED), width = 96, short = true },
     { field = "playedHours", title = GetString(FURYSCHARACTERTRACKER_HOURS_2), what = GetString(FURYSCHARACTERTRACKER_HOURS_PLAYED), width = 76 },
     { field = "skillPoints", title = GetString(FURYSCHARACTERTRACKER_SKILL_PTS), what = GetString(FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED), width = 88 },
     { field = "achievementPoints", title = GetString(FURYSCHARACTERTRACKER_ACH_PTS), what = GetString(FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_3), width = 92 },

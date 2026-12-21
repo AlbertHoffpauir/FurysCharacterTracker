@@ -75,16 +75,16 @@ function Details:Fill(title, subtitle, sections, keepScroll)
     local n, y = 0, 0
     for _, section in ipairs(sections) do
         n = n + 1
-        self:Put(n, section.title, "$(ANTIQUE_FONT)|18|soft-shadow-thick", T.RGB.BLUE, 0, y, WIDTH)
+        self:Put(n, section.title, LibFury.FONT_18_THICK, T.RGB.BLUE, 0, y, WIDTH)
         y = y + LINE_H + 4
         local items = section.items or {}
         for i, item in ipairs(items) do
             local col = (i - 1) % COLUMNS
             local x = col * (COL_W + COL_GAP)
             n = n + 1
-            self:Put(n, item[1], "$(ANTIQUE_FONT)|18|soft-shadow-thin", MUTED, x, y, KEY_W)
+            self:Put(n, item[1], LibFury.FONT_18, MUTED, x, y, KEY_W)
             n = n + 1
-            self:Put(n, item[2], item.done and "$(ANTIQUE_FONT)|18|soft-shadow-thick" or "$(ANTIQUE_FONT)|18|soft-shadow-thin", item.done and VIOLET or (item.dim and DIM or TEXT),
+            self:Put(n, item[2], item.done and LibFury.FONT_18_THICK or LibFury.FONT_18, item.done and VIOLET or (item.dim and DIM or TEXT),
                      x + COL_W - VALUE_W, y, VALUE_W, TEXT_ALIGN_RIGHT)
             if col == COLUMNS - 1 or i == #items then y = y + LINE_H end
         end
@@ -92,7 +92,7 @@ function Details:Fill(title, subtitle, sections, keepScroll)
             if type(line) ~= "table" then line = { line } end
             local click = ClickOf(line)
             n = n + 1
-            local label = self:Put(n, line[1], line.bold and "$(ANTIQUE_FONT)|18|soft-shadow-thick" or "$(ANTIQUE_FONT)|18|soft-shadow-thin",
+            local label = self:Put(n, line[1], line.bold and LibFury.FONT_18_THICK or LibFury.FONT_18,
                                    click and T.RGB.BLUE or (line.gold and VIOLET or (line.bold and TEXT or MUTED)), 0, y, WIDTH, nil, true)
             if click then
                 label:SetMouseEnabled(true)

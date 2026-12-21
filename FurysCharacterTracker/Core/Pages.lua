@@ -90,7 +90,7 @@ end
 
 function Pages.StartHeader()
     -- 1.9.26: in game, Start here is the walkthrough; this page is "How the board works".
-    return CT.live and (GetString(FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS)) or GetString(FURYSCHARACTERTRACKER_START_HERE), "Fury's Character Tracker v" .. CT.version .. "  ·  " .. (CT.live and (GetString(FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_FROM_THE)) or GetString(FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_WITH_THE))
+    return CT.live and (GetString(FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS)) or GetString(LIBFURY_START_HERE), "Fury's Character Tracker v" .. CT.version .. "  ·  " .. (CT.live and (GetString(FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_FROM_THE)) or GetString(FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_WITH_THE))
 end
 
 -- Research timers -----------------------------------------------------------------------------

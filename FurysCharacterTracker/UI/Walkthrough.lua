@@ -44,7 +44,7 @@ local function StepWelcome()
     return { title = GetString(FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER), note = NOTE_FIRST,
         intro = GetString(FURYSCHARACTERTRACKER_THIS_ADDON_PUTS_EVERY_CHARACTER_YOU),
         controls = Lines({
-            GetString(FURYSCHARACTERTRACKER_HERE_IS_THE_WHOLE_IDEA_IN),
+            GetString(LIBFURY_W_HERE_IS_THE_WHOLE_IDEA_IN),
             GetString(FURYSCHARACTERTRACKER_N1_LOG_IN_ON_EACH_OF),
             GetString(FURYSCHARACTERTRACKER_N2_TYPE_FCT_IN_CHAT_AND),
             GetString(FURYSCHARACTERTRACKER_N3_LOOK_AT_THE_BOARD_ANY),
@@ -153,7 +153,7 @@ local function StepTools()
     return { title = GetString(FURYSCHARACTERTRACKER_WINDOWS_TOOLS_OPTIONAL),
         intro = GetString(FURYSCHARACTERTRACKER_WANT_TO_SEE_YOUR_BOARD_WITH),
         controls = {
-            { type = "button", name = GetString(FURYSCHARACTERTRACKER_GET_THE_WINDOWS_TOOLS),
+            { type = "button", name = GetString(LIBFURY_W_GET_THE_WINDOWS_TOOLS),
               tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB),
               func = function() RequestOpenUnsafeURL(CT.toolsUrl) end },
             { type = "description", text = GetString(FURYSCHARACTERTRACKER_N1_DOWNLOAD_THE_ZIP_AND_UNZIP) },
@@ -174,14 +174,14 @@ local function StepDone()
         end
         return string.format(GetString(FURYSCHARACTERTRACKER_YOU_TURNED_ON_OF_NOTHING_HERE), #names, total, table.concat(names, ", "))
     end
-    return { title = GetString(FURYSCHARACTERTRACKER_YOU_RE_ALL_SET), note = NOTE_LAST,
+    return { title = GetString(LIBFURY_W_YOURE_ALL_SET), note = NOTE_LAST,
         controls = {
             { type = "description", text = Summary },
             { type = "description", text = GetString(FURYSCHARACTERTRACKER_NEXT_LOG_IN_ON_EACH_OF) },
             { type = "button", name = GetString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD), width = "half",
               tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT),
               func = function() Walk:Hide() CT.Window:Show() end },
-            { type = "button", name = GetString(FURYSCHARACTERTRACKER_OPEN_SETTINGS), width = "half",
+            { type = "button", name = GetString(LIBFURY_W_OPEN_SETTINGS), width = "half",
               tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_CHARACTER_TRACKER_SETTINGS_WHERE_EVERY),
               func = function() Walk:Hide() CT.Settings:Open() end },
             { type = "button", name = GetString(FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS), width = "half",

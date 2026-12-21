@@ -1,0 +1,788 @@
+Fury's Character Tracker: notes for translators, one per text id (id, a tab, then the note).
+The texts themselves are in the addon folder: lang/strings.lua (English) and lang/<language>.lua.
+Note format: where it shows | length limit | what it is about.
+
+SI_BINDING_NAME_FURYCT_WINDOW	Controls > Keybindings > key name | ~40 chars | open addon windows
+SI_BINDING_NAME_FURYCT_BRAG	Controls > Keybindings > key name | ~40 chars | open addon windows
+SI_BINDING_NAME_FURYCT_TIMERS	Controls > Keybindings > key name | ~40 chars | open addon windows
+FURYSCHARACTERTRACKER_LEVEL	hover tip of an unread board row, %s = level, race, class, alliance | long, wraps | character info
+FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT	hover tip of an unread board row, shown instead of level line | long, wraps | character roster
+FURYSCHARACTERTRACKER_MAXED_ON	first cell of the board footer row, counts per column follow | tight, ~12 chars | maxed skill lines
+FURYSCHARACTERTRACKER_CHARACTER	singular noun in a count (1 character) | short | chat output
+FURYSCHARACTERTRACKER_ACCOUNT_AS_SAVED_AT_ITS_LAST_LOGOUT	status line under the board, %s = account label | one line, ~100 chars | saved data
+FURYSCHARACTERTRACKER_AS_SAVED	status line under the board: %s = account label, %s = date or next text | one line, ~100 chars | saved data
+FURYSCHARACTERTRACKER_LOG_IN_ON_THAT_ACCOUNT_TO	status line part under the board, joined with  ·  | one line, ~100 chars | offline account data
+FURYSCHARACTERTRACKER_NOTHING_READ_YET_THIS_CHARACTER_IS	status line under the board on a fresh character | one line, wraps | character reading
+FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION	status line part under the board, %d = count | one line, wraps | addon update, new columns
+FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS	status line part under the board, %d = count | one line | unread characters
+FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS_LOG_IN	status line part under the board, %d = count | one line | unread characters
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_THIS_ACCOUNT_IS	status line part under the board | one line | character roster
+FURYSCHARACTERTRACKER_FCT_UNREAD_LISTS_THE_OUT_OF	status line part under the board, slash command stays | one line | unread characters
+FURYSCHARACTERTRACKER_WRITS_RESET_AT_YOUR_TIME	Daily tab status line after the character count, %s = clock time (the player's own time) | one line | daily crafting writs
+FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_YET_ONE_LINE	appended to the count in the status line of the progress tab | wraps | daily progress history
+FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME	subtitle of the character details page | one line, ~110 chars | character info
+FURYSCHARACTERTRACKER_PROGRESS	block title on the character details page and tab title | ~20 chars | character progress
+FURYSCHARACTERTRACKER_CLICK_TO_TURN_IT	line in the Alerts section of the guide page: [state] label: about  Click to turn it on/off | wraps | alert switches
+FURYSCHARACTERTRACKER_ON	state shown in brackets before an alert switch | very tight, ~4 chars | alert switches
+FURYSCHARACTERTRACKER_OFF	word for off, inserted into chat line and switch lines | very short | alert switches
+FURYSCHARACTERTRACKER_ON_2	word for on, inserted into chat line and switch lines | very short | alert switches
+FURYSCHARACTERTRACKER_N4_ALERTS	section title on the How the board works page | one line, ~40 chars | chat alerts
+FURYSCHARACTERTRACKER_ADDON_ABOUT_CLICK_FOR_ITS_ESOUI_PAGE	line in the More section, %s = addon name, %s = what it does | wraps | other Fury addons
+FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS	LAM button half width in guide, also page title | ~14 chars, cut off | board help page
+FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_FROM_THE	subtitle hint on the How the board works page | one line, wraps | help pages
+FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_WITH_THE	subtitle hint on the start page (offline viewer) | one line, wraps | help pages
+FURYSCHARACTERTRACKER_NOTHING_TO_SHOW_EVERY_CHARACTER_HERE	summary line of the Research timers window when empty | wraps | trait research
+FURYSCHARACTERTRACKER_RESEARCHING_1_SLOT_FREE	Research timers summary, %d = researching now; one slot free | one line | trait research slots
+FURYSCHARACTERTRACKER_RESEARCHING_N_SLOTS_FREE	Research timers summary, %d = researching now, %d = free slots (0 or 2 and more) | one line | trait research slots
+FURYSCHARACTERTRACKER_N1_SLOT_FREE	Research timers list cell, count 1 | tight | trait research slots
+FURYSCHARACTERTRACKER_NAME_1_SLOT_CRAFTS	Command Center tooltip line, %s = character, one free research slot, %s = crafts | one line | free research slots
+FURYSCHARACTERTRACKER_AS_SAVED_AT_THAT_ACCOUNT_S	appended to the research timers summary for another account | one line | saved data
+FURYSCHARACTERTRACKER_DONE	cell value in Weekly and writ columns | tight, 64 to 190 px | weekly runs and daily writs
+FURYSCHARACTERTRACKER_SLOT_FREE_START_MORE	cell in the Ends column of the Research timers window | tight, ~22 chars | trait research slots
+FURYSCHARACTERTRACKER_IDLE	cell in the Time left column of the Research timers list | very tight, ~10 chars | idle research slot
+FURYSCHARACTERTRACKER_NOTHING_RESEARCHING	cell in the Ends column of the Research timers list | tight, ~22 chars | trait research
+FURYSCHARACTERTRACKER_YEARS_NONSTOP	note under the Hours played tile on the brag card | ~25 chars | playtime
+FURYSCHARACTERTRACKER_DAYS_NONSTOP	note under the Hours played tile on the brag card | ~25 chars | playtime
+FURYSCHARACTERTRACKER_HOURS_PLAYED	line label in character details | ~40 chars | played time
+FURYSCHARACTERTRACKER_CHAMPION_POINTS	tile label on the brag card | ~25 chars | champion points
+FURYSCHARACTERTRACKER_OF_N_ACCOUNT_WIDE	note under a brag card tile, %s = top number | ~25 chars | champion points
+FURYSCHARACTERTRACKER_OF_N_TRACKED	note under the skill lines tile, %s = total | ~25 chars | skill lines
+FURYSCHARACTERTRACKER_OF_N_STICKER_BOOK	note under the set items tile, %s = total | short | set collections
+FURYSCHARACTERTRACKER_OF_N	note under a brag card tile, %s = total | short | outfit styles
+FURYSCHARACTERTRACKER_LOG_IN_TO_READ	note under a brag card tile when data is missing | ~25 chars | brag card stats
+FURYSCHARACTERTRACKER_MOST_ACHIEVEMENT_POINTS	tile label on the brag card | ~25 chars | achievements
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED	label for a progress value (also summary stat label) | ~25 chars | skill points earned
+FURYSCHARACTERTRACKER_ACROSS_1_CHARACTER	note under the skill points tile | ~25 chars | skill points
+FURYSCHARACTERTRACKER_ACROSS_N_CHARACTERS	note under the skill points tile, %d = count (2 or more) | ~25 chars | skill points
+FURYSCHARACTERTRACKER_SKILL_LINES_MAXED	tile label on the brag card | ~25 chars | skill lines
+FURYSCHARACTERTRACKER_TRAITS_RESEARCHED	summary progress bar label + progress tooltip label | ~25 chars | crafting trait research
+FURYSCHARACTERTRACKER_KNOW_EVERY_TRAIT	note under the traits researched tile on the brag card, %d = characters | ~25 chars | crafting research
+FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTERS	tile label on the brag card | ~25 chars | crafting
+FURYSCHARACTERTRACKER_N7_CRAFTS_AT_50_EVERY_TRAIT	note under the Grandmaster crafters tile | ~25 chars | crafting skill lines and traits
+FURYSCHARACTERTRACKER_VAMPIRE_WEREWOLF	tile label on the brag card | ~25 chars | vampire and werewolf skill lines
+FURYSCHARACTERTRACKER_BOTH_LINES_MAXED	note under the Vampire + Werewolf tile | ~25 chars | skill lines
+FURYSCHARACTERTRACKER_SCRIBING_COMPLETE	tile label on the brag card | ~25 chars | scribing
+FURYSCHARACTERTRACKER_EVERY_GRIMOIRE_AND_SCRIPT	note under the Scribing complete tile | ~25 chars | scribing grimoires and scripts
+FURYSCHARACTERTRACKER_ALL_COMPANIONS	tile label on the brag card | ~25 chars | companions
+FURYSCHARACTERTRACKER_EVERY_ONE_UNLOCKED	note under the All companions tile | ~25 chars | companions
+FURYSCHARACTERTRACKER_RIDING_MAXED	tile label on the brag card | ~25 chars | riding skills
+FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY	note under the Riding maxed tile | ~25 chars | riding speed, stamina, capacity
+FURYSCHARACTERTRACKER_MOST_RECIPES_KNOWN	tile label on the brag card | ~25 chars | provisioning recipes
+FURYSCHARACTERTRACKER_MOST_FURNISHING_PLANS	tile label on the brag card | ~25 chars | furnishing plans (housing)
+FURYSCHARACTERTRACKER_MOST_MOTIF_STYLES	tile label on the brag card | ~25 chars | crafting motifs / styles
+FURYSCHARACTERTRACKER_SET_ITEMS_COLLECTED	tile label on the brag card | ~25 chars | set item collections
+FURYSCHARACTERTRACKER_OUTFIT_STYLES	tile label on the brag card | ~25 chars | outfit styles (appearance)
+FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ	brag card subtitle, %d of %d = characters read of all | one line | character roster
+FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ_FCT_UNREAD	brag card subtitle in game, %d of %d = characters read of all; slash command stays | one line | character roster
+FURYSCHARACTERTRACKER_OF_CLASSES	subtitle of the brag card: count  ·  classes  ·  megaserver | one line, ~80 chars | character roster
+FURYSCHARACTERTRACKER_EVERY_CLASS_EVERY_ROLE	heading on the brag card, shown when all classes and roles are covered | one line, ~30 chars | classes
+FURYSCHARACTERTRACKER_CLASSES_ROLES	section title on the brag card | ~25 chars | classes and roles
+FURYSCHARACTERTRACKER_CHARACTERS_PRESS_CTRL_C_TO_COPY	note in the Copy for Discord window, %s = text length in characters (letters) | wraps | Discord export
+FURYSCHARACTERTRACKER_CHARACTERS_MORE_THAN_THE_ONE_DISCORD	note in the Copy for Discord window, %s = text length, %s = Discord limit | wraps | Discord export
+FURYSCHARACTERTRACKER_LEVEL_2	first line of a character copied for Discord, ** is Discord bold | no limit | character info
+FURYSCHARACTERTRACKER_ROLE_PICK	line of Discord text, %s = role | no limit | roles
+FURYSCHARACTERTRACKER_SKILL_POINTS	item of a Discord text line, %s / %s = skill points earned / most possible | no limit | skill points
+FURYSCHARACTERTRACKER_N_ACHIEVEMENT_POINTS	Discord text, %s = number | no limit | achievements
+FURYSCHARACTERTRACKER_N_HOURS	Discord text, %s = number | no limit | playtime
+FURYSCHARACTERTRACKER_LINES_MAXED_LIST	Discord text line, %s = maxed skill line groups | no limit | skill lines
+FURYSCHARACTERTRACKER_RESEARCH_RIDING_COMPANIONS	line of Discord text | no limit | research, riding, companions
+FURYSCHARACTERTRACKER_WEARING_SETS	Discord text line, %s = worn gear sets | no limit | gear sets
+FURYSCHARACTERTRACKER_NOTE_TEXT	line with your note, %s = the note; on the character page, the name hover tip and Discord text | no limit | your note on a character
+FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN	note in the Copy for Discord window for one character | wraps | Discord export
+FURYSCHARACTERTRACKER_ROLE_2	column header + label on character page | tight, 88 px (~11 chars) | player role (DPS, tank, healer)
+FURYSCHARACTERTRACKER_DPS_GEAR	label on character page + roster pick field title | ~20 chars | gear farmed for DPS role
+FURYSCHARACTERTRACKER_TANK_HEALER_GEAR	label on character page + roster pick field title | ~20 chars | gear farmed for tank or healer role
+FURYSCHARACTERTRACKER_PLANNED_RACE	label on character page + roster pick field title | ~20 chars | planned race change
+FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION_2	chat line from /fct unread, %d = count, %s = names | no limit | addon update, unread characters
+FURYSCHARACTERTRACKER_ALL_1_CHARACTER_ON_THIS_ACCOUNT_WERE_READ	chat line (/fct unread), one character, %d = days | no limit | unread characters
+FURYSCHARACTERTRACKER_ALL_N_CHARACTERS_ON_THIS_ACCOUNT_WERE_READ	chat line (/fct unread), %d = characters (2 or more), %d = days | no limit | unread characters
+FURYSCHARACTERTRACKER_NEVER_READ_LOG_IN_ON_EACH	chat line from /fct unread, %d = count, %s = names | no limit | unread characters
+FURYSCHARACTERTRACKER_NOT_READ_IN_DAYS_OLDEST_FIRST	chat line from /fct unread, %d = count, %d = days, %s = names | no limit | unread characters
+FURYSCHARACTERTRACKER_D_H	time left cell in research timers / board, short units | very tight, ~8 chars | durations
+FURYSCHARACTERTRACKER_H_M	time left cell in research timers / board, short units | very tight, ~8 chars | durations
+FURYSCHARACTERTRACKER_M	time left cell in research timers / board, short units | very tight, ~8 chars | durations
+FURYSCHARACTERTRACKER_NEVER	last-read date cell on the board and chat lines | tight, ~12 chars | last login
+FURYSCHARACTERTRACKER_TODAY	last-read date cell on the board and chat lines | tight, ~12 chars | last login
+FURYSCHARACTERTRACKER_YESTERDAY	last-read date cell on the board and chat lines | tight, ~12 chars | last login
+FURYSCHARACTERTRACKER_N_DAYS_AGO	last-read cell, %s = number of days (2 or more) | tight, ~12 chars | last login
+FURYSCHARACTERTRACKER_WEAPONS	board tab title and skill group title | tab, tight, ~12 chars | weapon skill lines
+FURYSCHARACTERTRACKER_N2H	column header on the Weapons tab (short skill line name) | very tight, ~8 chars | weapon skill lines
+FURYSCHARACTERTRACKER_N1H_S	column header on the Weapons tab (short skill line name) | very tight, ~8 chars | weapon skill lines
+FURYSCHARACTERTRACKER_DW	column header on the Weapons tab (short skill line name) | very tight, ~8 chars | weapon skill lines
+FURYSCHARACTERTRACKER_BOW	column header on the Weapons tab (short skill line name) | very tight, ~8 chars | weapon skill lines
+FURYSCHARACTERTRACKER_DESTRO	column header on the Weapons tab (short skill line name) | very tight, ~8 chars | weapon skill lines
+FURYSCHARACTERTRACKER_RESTO	column header on the Weapons tab (short skill line name) | very tight, ~8 chars | weapon skill lines
+FURYSCHARACTERTRACKER_MEDIUM	column header on the Armor tab | very tight, ~8 chars | armor skill lines
+FURYSCHARACTERTRACKER_GUILDS_AVA	board tab title and skill group title | tab, tight, ~14 chars | guild and AvA skill lines
+FURYSCHARACTERTRACKER_GUILDS	short group name in overview column / Discord text | very tight, ~8 chars | guild skill lines
+FURYSCHARACTERTRACKER_DARK_BRO	column header on the Guilds & AvA tab (short skill line name) | very tight, ~10 chars | guild skill lines
+FURYSCHARACTERTRACKER_FIGHTERS	column header on the Guilds & AvA tab (short skill line name) | very tight, ~10 chars | guild skill lines
+FURYSCHARACTERTRACKER_MAGES	column header on the Guilds & AvA tab (short skill line name) | very tight, ~10 chars | guild skill lines
+FURYSCHARACTERTRACKER_PSIJIC	column header on the Guilds & AvA tab (short skill line name) | very tight, ~10 chars | guild skill lines
+FURYSCHARACTERTRACKER_THIEVES	column header on the Guilds & AvA tab (short skill line name) | very tight, ~10 chars | guild skill lines
+FURYSCHARACTERTRACKER_UNDAUNTED	column header on the Guilds & AvA tab (short skill line name) | very tight, ~10 chars | guild skill lines
+FURYSCHARACTERTRACKER_ALLIANCE_WAR	column header on the Guilds & AvA tab (short skill line name) | very tight, ~10 chars | guild skill lines
+FURYSCHARACTERTRACKER_WORLD	board tab title and skill group title | tab, tight, ~10 chars | world skill lines
+FURYSCHARACTERTRACKER_ANTIQUITIES	column header on the World tab (short skill line name) | very tight, ~10 chars | world skill lines
+FURYSCHARACTERTRACKER_SOUL_MAGIC	column header on the World tab (short skill line name) | very tight, ~10 chars | world skill lines
+FURYSCHARACTERTRACKER_LEGERDEMAIN	column header on the World tab (short skill line name) | very tight, ~10 chars | world skill lines
+FURYSCHARACTERTRACKER_WEREWOLF	column header on the World tab (short skill line name) | very tight, ~10 chars | world skill lines
+FURYSCHARACTERTRACKER_CRAFTING	board tab title and skill group title | tab, tight, ~12 chars | crafting skill lines
+FURYSCHARACTERTRACKER_SMITH	column header on the Crafting and Research tabs (short craft name) | very tight, ~8 chars | crafting skill lines
+FURYSCHARACTERTRACKER_CLOTH	column header on the Crafting and Research tabs (short craft name) | very tight, ~8 chars | crafting skill lines
+FURYSCHARACTERTRACKER_WOOD	column header on the Crafting and Research tabs (short craft name) | very tight, ~8 chars | crafting skill lines
+FURYSCHARACTERTRACKER_JEWELRY	column header on the Crafting and Research tabs (short craft name) | very tight, ~8 chars | crafting skill lines
+FURYSCHARACTERTRACKER_ALCHEMY	column header on the Crafting and Research tabs (short craft name) | very tight, ~8 chars | crafting skill lines
+FURYSCHARACTERTRACKER_ENCHANT	column header on the Crafting and Research tabs (short craft name) | very tight, ~8 chars | crafting skill lines
+FURYSCHARACTERTRACKER_PROVIS	column header on the Crafting and Research tabs (short craft name) | very tight, ~8 chars | crafting skill lines
+FURYSCHARACTERTRACKER_BLACKSMITHING	craft name in the offline viewer (game names used in game) | ~20 chars | crafting professions
+FURYSCHARACTERTRACKER_CLOTHING	craft name in the offline viewer (game names used in game) | ~20 chars | crafting professions
+FURYSCHARACTERTRACKER_ENCHANTING	craft name in the offline viewer (game names used in game) | ~20 chars | crafting professions
+FURYSCHARACTERTRACKER_PROVISIONING	craft name in the offline viewer (game names used in game) | ~20 chars | crafting professions
+FURYSCHARACTERTRACKER_WOODWORKING	craft name in the offline viewer (game names used in game) | ~20 chars | crafting professions
+FURYSCHARACTERTRACKER_JEWELRY_CRAFTING	craft name in the offline viewer (game names used in game) | ~20 chars | crafting professions
+FURYSCHARACTERTRACKER_VIOLET_MAXED_BAR_HOW_FAR_ALONG	legend line under the board, color codes stay | one line, ~200 chars, wraps | board colors
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON	cell or hover text of an unread row on the board | wraps | unread characters
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_2	hover tip of an unread row | long, wraps | unread characters
+FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN	hover tip of a column title | long, wraps | sorting
+FURYSCHARACTERTRACKER_TYPE_PART_OF_A_NAME_OR	hover tip of the search box on the board | long, wraps | search filter
+FURYSCHARACTERTRACKER_THE_ACCOUNT_AND_MEGASERVER_ON_THE	hover tip of the account drop-down on the board | long, wraps | accounts, megaserver
+FURYSCHARACTERTRACKER_SETTINGS_ALSO_SETTINGS_ADDONS_FURY_S	hover tip of the gear (settings) button on the board | long, wraps | settings
+FURYSCHARACTERTRACKER_NEW_HERE_A_SHORT_GUIDE_THROUGH	hover tip of the Start here button on the board | long, wraps | first setup guide
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS	window title (font size 24) and board button label | ~25 chars | crafting research timers
+FURYSCHARACTERTRACKER_EVERY_RESEARCH_SLOT_ON_THIS_ACCOUNT	hover tip of the Research timers button under the board | long, wraps | trait research
+FURYSCHARACTERTRACKER_BRAG_CARD	button under the board and window title | button, ~14 chars (font shrinks) | brag card
+FURYSCHARACTERTRACKER_YOUR_ROSTER_S_BEST_NUMBERS_ON	hover tip of the Brag card button | long, wraps | brag card
+FURYSCHARACTERTRACKER_THE_TAB_YOU_ARE_LOOKING_AT	hover tip of the Copy for Discord button | long, wraps | Discord export
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL	button under the board and title of the export dialog | button, ~16 chars (font shrinks) | Excel export
+FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_FREE	hover tip of the Export to Excel button | long, wraps | Excel export via Windows tools
+FURYSCHARACTERTRACKER_READ_THIS_CHARACTER	button under the board | button, ~20 chars (font shrinks) | character reading
+FURYSCHARACTERTRACKER_READS_THE_CHARACTER_YOU_ARE_ON	hover tip of the Read this character button | long, wraps | character reading
+FURYSCHARACTERTRACKER_THIS_SAVES_THE_BOARD_AND_RELOADS_THE_UI	export dialog body; the file names and Save for Excel stay English | dialog, wraps | Excel export
+FURYSCHARACTERTRACKER_SAVED_1_CHARACTER_FOR_EXPORT	chat line after the export reload, one character; file names and Save for Excel stay English | no limit | Excel export
+FURYSCHARACTERTRACKER_SAVED_N_CHARACTERS_FOR_EXPORT	chat line after the export reload, %d = characters (0 or 2 and more); file names and Save for Excel stay English | no limit | Excel export
+FURYSCHARACTERTRACKER_FCT_OPEN_THE_BOARD_ALSO_ON	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_START_THE_START_HERE_GUIDE	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_GUIDE_HOW_THE_BOARD_WORKS	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_OVERVIEW_CLASS_WEAPONS_ARMOR_GUILDS	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_BRAG_THE_BRAG_CARD_YOUR	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_TIMERS_RESEARCH_TIMERS_WINDOW_WHAT	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_RESEARCH_RESEARCH_SLOTS_AND_TIMERS	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_SETTINGS_OPEN_THE_SETTINGS_PAGE	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_ALERTS_ON_OFF_CHAT_LINE	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_UNREAD_CHARACTERS_NEVER_READ_OR	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_SCAN_READ_THIS_CHARACTER_AGAIN	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_EXPORT_EXPORT_TO_EXCEL_ASKS	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_FCT_TOOLS_GET_THE_WINDOWS_TOOLS	chat line of /fct help: command, two spaces, what it does | no limit | slash commands
+FURYSCHARACTERTRACKER_N1_GET_YOUR_CHARACTERS_ON_THE	step title in the Start here guide | one line, ~40 chars | first setup
+FURYSCHARACTERTRACKER_LOG_IN_ON_EACH_CHARACTER_ONCE	guide text line in the Start here guide (189 is the offline viewer text) | wraps | first setup
+FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE	guide text line in the Start here guide (189 is the offline viewer text) | wraps | first setup
+FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE_2	guide text line in the Start here guide (189 is the offline viewer text) | wraps | first setup
+FURYSCHARACTERTRACKER_AFTER_THAT_A_CHARACTER_UPDATES_BY	guide text line in the Start here guide (189 is the offline viewer text) | wraps | first setup
+FURYSCHARACTERTRACKER_THE_GAME_SAVES_WHEN_YOU_LOG	guide text line in the Start here guide (189 is the offline viewer text) | wraps | first setup
+FURYSCHARACTERTRACKER_N2_READ_THE_BOARD	step title in the Start here guide | one line, ~40 chars | reading the board
+FURYSCHARACTERTRACKER_VIOLET_TILE_MAXED_A_BAR_BEHIND	guide text line in the Start here guide (194 is the offline viewer text) | wraps | reading the board
+FURYSCHARACTERTRACKER_HOVER_ANY_CELL_OR_ANY_COLUMN	guide text line in the Start here guide (194 is the offline viewer text) | wraps | reading the board
+FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED	guide text line in the Start here guide (194 is the offline viewer text) | wraps | reading the board
+FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED_2	guide text line in the Start here guide (194 is the offline viewer text) | wraps | reading the board
+FURYSCHARACTERTRACKER_THE_BOTTOM_ROW_COUNTS_HOW_MANY	guide text line in the Start here guide (194 is the offline viewer text) | wraps | reading the board
+FURYSCHARACTERTRACKER_N3_THE_TABS	step title in the Start here guide | one line, ~40 chars | board tabs
+FURYSCHARACTERTRACKER_OVERVIEW_HOW_MANY_SKILL_LINES_OF	guide text line in the Start here guide | wraps | board tabs
+FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_ALLIANCE_THE_THREE	guide text line in the Start here guide | wraps | board tabs
+FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING	guide text line in the Start here guide | wraps | board tabs
+FURYSCHARACTERTRACKER_RESEARCH_TRAITS_KNOWN_IN_EACH_CRAFT	Start here guide page, section 3 tab list line | long, wraps | crafting research
+FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL	Start here guide page, section 3 tab list line | long, wraps | daily activities and writs
+FURYSCHARACTERTRACKER_WEEKLY_THE_WEEKLY_LEADERBOARDS_THE_WEEKLY	Start here guide page, section 3 tab list line | long, wraps | weekly leaderboards
+FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_FURNISHING_PLANS_MOTIFS_SCRI	Start here guide page, section 3 tab list line | long, wraps | collections
+FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_POINTS_STILL	Start here guide page, section 3 tab list line | long, wraps | skill points
+FURYSCHARACTERTRACKER_WALLET_CP_GOLD_AND_OTHER_CURRENCIES	Start here guide page, section 3 tab list line | long, wraps | currencies and Champion Points
+FURYSCHARACTERTRACKER_PROGRESS_WHAT_EACH_CHARACTER_GAINED_IN	guide text line and board help line | no limit | Progress tab
+FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_ROLE_GEAR	Start here guide page, section 3 tab list line | long, wraps | roles and gear
+FURYSCHARACTERTRACKER_N4_ALERTS_EVERYTHING_STARTS_TURNED_OFF	Start here guide page, section title | one line, ~60 chars | alert switches
+FURYSCHARACTERTRACKER_N5_MORE	Start here guide page, section title | short, one line | more features
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR	Start here guide page line (in game) | long, wraps | board buttons
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR_2	same line in the offline Windows viewer | long, wraps | board buttons
+FURYSCHARACTERTRACKER_KEYS_FOR_THE_BOARD_AND_ITS	Start here guide page line | long, wraps | keybinds
+FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_ON_THIS_PC_THE	Start here guide page line | long, wraps | account switching
+FURYSCHARACTERTRACKER_OFFLINE_VIEWER_AND_EXCEL_EXPORT_THE	Start here guide page line, clickable link | long, wraps | offline viewer download
+FURYSCHARACTERTRACKER_ALERTS_ARE_SWITCHED_IN_GAME_THE	offline Windows viewer, alerts section text | long, wraps | alert switches
+FURYSCHARACTERTRACKER_RESEARCH_FINISHED	switch label on Start here page and settings | ~40 chars | research alert
+FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_RESEARCH_FINISHES	switch description, joined after the label | long, wraps | research alert
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY	switch label on Start here page and settings | ~40 chars | riding lesson alert
+FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_A_CHARACTER	switch description, joined after the label | long, wraps | riding lesson alert
+FURYSCHARACTERTRACKER_SUMMARY_AT_LOGIN	switch label on Start here page and settings | ~40 chars | login summary
+FURYSCHARACTERTRACKER_ONE_CHAT_LINE_NAMING_WHAT_FINISHED	switch description, joined after the label | long, wraps | login summary
+FURYSCHARACTERTRACKER_OPEN_THE_BOARD_AT_LOGIN	switch label on Start here page and settings | ~40 chars | board window
+FURYSCHARACTERTRACKER_THE_BOARD_IS_ON_SCREEN_EVERY	switch description, joined after the label | long, wraps | board window
+FURYSCHARACTERTRACKER_OVERVIEW	tab name on the board | tight, ~30% longer max | overview
+FURYSCHARACTERTRACKER_EVERYTHING_AT_A_GLANCE_HOW_MANY	tab tooltip on the board (hover a tab) | long, wraps | overview of skill lines
+FURYSCHARACTERTRACKER_WHO_EACH_CHARACTER_IS_LEVEL_RACE	tab tooltip on the board (hover a tab) | long, wraps | class skill lines and subclassing
+FURYSCHARACTERTRACKER_THE_RANK_OF_EVERY_WEAPON_SKILL	tab tooltip on the board (hover a tab) | long, wraps | weapon skill lines
+FURYSCHARACTERTRACKER_THE_RANK_OF_THE_THREE_ARMOR	tab tooltip on the board (hover a tab) | long, wraps | armor skill lines
+FURYSCHARACTERTRACKER_GUILD_AND_ALLIANCE_WAR_SKILL_LINES	tab tooltip on the board (hover a tab) | long, wraps | guild and Alliance War skill lines
+FURYSCHARACTERTRACKER_WORLD_SKILL_LINES_SUCH_AS_LEGERDEMAIN	tab tooltip on the board (hover a tab) | long, wraps | world skill lines
+FURYSCHARACTERTRACKER_THE_RANK_OF_THE_SEVEN_CRAFTING	tab tooltip on the board (hover a tab) | long, wraps | crafting skill lines
+FURYSCHARACTERTRACKER_RESEARCH	column header + section title on character page | tight, 84 px (~11 chars) | crafting trait research
+FURYSCHARACTERTRACKER_TRAITS_KNOWN_AND_MISSING_PER_CRAFT	tab tooltip on the board (hover a tab) | long, wraps | crafting research
+FURYSCHARACTERTRACKER_DAILY	section title on character page (also activities) | one line, ~30 chars | daily tasks
+FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_CAN_STILL_DO	tab tooltip on the board (hover a tab) | long, wraps | daily activities and writs
+FURYSCHARACTERTRACKER_WEEKLY	tab name on the board | tight, ~30% longer max | weekly leaderboards
+FURYSCHARACTERTRACKER_THE_WEEKLY_LEADERBOARDS_WHICH_CHARACTERS_RAN	tab tooltip on the board (hover a tab) | long, wraps | weekly leaderboards
+FURYSCHARACTERTRACKER_COLLECTIONS	tab name on the board | tight, ~30% longer max | collections
+FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING	tab tooltip on the board (hover a tab) | long, wraps | collections
+FURYSCHARACTERTRACKER_WHERE_THE_SKILL_POINTS_STILL_TO	tab tooltip on the board (hover a tab) | long, wraps | skill points
+FURYSCHARACTERTRACKER_WALLET_CP	section title on character page | one line, ~30 chars | currencies and champion points
+FURYSCHARACTERTRACKER_TOTAL	label of the totals row (Wallet, Progress tabs) | ~ name column, 184 px | currencies
+FURYSCHARACTERTRACKER_GOLD_TEL_VAR_ALLIANCE_POINTS_WRIT	tab tooltip on the board (hover a tab) | long, wraps | currencies and Champion Points
+FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_GAINED_IN_THE	tab tooltip on the board (hover a tab) | long, wraps | progress over 7 and 30 days
+FURYSCHARACTERTRACKER_ROLES_GEAR	tab name on the board | tight, ~30% longer max | roles and gear
+FURYSCHARACTERTRACKER_YOUR_OWN_PICKS_AND_NOTE_PER	tab tooltip on the board (hover a tab) | long, wraps | roles and gear
+FURYSCHARACTERTRACKER_RESEARCH_DONE	chat alert: character+suffix, item, trait, craft | no limit | crafting research
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2	chat alert: character+suffix | no limit | riding lesson
+FURYSCHARACTERTRACKER_ALERTS_ON_A_CHAT_LINE_WHEN_RESEARCH	chat line after turning alerts on | no limit | alerts
+FURYSCHARACTERTRACKER_ALERTS_OFF_A_CHAT_LINE_WHEN_RESEARCH	chat line after turning alerts off | no limit | alerts
+FURYSCHARACTERTRACKER_RESEARCH_FINISHED_ON_FCT_RESEARCH_FOR	chat line at login, %s = list of characters | no limit | crafting research
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_ON	chat line at login, %s = list of characters | no limit | riding lesson
+FURYSCHARACTERTRACKER_EXPORT_AND_RELOAD	confirm pop-up button (LibFury) | ~20 chars, font shrinks | data export
+FURYSCHARACTERTRACKER_UPDATED	chat line, %s = character name | no limit | character scan
+FURYSCHARACTERTRACKER_IS_TURNED_OFF_IN_CHARACTER_TRACKER	chat line, %s = character name | no limit | character tracking settings
+FURYSCHARACTERTRACKER_WRITS_OPEN_TODAY	Command Center tile name | ~25 chars, one line | crafting writs
+FURYSCHARACTERTRACKER_ALL_WRITS_DONE_TODAY	Command Center tile status line | one line, ~40 chars | crafting writs
+FURYSCHARACTERTRACKER_N1_WRIT_OPEN_ON_1_CHARACTER	Command Center tile line, one writ on one character | one line | daily writs
+FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_1_CHARACTER	Command Center tile line, %d = writs (2 or more) on one character | one line | daily writs
+FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_N_CHARACTERS	Command Center tile line, %d = writs, %d = characters (2 or more) | one line | daily writs
+FURYSCHARACTERTRACKER_CHARACTERS	plural noun in a count (3 characters) | short | chat output
+FURYSCHARACTERTRACKER_DAILY_CRAFTING_WRITS_NOT_DONE_YET	Command Center tile tooltip | long, wraps | crafting writs
+FURYSCHARACTERTRACKER_WRITS_NOT_DONE_YET_TODAY	Command Center tile tooltip, list heading | wraps | crafting writs
+FURYSCHARACTERTRACKER_CLICK_TO_OPEN_THE_DAILY_TAB	Command Center tile tooltip line | wraps | crafting writs
+FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_LEFT	Command Center tile name | ~25 chars, one line | daily endeavors
+FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_NOT_READ_YET_TODAY	Command Center tile status line | one line, ~40 chars | daily endeavors
+FURYSCHARACTERTRACKER_ALL_DAILY_ENDEAVORS_DONE	Command Center tile status line | one line, ~40 chars | daily endeavors
+FURYSCHARACTERTRACKER_OF_DAILY_ENDEAVORS_LEFT	Command Center tile status line | one line, ~40 chars | daily endeavors
+FURYSCHARACTERTRACKER_THE_ACCOUNT_S_DAILY_ENDEAVORS_CHALLENGES	Command Center tile tooltip | long, wraps | daily endeavors
+FURYSCHARACTERTRACKER_RANDOM_DUNGEON	activity name inserted into tooltip sentences | short | group finder daily reward
+FURYSCHARACTERTRACKER_BATTLEGROUND	activity name inserted into tooltip sentences | short | group finder daily reward
+FURYSCHARACTERTRACKER_WEEKLY_TRIAL	column title on the board Weekly tab | ~190 px, short | weekly trial leaderboard
+FURYSCHARACTERTRACKER_WEEKLY_ARENA	column title on the board Weekly tab | ~190 px, short | weekly arena leaderboard
+FURYSCHARACTERTRACKER_N_SLOTS_FREE	Research timers list cell, %d = count (2 or more) | tight | trait research slots
+FURYSCHARACTERTRACKER_NAME_N_SLOTS_CRAFTS	Command Center tooltip line, %s = character, %d = free research slots (2 or more), %s = crafts | one line | free research slots
+FURYSCHARACTERTRACKER_CHARACTERS_WITH_FREE_RESEARCH_SLOTS	Command Center tooltip group heading | wraps | crafting research
+FURYSCHARACTERTRACKER_RESEARCH_2	unit word for the research group count in Command Center | short | crafting research
+FURYSCHARACTERTRACKER_RIDING_LESSONS_READY	Command Center tooltip group heading | wraps | riding lessons
+FURYSCHARACTERTRACKER_RIDING	unit word for the riding group count in Command Center | short | riding lessons
+FURYSCHARACTERTRACKER_DAILY_REWARDS_WAITING_HERE	Command Center tooltip group heading | wraps | daily group finder rewards
+FURYSCHARACTERTRACKER_DAILY_REWARDS	unit word for the reward group count in Command Center | short | daily group finder rewards
+FURYSCHARACTERTRACKER_SKILL_POINTS_TO_SPEND	Command Center tooltip group heading | wraps | skill points
+FURYSCHARACTERTRACKER_N_SKILL_POINTS_WAITING_TO_BE_SPENT	cell hover tip, %d = count (2 or more) | no limit | unassigned skill points
+FURYSCHARACTERTRACKER_SKILL_POINTS_3	count word, plural: shown as N skill points | short | skill points
+FURYSCHARACTERTRACKER_N1_WEEKLY_ENDEAVOR_LEFT	Command Center tooltip line, one weekly endeavor | one line | weekly endeavors
+FURYSCHARACTERTRACKER_N_WEEKLY_ENDEAVORS_LEFT	Command Center tooltip line, %d = weekly endeavors (2 or more) | one line | weekly endeavors
+FURYSCHARACTERTRACKER_NO_SCORE_YET	Command Center tooltip line: activity, character name | wraps | weekly leaderboards
+FURYSCHARACTERTRACKER_NAME_NO_SCORE_YET	Command Center tile tooltip line, %s = activity | no limit | weekly leaderboards
+FURYSCHARACTERTRACKER_WEEKLIES_LEFT	Command Center tooltip group heading | wraps | weekly activities
+FURYSCHARACTERTRACKER_WEEKLIES	unit word for the weekly group count in Command Center | short | weekly activities
+FURYSCHARACTERTRACKER_READY_FOR_YOU	Command Center tile name | ~25 chars, one line | things ready on the account
+FURYSCHARACTERTRACKER_NOTHING_READY_FOR_YOU	Command Center tile status line | one line, ~40 chars | things ready
+FURYSCHARACTERTRACKER_READY_LIST	Command Center tile line, %s = list of counts | one line | ready for you
+FURYSCHARACTERTRACKER_RESEARCH_SLOTS_RIDING_LESSONS_DAILY_REWARDS	Command Center tile tooltip | long, wraps | things ready
+FURYSCHARACTERTRACKER_AND_MORE	Command Center tooltip line under a group | wraps | list overflow
+FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT_CHARACTERS_COUNT_FROM	Command Center tile tooltip footer | long, wraps | things ready
+FURYSCHARACTERTRACKER_RESEARCH_TAB	Command Center tile right-click menu entry | ~30 chars | board tabs
+FURYSCHARACTERTRACKER_DAILY_TAB	Command Center tile right-click menu entry | ~30 chars | board tabs
+FURYSCHARACTERTRACKER_WEEKLY_TAB	Command Center tile right-click menu entry | ~30 chars | board tabs
+FURYSCHARACTERTRACKER_COLLECTIONS_TAB_RIDING	Command Center tile right-click menu entry | ~30 chars | board tabs
+FURYSCHARACTERTRACKER_SKILL_POINTS_TAB	Command Center tile right-click menu entry | ~30 chars | board tabs
+FURYSCHARACTERTRACKER_ITEM_TRAIT_AND_N_MORE_THIS_WEEK	Command Center line under a research timer, %s = item, %s = trait, %d = more this week | wraps | crafting research
+FURYSCHARACTERTRACKER_RESEARCH_DONE_NAME	Command Center timer line, %s = character name | no limit | crafting research timer
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_NAME	Command Center timer line, %s = character name | no limit | riding lesson timer
+FURYSCHARACTERTRACKER_DUNGEON	column header on the Daily tab | very tight | group finder daily reward
+FURYSCHARACTERTRACKER_THE_FIRST_RANDOM_DUNGEON_OF_THE	column tooltip text | wraps | random dungeon XP bonus
+FURYSCHARACTERTRACKER_BATTLEGROUND_2	column header on the Daily tab | very tight | group finder daily reward
+FURYSCHARACTERTRACKER_THE_FIRST_BATTLEGROUND_OF_THE_DAY	column tooltip text | wraps | battleground XP bonus
+FURYSCHARACTERTRACKER_TRIBUTE	column header on the Daily tab | very tight | Tales of Tribute daily reward
+FURYSCHARACTERTRACKER_TALES_OF_TRIBUTE_MATCH	activity name inserted into tooltip sentences | short | Tales of Tribute daily reward
+FURYSCHARACTERTRACKER_CHALLENGES_HAVE_RESET_SINCE_THE_LAST_READ	Daily tab top line, joined with  ·  , %s = daily or weekly | one line | endeavors
+FURYSCHARACTERTRACKER_CHALLENGES_OF_DONE	line in character details: kind, done, total | wraps | endeavors
+FURYSCHARACTERTRACKER_TODAY_S_REWARD_FOR_A_FROM	column header tooltip: activity name, bonus line | long, wraps | group finder daily reward
+FURYSCHARACTERTRACKER_READY_2	cell value + character page value | very tight, ~9 chars | riding lesson ready
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_3	cell tooltip and details line | wraps | character gear
+FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_NAME	cell hover tip, %s = activity name | wraps | group finder daily reward
+FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_WITH_XP_BONUS	cell hover tip, %s = activity name | wraps | group finder daily reward and XP bonus
+FURYSCHARACTERTRACKER_DAILY_REWARD_EARNED_THE_NEXT_ONE	cell tooltip: activity name, time left | wraps | group finder daily reward
+FURYSCHARACTERTRACKER_TRIALS_TRIAL_QUESTS_THIS_CHARACTER_HANDED	column header tooltip on the board | long, wraps | trial quests
+FURYSCHARACTERTRACKER_NO_TRIAL_QUEST_HANDED_IN_DURING	cell tooltip | wraps | trial quests
+FURYSCHARACTERTRACKER_TRIAL_QUESTS_HANDED_IN_LAST_7	cell tooltip heading | wraps | trial quests
+FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD_AND_XP_BONUS	label in character details, %s = activity name | wraps | group finder daily reward and XP bonus
+FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD	label in character details, %s = activity name | wraps | group finder daily reward
+FURYSCHARACTERTRACKER_TRIAL_QUESTS_LAST_7_DAYS	line label in character details | ~40 chars | trial quests
+FURYSCHARACTERTRACKER_CHARACTER_2	column header on the board (name column) | very tight, width 184 px | characters
+FURYSCHARACTERTRACKER_YOUR_CHARACTERS_CLICK_ONE_FOR_EVERYTHING	column header tooltip on the board | long, wraps | characters
+FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME_2	cell tooltip: name, level, race, class, date read | wraps | character info
+FURYSCHARACTERTRACKER_CLICK_FOR_DETAILS_RIGHT_CLICK_FOR	appended to the name cell tooltip | wraps | character info
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_CLASS	column header tooltip on the board | long, wraps | character class
+FURYSCHARACTERTRACKER_RACE	column header on the board | very tight, width 96 px | character race
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_RACE	column header tooltip on the board | long, wraps | character race
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_ALLIANCE	column header tooltip on the board | long, wraps | character alliance
+FURYSCHARACTERTRACKER_LEVEL_3	column header on the board | very tight, width 60 px | character level
+FURYSCHARACTERTRACKER_CHARACTER_LEVEL_50_IS_THE_TOP	column header tooltip on the board | long, wraps | character level
+FURYSCHARACTERTRACKER_ACH_POINTS	column header on the board | very tight, width 84 px | achievement points
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_EARNED_ON_THIS_CHARACTER	column header tooltip on the board | long, wraps | achievement points
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_N	cell hover tip, %s = points | short | achievements
+FURYSCHARACTERTRACKER_HOURS_2	column header on the board | very tight, width 76 px | played time
+FURYSCHARACTERTRACKER_HOURS_PLAYED_PLAYED	cell tooltip | wraps | played time
+FURYSCHARACTERTRACKER_HOURS_PLAYED_ON_THIS_CHARACTER	column header tooltip on the board | long, wraps | played time
+FURYSCHARACTERTRACKER_UPDATED_2	column header on the board | very tight, width 96 px | last scan date
+FURYSCHARACTERTRACKER_UPDATED_THE_LAST_DAY_THIS_CHARACTER	column header tooltip on the board | long, wraps | last scan date
+FURYSCHARACTERTRACKER_READ_FROM_THE_GAME_AGO	Updated cell hover tip, %s = today, yesterday or N days ago; slash command stays | wraps | last scan date
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_3	line label in character details | ~40 chars | achievement points
+FURYSCHARACTERTRACKER_PURE_CLASS_ALL_THREE_LINES_ARE_ITS_OWN	cell hover tip, %s = class name | wraps | class build
+FURYSCHARACTERTRACKER_CLASS_2	fallback for the class name in the Pure line | short | class build
+FURYSCHARACTERTRACKER_SUBCLASSING_1_LINE_FROM_ANOTHER_CLASS	cell hover tip, one class line from another class | wraps | class build
+FURYSCHARACTERTRACKER_SUBCLASSING_N_LINES_FROM_ANOTHER_CLASS	cell hover tip, %d = class lines from another class (2 or more) | wraps | class build
+FURYSCHARACTERTRACKER_IN_TRAINING	state word in brackets after a skill line name | short | class skill lines
+FURYSCHARACTERTRACKER_CLASS_LINE_N	column header, %s = 1, 2 or 3 | tight, ~156 px | class skill lines
+FURYSCHARACTERTRACKER_A_CLASS_SKILL_LINE_THIS_CHARACTER_IS_USING	column header hover tip, %s = top rank | wraps | class skill lines
+FURYSCHARACTERTRACKER_NO_CLASS_LINE_HERE	cell tooltip | wraps | class skill lines
+FURYSCHARACTERTRACKER_BUILD	column header on the board | very tight, width 82 px | class build
+FURYSCHARACTERTRACKER_BUILD_PURE_WHEN_ALL_THREE_CLASS	column header tooltip on the board | long, wraps | class build
+FURYSCHARACTERTRACKER_PURE_2	cell value in the Build column | very tight, width 82 px | class build
+FURYSCHARACTERTRACKER_SUBCLASS	cell value in the Build column | very tight, width 82 px | class build
+FURYSCHARACTERTRACKER_MAXED	cell value + column header | very tight, 62 to 72 px (~8 chars) | riding or skill line maxed
+FURYSCHARACTERTRACKER_MAXED_HOW_MANY_OF_THE_THREE_AT_RANK	column header hover tip, %s = top rank | wraps | class skill lines
+FURYSCHARACTERTRACKER_OTHER_CLASS_LINES	column header on the board | very tight, width 110 px | class skill lines
+FURYSCHARACTERTRACKER_OTHER_CLASS_LINES_THIS_CHARACTER_HAS	column header tooltip on the board | long, wraps | class skill lines
+FURYSCHARACTERTRACKER_NO_OTHER_CLASS_LINES_TRAINED	cell tooltip | wraps | class skill lines
+FURYSCHARACTERTRACKER_NOT_IN_USE	state word in brackets after a skill line name | short | class skill lines
+FURYSCHARACTERTRACKER_CLASS_LINES	section title in character details | one line, ~40 chars | class skill lines
+FURYSCHARACTERTRACKER_LEVEL_4	companion name with level, in a tooltip | wraps | companions
+FURYSCHARACTERTRACKER_COMPANIONS	column header on the board | very tight, width 100 px | companions
+FURYSCHARACTERTRACKER_COMPANIONS_THIS_CHARACTER_CAN_SUMMON_EACH	column header tooltip on the board | long, wraps | companions
+FURYSCHARACTERTRACKER_NO_COMPANIONS_UNLOCKED	cell tooltip | wraps | companions
+FURYSCHARACTERTRACKER_UNLOCKED_LIST	cell hover tip, %s = list of companion names | no limit | companions
+FURYSCHARACTERTRACKER_LEVEL_N	value on the character page, %s = companion level | short | companion level
+FURYSCHARACTERTRACKER_OF_2	line: companion name, rapport, max rapport | wraps | companions
+FURYSCHARACTERTRACKER_UNLOCKED_2	state word next to a companion name in character details | short | companions
+FURYSCHARACTERTRACKER_RAPPORT_LIST	line on the character page, %s = rapport of each companion | no limit | companion rapport
+FURYSCHARACTERTRACKER_A_COMPANION_S_LEVEL_SHOWS_HERE	line in character details | wraps | companions
+FURYSCHARACTERTRACKER_HEAD	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_SHOULDERS	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_CHEST	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_HANDS	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_WAIST	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_LEGS	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_FEET	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_NECKLACE	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_RING	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_MAIN_HAND	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_OFF_HAND	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_BACK_BAR_OFF_HAND	gear slot name in the Wearing cell tooltip | ~20 chars | character gear
+FURYSCHARACTERTRACKER_WEARING_2	column header on the board | tight, width 370 px | character gear
+FURYSCHARACTERTRACKER_WEARING_THE_SETS_THIS_CHARACTER_HAD	column header tooltip on the board | long, wraps | character gear
+FURYSCHARACTERTRACKER_NO_SETS	cell value in the Wearing column | short | character gear
+FURYSCHARACTERTRACKER_NOTHING_EQUIPPED	cell tooltip | wraps | character gear
+FURYSCHARACTERTRACKER_KNOWN_VALUE_OF_TOTAL	details line, %s = what, %s = count known, %s = total | no limit | recipes, plans, motifs, scribing
+FURYSCHARACTERTRACKER_RECIPES	column header in character list + summary progress label | tight, 84 px (~11 chars) | provisioning recipes
+FURYSCHARACTERTRACKER_RECIPES_PROVISIONING_RECIPES_FOOD_AND_DRINK	column header hover tip | long, wraps | provisioning recipes known
+FURYSCHARACTERTRACKER_PROVISIONING_RECIPES_KNOWN	cell hover tooltip | long, wraps | provisioning recipes known, followed by count
+FURYSCHARACTERTRACKER_FURNISHING	column header in character list | tight, 92 px (~12 chars) | furnishing plans
+FURYSCHARACTERTRACKER_FURNISHING_FURNISHING_PLANS_THIS_CHARACTER_KNOWS	column header hover tip | long, wraps | furnishing plans known
+FURYSCHARACTERTRACKER_FURNISHING_PLANS_KNOWN	cell hover tooltip | long, wraps | furnishing plans known, followed by count
+FURYSCHARACTERTRACKER_FURNISHING_PLANS	summary progress bar label on character page | ~25 chars | furnishing plans
+FURYSCHARACTERTRACKER_MOTIFS	column header in character list | very tight, 72 px (~9 chars) | crafting motifs
+FURYSCHARACTERTRACKER_MOTIFS_CRAFTING_STYLES_THIS_CHARACTER_KNOWS	column header hover tip | long, wraps | crafting motifs known in full
+FURYSCHARACTERTRACKER_MOTIF_STYLES_KNOWN_IN_FULL	cell hover tooltip | long, wraps | crafting motifs known in full, followed by count
+FURYSCHARACTERTRACKER_THE_GAME_S_OWN_COUNT_IT	appended to the motif cell tooltip, starts with newline | no limit | crafting motifs
+FURYSCHARACTERTRACKER_MOTIF_STYLES	summary progress bar label on character page | ~25 chars | crafting motifs
+FURYSCHARACTERTRACKER_SCRIBING	column header + summary progress label | tight, 80 px (~10 chars) | scribing (grimoires and scripts)
+FURYSCHARACTERTRACKER_SCRIBING_GRIMOIRES_AND_SCRIPTS_THIS_CHARACTER	column header hover tip | long, wraps | scribing
+FURYSCHARACTERTRACKER_SCRIBING_LEARNED_OF_GRIMOIRES_SCRIPTS	cell hover tooltip | long, wraps | scribing, %d of %d counts
+FURYSCHARACTERTRACKER_GRIMOIRES_SCRIPTS	tooltip lines appended, start with newline | no limit | scribing grimoires and scripts counts
+FURYSCHARACTERTRACKER_GRIMOIRES	summary progress bar label on character page | ~25 chars | scribing grimoires
+FURYSCHARACTERTRACKER_SCRIPTS	summary progress bar label on character page | ~25 chars | scribing scripts
+FURYSCHARACTERTRACKER_PICK_HEADER_YOUR_OWN_PICK	header hover tip, %s = column title, %s = what the column is for | long, wraps | your own picks per character
+FURYSCHARACTERTRACKER_ROLE_YOUR_OWN_PICK_CHANGE_IT	column header hover tip | long, wraps | player role, set on Roles & gear tab
+FURYSCHARACTERTRACKER_THE_ROLE_S_YOU_PLAY_THIS	field tip after the pick header hover text | long, wraps | player role
+FURYSCHARACTERTRACKER_THE_DPS_GEAR_YOU_HAVE_FARMED	field tip after the pick header hover text | long, wraps | DPS gear farmed
+FURYSCHARACTERTRACKER_THE_TANK_OR_HEALER_GEAR_YOU	field tip after the pick header hover text | long, wraps | tank or healer gear farmed
+FURYSCHARACTERTRACKER_A_RACE_CHANGE_YOU_PLAN_BLANK	field tip after the pick header hover text | long, wraps | planned race change
+FURYSCHARACTERTRACKER_NOTE_3	column header in character list | tight, 96 px (~12 chars) | your note on a character
+FURYSCHARACTERTRACKER_NOTE_ANYTHING_YOU_WANT_TO_REMEMBER	column header hover tip | long, wraps | your note on a character
+FURYSCHARACTERTRACKER_NO_NOTE_YET	cell hover tooltip when empty | long, wraps | your note on a character
+FURYSCHARACTERTRACKER_CLICK_TO_EDIT	appended to the note tooltip, starts with blank line | no limit | your note on a character
+FURYSCHARACTERTRACKER_YOUR_PICKS	section title on character page | one line, ~30 chars | your own picks (role, gear, race)
+FURYSCHARACTERTRACKER_GOLD_CARRIED	value name in tooltips and header tip | ~25 chars | gold currency
+FURYSCHARACTERTRACKER_SKILL_PTS	column header (also joined as X 7d) | very tight, 76 to 88 px (~10 chars) | skill points
+FURYSCHARACTERTRACKER_ACH_PTS	column header (also joined as X 7d) | very tight, ~10 chars | achievement points
+FURYSCHARACTERTRACKER_TRAITS	column header (also joined as X 7d) | very tight, 76 px (~9 chars) | crafting trait research
+FURYSCHARACTERTRACKER_D	column header: %s = short column name, %d = days (7 or 30) | very tight, ~12 chars | progress over time
+FURYSCHARACTERTRACKER_THE_CHANGE_OVER_THE_LAST_DAYS	column header hover tip | long, wraps | change of a value over the last 7 or 30 days
+FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_WITH_YET_A	cell hover tooltip | long, wraps | progress history not saved yet
+FURYSCHARACTERTRACKER_SINCE_NOW	cell hover tooltip | long, wraps | %s = value name, change, since day, current value
+FURYSCHARACTERTRACKER_TRACKED_SINCE	column header in character list | 112 px (~15 chars) | progress history start day
+FURYSCHARACTERTRACKER_TRACKED_SINCE_THE_FIRST_DAY_THIS	column header hover tip | long, wraps | progress history start day
+FURYSCHARACTERTRACKER_TRACKING_STARTS_THE_NEXT_TIME_YOU	cell hover tooltip | long, wraps | progress history not started yet
+FURYSCHARACTERTRACKER_N1_DAY_SAVED_ONE_FOR_EVERY_DAY	Tracked since cell hover tip, count 1 | no limit | progress history
+FURYSCHARACTERTRACKER_DAYS	label on character page: %s = value name, %d = days | ~30 chars | progress over time
+FURYSCHARACTERTRACKER_PROGRESS_OVER_TIME	section title on character page | one line, ~30 chars | progress over time
+FURYSCHARACTERTRACKER_TRAIT_N	fallback trait name when unknown, %s = number | short | crafting trait research
+FURYSCHARACTERTRACKER_ITEM_N	fallback item name when unknown, %s = number | short | crafting trait research
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_4	own line under the craft name, cell hover tooltip | no limit | crafting trait research
+FURYSCHARACTERTRACKER_OF_TRAITS	cell hover tooltip | long, wraps | %s = craft name, traits known of total
+FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED	cell hover tooltip | long, wraps | crafting trait research complete for a craft
+FURYSCHARACTERTRACKER_RESEARCHING_OF_SLOTS	tooltip line, starts with newline | no limit | crafting research slots in use
+FURYSCHARACTERTRACKER_DURATION_LEFT	research timer, %s = time (e.g. 2h 5m) | short | crafting research timer
+FURYSCHARACTERTRACKER_DONE_LOG_IN_TO_UPDATE	tooltip text in place of time left | ~30 chars | crafting research timer
+FURYSCHARACTERTRACKER_MISSING	tooltip heading line, starts with newline | short | crafting traits still missing
+FURYSCHARACTERTRACKER_OF_TRAITS_2	tooltip line: traits missing count for one item | short | crafting trait research
+FURYSCHARACTERTRACKER_SLOTS_BUSY_N	chat line (/fct research), %s = character, %d/%d = busy/all slots | no limit | crafting research
+FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN	chat line (/fct research), %s = character, %d/%d = busy/all slots, %s = duration | no limit | crafting research timer
+FURYSCHARACTERTRACKER_SLOTS_BUSY_IDLE	chat line (/fct research), %s = character, %d/%d = busy/all slots, %s = idle crafts | no limit | free research slots
+FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN_IDLE	chat line (/fct research), %s = character, %d/%d = busy/all slots, %s = duration, %s = idle crafts | no limit | crafting research
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_HAS_EVERY_TRAIT_RESEARCHED	chat line | no limit | crafting trait research complete on all characters
+FURYSCHARACTERTRACKER_TRAITS_RESEARCHED_SMITHING_CLOTHING_WOODWORKING	cell hover tooltip | long, wraps | crafting trait research, 4 crafts
+FURYSCHARACTERTRACKER_RESEARCH_TRAITS_RESEARCHED_OUT_OF_N	column header hover tip, %s = total traits | long, wraps | crafting trait research
+FURYSCHARACTERTRACKER_CRAFT_TRAITS_RESEARCHED_IN_THIS_CRAFT	column header hover tip, %s = craft name | long, wraps | crafting trait research
+FURYSCHARACTERTRACKER_ALL	cell value in a craft column | very tight, ~8 chars | crafting trait research complete
+FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED_2	own line under the craft name, cell hover tooltip | no limit | crafting trait research
+FURYSCHARACTERTRACKER_SLOTS_2	column header in character list | tight, 84 px (~11 chars) | crafting research slots
+FURYSCHARACTERTRACKER_SLOTS_RESEARCH_SLOTS_IN_USE_OUT	column header hover tip | long, wraps | crafting research slots
+FURYSCHARACTERTRACKER_RESEARCH_SLOTS_BUSY_RIGHT_NOW_ACROSS	cell hover tooltip | long, wraps | crafting research slots busy
+FURYSCHARACTERTRACKER_FREE_SLOTS	column header in character list | tight, 84 px (~11 chars) | free crafting research slots
+FURYSCHARACTERTRACKER_FREE_SLOTS_RESEARCH_SLOTS_WITH_NOTHING	column header hover tip | long, wraps | free crafting research slots
+FURYSCHARACTERTRACKER_NO_FREE_RESEARCH_SLOT	cell hover tooltip | long, wraps | free crafting research slots
+FURYSCHARACTERTRACKER_FREE_RESEARCH_SLOTS	tooltip heading line | short | free crafting research slots
+FURYSCHARACTERTRACKER_NEXT_DONE	column header in character list | tight, 104 px (~14 chars) | crafting research timer
+FURYSCHARACTERTRACKER_NEXT_DONE_TIME_UNTIL_THIS_CHARACTER	column header hover tip | long, wraps | crafting research timer
+FURYSCHARACTERTRACKER_NEXT_RESEARCH_FINISHES_IN_TIME	cell hover tip, %s = duration | no limit | crafting research timer
+FURYSCHARACTERTRACKER_NOTHING_RESEARCHING_2	cell hover tooltip | long, wraps | crafting research timer, nothing running
+FURYSCHARACTERTRACKER_FINISHED_SINCE_THIS_CHARACTER_WAS_LAST	tooltip line, starts with newline | no limit | crafting research finished
+FURYSCHARACTERTRACKER_RESEARCH_DETAILS_NOT_READ_YET_LOG	line on character page research section | no limit | crafting trait research
+FURYSCHARACTERTRACKER_OF_TRAITS_COMPLETE	bold research line on the character page, %s = craft, %d of %d = traits | no limit | crafting trait research complete
+FURYSCHARACTERTRACKER_OF_TRAITS_RESEARCH_SLOTS	bold research line on the character page, %s = craft, %d of %d = traits, %d = research slots | no limit | crafting research slots
+FURYSCHARACTERTRACKER_DONE_2	line on character page in place of time left | short | crafting research timer
+FURYSCHARACTERTRACKER_RESEARCHING	indented line on character page: item, trait, time left | no limit | crafting research in progress
+FURYSCHARACTERTRACKER_RIDING_2	column header in character list | very tight, 72 px (~9 chars) | riding skill
+FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY_CAPACITY	cell hover tooltip | long, wraps | riding skill: speed, stamina, carry capacity
+FURYSCHARACTERTRACKER_RIDING_SPEED_STAMINA_CARRY_CAPACITY_OUT_OF_N	column header hover tip, %s = top riding total | long, wraps | riding skill
+FURYSCHARACTERTRACKER_RIDING_LESSON	column header + label on character page | 110 px (~14 chars) | riding lesson
+FURYSCHARACTERTRACKER_RIDING_LESSON_TIME_UNTIL_THIS_CHARACTER	column header hover tip | long, wraps | riding lesson timer
+FURYSCHARACTERTRACKER_RIDING_MAXED_N_OF_N	cell hover tip, %s / %s = riding total / top total | no limit | riding skill
+FURYSCHARACTERTRACKER_A_RIDING_LESSON_IS_READY_VISIT	cell hover tooltip | long, wraps | riding lesson ready at stable
+FURYSCHARACTERTRACKER_NEXT_RIDING_LESSON_AT_TIME	cell hover tip, %s = day and time | no limit | riding lesson timer
+FURYSCHARACTERTRACKER_AT_TIME	value on the character page, %s = day and time | short | riding lesson timer
+FURYSCHARACTERTRACKER_AND_MORE_2	tooltip line in a list of zones | no limit | skyshards and public dungeons
+FURYSCHARACTERTRACKER_SKYSHARDS	column header + summary progress label | tight, 100 px (~13 chars) | skyshards
+FURYSCHARACTERTRACKER_SKYSHARDS_COLLECTED_OUT_OF_EVERY_SKYSHARD	column header hover tip | long, wraps | skyshards
+FURYSCHARACTERTRACKER_EVERY_SKYSHARD_COLLECTED	cell hover tooltip | long, wraps | skyshards all collected
+FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_1_SKILL_POINT	cell hover tip, %d of %d = skyshards found of total, %d = left; worth one skill point | no limit | skyshards
+FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_N_SKILL_POINTS	cell hover tip, %d of %d = skyshards found of total, %d = left, %d = skill points (0 or 2 and more) | no limit | skyshards
+FURYSCHARACTERTRACKER_N1_SKILL_POINT_WAITING_TO_BE_SPENT	cell hover tip, count 1 | no limit | unassigned skill points
+FURYSCHARACTERTRACKER_ZONES_WITH_SKYSHARDS_LEFT	tooltip heading line, starts with newline | no limit | zones with skyshards left
+FURYSCHARACTERTRACKER_SHARD_PTS_LEFT	column header in character list | tight, 108 px (~14 chars) | skill points left from skyshards
+FURYSCHARACTERTRACKER_SKILL_POINTS_THIS_CHARACTER_CAN_STILL	column header hover tip | long, wraps | skill points left from skyshards
+FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN_FROM	cell hover tooltip | long, wraps | skill points left from skyshards
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS	column header + summary progress label | tight, 124 px (~16 chars) | public dungeons
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS_WHERE_THIS_CHARACTER_HAS	column header hover tip | long, wraps | public dungeon group events
+FURYSCHARACTERTRACKER_EVERY_PUBLIC_DUNGEON_GROUP_EVENT_DONE	cell hover tooltip | long, wraps | public dungeon group events all done
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_1_SKILL_POINT	cell hover tip, %d of %d = done of total; one skill point still to earn | no limit | public dungeon group events
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_N_SKILL_POINTS	cell hover tip, %d of %d = done of total, %d = skill points still to earn (2 or more) | no limit | public dungeon group events
+FURYSCHARACTERTRACKER_STILL_TO_DO	tooltip heading line, starts with newline | no limit | public dungeons still to do
+FURYSCHARACTERTRACKER_AVA_RANK	column header in character list | very tight, 88 px (~11 chars) | Alliance War (PvP) rank
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OUT_OF_N	column header hover tip, %s = top rank | long, wraps | Alliance War rank
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_1_SKILL_POINT_TO_EARN	cell hover tip, %d of %d = rank of top rank; one skill point still to earn | no limit | Alliance War rank
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_N_SKILL_POINTS_TO_EARN	cell hover tip, %d of %d = rank of top rank, %d = skill points still to earn (0 or 2 and more) | no limit | Alliance War rank
+FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN	section title on character page | one line, ~30 chars | skill points still to earn
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK	summary progress bar label | ~25 chars | Alliance War rank
+FURYSCHARACTERTRACKER_SKYSHARDS_LEFT_IN_ZONES	character page line, %s = list of zones | no limit | skyshards left
+FURYSCHARACTERTRACKER_GROUP_EVENTS_LEFT_LIST	character page line, %s = list of public dungeons | no limit | public dungeon group events left
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_ASSAULT_SUPPORT_RANKS_WITH	column header hover tip for a skill line | long, wraps | Alliance War skill lines
+FURYSCHARACTERTRACKER_ANTIQUITIES_EXCAVATION_SCRYING_RANKS_WITH_IT	column header hover tip for a skill line | long, wraps | Antiquities skill lines
+FURYSCHARACTERTRACKER_THE_GAME_HIDES_THIS_LINE_WHEN	own line under the skill line name, hover tip | long, wraps | vampire and werewolf skill lines
+FURYSCHARACTERTRACKER_SKILL_LINE_RANK_THE_TOP_RANK	column header hover tip | long, wraps | %s = skill line, %d = top rank
+FURYSCHARACTERTRACKER_HOW_MANY_OF_THE_SKILL_LINES	column header hover tip | long, wraps | %s skill group, %d lines; last %s = tab name
+FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTER_ALL_7_LINES_MAXED	tooltip line | no limit | Grandmaster Crafter achievement
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_THE_MOST_A_CHARACTER_CAN	column header hover tip, %s = most skill points a character can earn | long, wraps | skill points
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_OF_NOT_ASSIGNED	cell hover tooltip | long, wraps | skill points earned and unassigned
+FURYSCHARACTERTRACKER_UNASSIGNED	column header in character list | tight, 92 px (~12 chars) | unassigned skill points
+FURYSCHARACTERTRACKER_UNASSIGNED_SKILL_POINTS_THIS_CHARACTER_HAS	column header hover tip | long, wraps | unassigned skill points
+FURYSCHARACTERTRACKER_EVERY_SKILL_POINT_IS_SPENT	cell hover tooltip | long, wraps | all skill points spent
+FURYSCHARACTERTRACKER_NOT_ASSIGNED	label on character page | ~20 chars | unassigned skill points
+FURYSCHARACTERTRACKER_CRAFTING_LINES_AT_50	summary progress bar label | ~25 chars | crafting skill lines
+FURYSCHARACTERTRACKER_OF_MAXED	section title on character page: %s = group name | one line, ~40 chars | skill lines maxed
+FURYSCHARACTERTRACKER_BANK_NOT_READ_YET_LOG_IN	cell hover tooltip | long, wraps | account bank not read yet
+FURYSCHARACTERTRACKER_BANK_GOLD_TEL_VAR_AP_VOUCHERS	bank summary line, %s amounts, %d/%d space | no limit | account bank currencies
+FURYSCHARACTERTRACKER_IN_THE_BANK	tooltip heading line | short | account bank currencies
+FURYSCHARACTERTRACKER_BANK_GOLD_N	indented tooltip line, %s = amount | short | bank gold
+FURYSCHARACTERTRACKER_BANK_TEL_VAR_N	indented tooltip line, %s = amount | short | bank Tel Var stones
+FURYSCHARACTERTRACKER_BANK_ALLIANCE_POINTS_N	indented tooltip line, %s = amount | short | bank Alliance Points
+FURYSCHARACTERTRACKER_BANK_WRIT_VOUCHERS_N	indented tooltip line, %s = amount | short | bank writ vouchers
+FURYSCHARACTERTRACKER_BANK_SPACE	tooltip line: used / total | short | bank space
+FURYSCHARACTERTRACKER_SHARED_BY_THE_WHOLE_ACCOUNT	tooltip heading line, starts with newline | short | account-wide currencies
+FURYSCHARACTERTRACKER_ACCOUNT_CURRENCIES	end of the Wallet tab top line, %s = account currencies list | no limit | account-wide currencies
+FURYSCHARACTERTRACKER_VALUE_BY_THIS_CHARACTER_THE_BOTTOM_ROW	column header hover tip, %s = what is counted (e.g. Gold carried) | long, wraps | currency column totals
+FURYSCHARACTERTRACKER_CHAMPION_POINTS_SPENT_IN_THIS_TREE	column header hover tip | long, wraps | champion point trees
+FURYSCHARACTERTRACKER_NOT_READ_YET	cell hover tooltip | long, wraps | data not read yet
+FURYSCHARACTERTRACKER_SPENT_NOT_SPENT_VIOLET_EVERY_POINT	cell hover tooltip | long, wraps | %s = CP tree name, spent and unspent
+FURYSCHARACTERTRACKER_TEL_VAR_2	column header + label on character page | very tight, 88 px (~11 chars) | Tel Var stones
+FURYSCHARACTERTRACKER_TEL_VAR_STONES_CARRIED	value name in tooltips and header tip | ~30 chars | Tel Var stones
+FURYSCHARACTERTRACKER_AP	column header | very tight, 100 px | Alliance Points
+FURYSCHARACTERTRACKER_ALLIANCE_POINTS_HELD	value name in tooltips and header tip | ~30 chars | Alliance Points
+FURYSCHARACTERTRACKER_VOUCHERS	column header | very tight, 96 px (~12 chars) | writ vouchers
+FURYSCHARACTERTRACKER_WRIT_VOUCHERS_HELD	value name in tooltips and header tip | ~30 chars | writ vouchers
+FURYSCHARACTERTRACKER_BAG	column header in character list | tight, 84 px (~11 chars) | backpack space
+FURYSCHARACTERTRACKER_BAG_BACKPACK_SLOTS_USED_OUT_OF	column header hover tip | long, wraps | backpack space
+FURYSCHARACTERTRACKER_BACKPACK_USED_FREE	cell hover tooltip | long, wraps | backpack space
+FURYSCHARACTERTRACKER_ALLIANCE_POINTS_2	label on character page | ~25 chars | Alliance Points
+FURYSCHARACTERTRACKER_WRIT_VOUCHERS_2	label on character page | ~25 chars | writ vouchers
+FURYSCHARACTERTRACKER_THE_WEEKLY_TRIAL_A_TRIAL_OR	lowercase subject in column tooltip and tile | long, wraps | weekly trial leaderboard
+FURYSCHARACTERTRACKER_THE_WEEKLY_ARENA_CHALLENGE	lowercase subject in column tooltip and tile | long, wraps | weekly arena leaderboard
+FURYSCHARACTERTRACKER_ARCHIVE_SOLO	column title on the board Weekly tab | tight, ~150 px | Infinite Archive solo leaderboard
+FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_SOLO	subject inside column header tooltip | long, wraps | Infinite Archive solo leaderboard
+FURYSCHARACTERTRACKER_ARCHIVE_DUO	column title on the board Weekly tab | tight, ~150 px | Infinite Archive duo leaderboard
+FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_DUO	subject inside column header tooltip | long, wraps | Infinite Archive duo leaderboard
+FURYSCHARACTERTRACKER_BATTLEGROUNDS	column title on the board Weekly tab | tight, ~150 px | battleground leaderboard
+FURYSCHARACTERTRACKER_THE_BATTLEGROUND_LEADERBOARD	lowercase subject inside column header tooltip | long, wraps | battleground leaderboard
+FURYSCHARACTERTRACKER_SCORE_NO_PLACE	bottom row cell, %s = score, no leaderboard place | tight, 150 to 190 px | leaderboard place
+FURYSCHARACTERTRACKER_STARTED	cell value in Weekly and Daily writ columns | tight, ~74 px | weekly runs and daily writs
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_YET_LOG	cell tooltip line | no limit | weekly leaderboards, character not scanned yet
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_SINCE_THE	cell tooltip line | no limit | weekly leaderboards, data from last week
+FURYSCHARACTERTRACKER_THIS_CHARACTER_COMPLETED_IT_THIS_WEEK	tooltip line, it = this week's trial or arena | no limit | weekly leaderboards
+FURYSCHARACTERTRACKER_THIS_CHARACTER_STARTED_IT_THIS_WEEK_NOT	tooltip line, it = this week's trial or arena | no limit | weekly leaderboards
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_RUN_THIS_WEEK	tooltip line, run = played it | no limit | weekly leaderboards
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_NO_SCORE_THIS_WEEK	cell tooltip line | no limit | weekly leaderboards, account score
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_PLACE	tooltip line, %s = score, %s = leaderboard place | no limit | leaderboard rank
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_NO_PLACE	tooltip line, %s = score | no limit | leaderboard rank
+FURYSCHARACTERTRACKER_THE_LEADERBOARD_REWARDS_GO_TO_THE	cell tooltip line, %d = number of rewarded places | no limit | weekly leaderboard rewards
+FURYSCHARACTERTRACKER_INSIDE_THE_TOP_WHERE_THE_LEADERBOARD	cell tooltip line, %d = number of rewarded places | no limit | weekly leaderboard rewards
+FURYSCHARACTERTRACKER_THE_WEEK_ENDS_IN_TIME	tooltip line, %s = duration | no limit | weekly reset
+FURYSCHARACTERTRACKER_A_LEADERBOARD_KEEPS_ONE_ENTRY_PER	cell tooltip line | no limit | weekly leaderboards
+FURYSCHARACTERTRACKER_THIS_WEEK_EACH_ROW_WHETHER_THAT	column header tooltip, %s = board subject, %d twice = rewarded places | long, wraps | weekly leaderboards
+FURYSCHARACTERTRACKER_NOTHING_READ_FOR_THIS_WEEK_YET	Command Center tile tooltip line (guess) | no limit | weekly leaderboards, no data yet
+FURYSCHARACTERTRACKER_SUMMARY_THE_WEEK_ENDS_IN_TIME	Weekly tab top line, joined with  ·  , %s = duration | no limit | weekly reset
+FURYSCHARACTERTRACKER_BOTTOM_ROW_THIS_ACCOUNT_S_BEST	tile tooltip part | no limit | weekly leaderboards
+FURYSCHARACTERTRACKER_NEEDS_A_BETTER_RUN_FOR_THE_REWARDS	Weekly tab top line, joined with  ·  , %s = list of board names | no limit | weekly leaderboard rewards
+FURYSCHARACTERTRACKER_CYRODIIL	column title on the board Weekly tab | tight, ~96 px | Cyrodiil PvP campaign
+FURYSCHARACTERTRACKER_CYRODIIL_THE_REWARD_TIER_THIS_CHARACTER	column header tooltip | long, wraps | Cyrodiil campaign reward tier (PvP)
+FURYSCHARACTERTRACKER_TIER_N	cell and details value, %s = tier number | tight, ~96 px | Cyrodiil campaign reward tier
+FURYSCHARACTERTRACKER_NO_HOME_CAMPAIGN_OR_NOT_READ	cell tooltip | no limit | Cyrodiil home campaign
+FURYSCHARACTERTRACKER_THE_CAMPAIGN_HAS_ENDED_SINCE_THIS	cell tooltip | no limit | Cyrodiil home campaign
+FURYSCHARACTERTRACKER_HOME_CAMPAIGN_NAME	tooltip line, %s = campaign name | no limit | Cyrodiil home campaign
+FURYSCHARACTERTRACKER_REWARD_TIER_EARNED_N	tooltip line, %s = tier number | no limit | Cyrodiil campaign reward tier
+FURYSCHARACTERTRACKER_NO_REWARD_TIER_EARNED_YET	cell tooltip line | no limit | Cyrodiil campaign reward tier
+FURYSCHARACTERTRACKER_NEXT_TIER_OF_ALLIANCE_POINTS	cell tooltip line, %s = current AP, %s = AP needed | no limit | Cyrodiil reward tier, Alliance Points
+FURYSCHARACTERTRACKER_THE_CAMPAIGN_ENDS_IN_TIME	tooltip line, %s = duration | no limit | Cyrodiil campaign end
+FURYSCHARACTERTRACKER_CYRODIIL_CAMPAIGN	detail list label, %s = campaign name | ~half row | Cyrodiil campaign
+FURYSCHARACTERTRACKER_DELIVER	cell value in writ columns (state label) | tight, ~74 px | daily crafting writs, ready to hand in
+FURYSCHARACTERTRACKER_CRAFT_WRIT_TODAY_NOT_TAKEN_STARTED_DELIVER	column header hover tip, %s = craft name | long, wraps | daily crafting writs
+FURYSCHARACTERTRACKER_CRAFT_WRIT_NOT_TAKEN_TODAY	cell hover tip, %s = craft name | no limit | daily crafting writs
+FURYSCHARACTERTRACKER_WRIT_2	cell tooltip, %s = craft name, %s = state, %s = time | no limit | daily crafting writs
+FURYSCHARACTERTRACKER_STARTED_2	fills 2nd %s of the writ tooltip (state) | no limit | daily crafting writs
+FURYSCHARACTERTRACKER_READY_TO_DELIVER	fills 2nd %s of the writ tooltip (state) | no limit | daily crafting writs
+FURYSCHARACTERTRACKER_DONE_TODAY	fills 2nd %s of the writ tooltip (state) | no limit | daily crafting writs
+FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME	end of a cell hover tip (new line), %s = clock time (the player's own time) | no limit | daily writ reset
+FURYSCHARACTERTRACKER_DONE_CRAFTING_WRITS_TURNED_IN_SINCE	column header tooltip | long, wraps | daily crafting writs count
+FURYSCHARACTERTRACKER_CRAFTING_WRITS_TURNED_IN_SINCE_TODAY	cell tooltip | no limit | daily crafting writs count
+FURYSCHARACTERTRACKER_CRAFT_WRIT	detail list label, %s = craft name | ~half row | daily crafting writs
+FURYSCHARACTERTRACKER_WINDOWS_MOVED_BACK_TO_THE_MIDDLE	chat line | no limit | window positions
+FURYSCHARACTERTRACKER_TURNED_ON_ABOUT	checkbox tooltip, %s = what the switch does | long, wraps | feature switches
+FURYSCHARACTERTRACKER_NOTHING_OF_ITS_OWN_A_COLUMN	settings tooltip text for the Overview tab switch | long, wraps | tracked tabs
+FURYSCHARACTERTRACKER_CLASS_SKILL_LINES_IN_USE_SUBCLASSING	settings tooltip text for the Class tab switch | long, wraps | tracked tabs, class skill lines
+FURYSCHARACTERTRACKER_SKILL_LINES_ONE_READER_SERVES_WEAPONS	settings tooltip text for the Weapons tab switch | long, wraps | tracked tabs, skill lines
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_GUILDS	settings tooltip text for the Armor tab switch | long, wraps | tracked tabs, skill lines
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_ARMOR	settings tooltip text for the Guilds & AvA tab switch | long, wraps | tracked tabs, skill lines
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_AND_SCRIBING	settings tooltip text for the World tab switch | long, wraps | tracked tabs, skill lines and scribing
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_THE_RESEARCH_COLUMN	settings tooltip text for the Crafting tab switch | long, wraps | tracked tabs, crafting skill lines
+FURYSCHARACTERTRACKER_TRAITS_RESEARCH_SLOTS_AND_TIMERS_THE	settings tooltip text for the Research tab switch | long, wraps | tracked tabs, crafting research
+FURYSCHARACTERTRACKER_DAILY_WRITS_THE_RIDING_LESSON_AND	settings tooltip text for the Daily tab switch | long, wraps | tracked tabs, daily activities
+FURYSCHARACTERTRACKER_WEEKLY_LEADERBOARDS_AND_THE_CYRODIIL_REWARD	settings tooltip text for the Weekly tab switch | long, wraps | tracked tabs, weekly leaderboards
+FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING_2	settings tooltip text for the Collections tab switch | long, wraps | tracked tabs, collections
+FURYSCHARACTERTRACKER_SKYSHARDS_PUBLIC_DUNGEONS_ALLIANCE_WAR_RANK	settings tooltip text for the Skill points tab switch | long, wraps | tracked tabs, skill points
+FURYSCHARACTERTRACKER_GOLD_CURRENCIES_WRIT_VOUCHERS_BAG_SPACE	settings tooltip text for the Wallet & CP tab switch | long, wraps | tracked tabs, currencies
+FURYSCHARACTERTRACKER_GAINS_OVER_7_AND_30_DAYS	settings tooltip text for the Progress tab switch | long, wraps | tracked tabs, progress history
+FURYSCHARACTERTRACKER_THE_SETS_EACH_CHARACTER_IS_WEARING	settings tooltip text for the Sets tab switch | long, wraps | tracked tabs, gear sets
+FURYSCHARACTERTRACKER_TABS_TO_TRACK	LAM header (submenu box title) | one line, ~40 chars | tracked tabs
+FURYSCHARACTERTRACKER_PICK_THE_TABS_YOU_USE_A	LAM header tooltip | long, wraps | tracked tabs
+FURYSCHARACTERTRACKER_EACH_TAB_READS_ITS_OWN_PART_OF_YOUR	LAM description above the tab switches | long, wraps | tracked tabs
+FURYSCHARACTERTRACKER_TURN_ALL_ON	LAM button half width (tabs and characters) | ~14 chars, cut off | tracked tabs and characters
+FURYSCHARACTERTRACKER_EVERY_TAB_ON_THE_BOARD_AND	LAM button tooltip | long, wraps | tracked tabs
+FURYSCHARACTERTRACKER_TURN_ALL_OFF	LAM button half width (tabs and characters) | ~14 chars, cut off | tracked tabs and characters
+FURYSCHARACTERTRACKER_EVERY_TAB_OFF_SO_YOU_CAN	LAM button tooltip | long, wraps | tracked tabs
+FURYSCHARACTERTRACKER_READS_TURNED_OFF_THE_TAB_LEAVES_THE_BOARD	checkbox tooltip, %s = what the tab reads | long, wraps | tracked tabs
+FURYSCHARACTERTRACKER_CHARACTERS_TO_TRACK	LAM header (submenu box title) | one line, ~40 chars | tracked characters
+FURYSCHARACTERTRACKER_PICK_THE_CHARACTERS_ON_THE_BOARD	LAM header tooltip | long, wraps | tracked characters
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_THAT_PLAYS	LAM description above the character switches; Right-click > Remove = board menu | long, wraps | tracked characters
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_ON	LAM button tooltip | long, wraps | tracked characters
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_OFF	LAM button tooltip | long, wraps | tracked characters
+FURYSCHARACTERTRACKER_ACCOUNT_THIS_ACCOUNT	LAM sub header, %s = account name | one line, ~40 chars | tracked characters
+FURYSCHARACTERTRACKER_YOU_ARE_ON_THIS_CHARACTER_NOW	checkbox tooltip line | long, wraps | tracked characters
+FURYSCHARACTERTRACKER_LEVEL_6	checkbox tooltip line, %d = level, %s = class name | long, wraps | tracked characters
+FURYSCHARACTERTRACKER_TURNED_OFF_NOT_ON_THE_BOARD	checkbox tooltip end, starts with a new line | long, wraps | tracked characters
+FURYSCHARACTERTRACKER_RELOAD_NOW	confirm dialog title | one line, ~30 chars | UI reload
+FURYSCHARACTERTRACKER_THE_BOARD_ALREADY_SHOWS_ONLY_THE	confirm dialog text | long, wraps | UI reload after settings change
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_ONE_BOARD_FCT_OPENS_IT	LAM description at the top of the settings; Start here = button name | long, wraps | addon intro
+FURYSCHARACTERTRACKER_A_SHORT_GUIDE_THROUGH_THE_FIRST	LAM button tooltip | long, wraps | first setup guide
+FURYSCHARACTERTRACKER_OPEN_THE_BOARD	LAM button in guide and settings (full and half width) | half ~14 chars, cut off | open character board
+FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT	LAM button tooltip | long, wraps | open character board
+FURYSCHARACTERTRACKER_ALERTS_WHILE_YOU_PLAY	guide page title and LAM header | one line, ~40 chars | chat alerts
+FURYSCHARACTERTRACKER_CHAT_LINES_WHEN_RESEARCH_FINISHES_OR	LAM header tooltip | long, wraps | chat alerts for research and riding
+FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE	chat lines dropdown tooltip (guess) | long, wraps | chat alerts for research and riding
+FURYSCHARACTERTRACKER_BOARD	LAM header (submenu box title) | one line, ~40 chars | character board window
+FURYSCHARACTERTRACKER_OPENING_THE_BOARD_AT_LOGIN_AND	LAM header tooltip | long, wraps | character board window
+FURYSCHARACTERTRACKER_RESET_WINDOW_POSITIONS	LAM button half width | ~14 chars, cut off | window positions
+FURYSCHARACTERTRACKER_MOVES_EVERY_WINDOW_OF_THE_ADDON	LAM button tooltip | long, wraps | window positions
+FURYSCHARACTERTRACKER_KEY_BINDINGS_FOR_THE_BOARD_THE	LAM description | long, wraps | key bindings
+FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT	LAM header tooltip | long, wraps | Windows tools (offline viewer, Excel export)
+FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXCEL_EXPORT_RUN	LAM description | long, wraps | Windows tools download
+FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB	LAM button tooltip | long, wraps | Windows tools download
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_WINDOWS	LAM sub header | one line, ~40 chars | Excel export
+FURYSCHARACTERTRACKER_NEEDS_THE_WINDOWS_TOOLS_THE_EASY_WAY	LAM description; Save for Excel and the .cmd file names stay English | long, wraps | Excel export
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_NOW	LAM button full width | ~30 chars, cut off | Excel export
+FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_WINDOWS	LAM button tooltip | long, wraps | Excel export
+FURYSCHARACTERTRACKER_OFFLINE_VIEWER_WINDOWS	LAM sub header | one line, ~40 chars | offline viewer
+FURYSCHARACTERTRACKER_OPEN_OFFLINE_VIEWER_CMD_SHOWS_EVERYTHING_SAVED	LAM description; viewer names stay English | long, wraps | offline viewer
+FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE	LAM header tooltip | long, wraps | Command Center tiles
+FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2	LAM description | long, wraps | Command Center tiles
+FURYSCHARACTERTRACKER_SAVE_NOTE	button in text window (LibFury, width 150 px) | ~150 px, font shrinks to 13 | character note
+FURYSCHARACTERTRACKER_SAVES_THE_NOTE_AND_CLOSES_THIS	button tooltip | no limit | character note
+FURYSCHARACTERTRACKER_CLEAR_NOTE	button in text window (LibFury, width 150 px) | ~150 px, font shrinks to 13 | character note
+FURYSCHARACTERTRACKER_REMOVES_THIS_CHARACTER_S_NOTE	button tooltip | no limit | character note
+FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN_2	text window hint line | ~one line, wraps | copy text for Discord
+FURYSCHARACTERTRACKER_NOTE_FOR_NAME	text window title, %s = character name | ~30 chars | character note
+FURYSCHARACTERTRACKER_ANYTHING_YOU_WANT_TO_REMEMBER_ABOUT	text window hint, %d = max letters | ~2 lines, wraps | character note
+FURYSCHARACTERTRACKER_CRAFT	column header in Research timers list | tight, ~8 chars | crafting research
+FURYSCHARACTERTRACKER_TIME_LEFT	column header in Research timers list | tight, ~10 chars | crafting research time
+FURYSCHARACTERTRACKER_FINISHES	column header in Research timers list (finish clock time) | tight, ~10 chars | crafting research time
+FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2	column header tooltip | no limit | list sorting
+FURYSCHARACTERTRACKER_TYPE_PART_OF_A_CHARACTER_CRAFT	search box tooltip | no limit | Research timers filter
+FURYSCHARACTERTRACKER_AMBER_NEEDS_YOU_DONE_OR_IDLE	legend line under the Research timers list | one line, ~90 chars | crafting research timers
+FURYSCHARACTERTRACKER_NOTHING_FITS_THE_SEARCH	summary line under the Research timers list | one line | search filter
+FURYSCHARACTERTRACKER_THIS_GUIDE_TAKES_ABOUT_TWO_MINUTES	guide note text (first page) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_HALFWAY_THERE_EVERYTHING_FROM_HERE_ON	guide note text (middle page) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_THAT_S_THE_WHOLE_TOUR_EVERYTHING	guide note text (last page) | long, wraps | setup guide
+FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER	guide page title | one line, ~40 chars | setup guide welcome
+FURYSCHARACTERTRACKER_THIS_ADDON_PUTS_EVERY_CHARACTER_YOU	guide intro text | long, wraps | setup guide
+FURYSCHARACTERTRACKER_N1_LOG_IN_ON_EACH_OF	guide step line | no limit | setup guide
+FURYSCHARACTERTRACKER_N2_TYPE_FCT_IN_CHAT_AND	guide step line | no limit | setup guide, slash command
+FURYSCHARACTERTRACKER_N3_LOOK_AT_THE_BOARD_ANY	guide step line | no limit | setup guide
+FURYSCHARACTERTRACKER_THAT_S_IT_YOU_NEVER_HAVE	guide text line | no limit | setup guide
+FURYSCHARACTERTRACKER_HOW_TO_OPEN_THE_BOARD	guide page title | one line, ~40 chars | open the board
+FURYSCHARACTERTRACKER_THERE_ARE_THREE_WAYS_TO_OPEN	guide intro text | long, wraps | open the board
+FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND	guide step line | no limit | open the board, slash command
+FURYSCHARACTERTRACKER_N2_SET_A_KEY_PRESS_ESC	guide step line | no limit | key bindings (Controls menu)
+FURYSCHARACTERTRACKER_N3_CLICK_THE_BUTTON_BELOW_TRY	guide step line | no limit | open the board
+FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO	LAM button tooltip | long, wraps | open the board
+FURYSCHARACTERTRACKER_HOW_TO_READ_THE_BOARD	guide page title | one line, ~40 chars | reading the board
+FURYSCHARACTERTRACKER_EACH_ROW_IS_ONE_CHARACTER_EACH	guide intro text | long, wraps | reading the board, tab names
+FURYSCHARACTERTRACKER_N1_A_VIOLET_TILE_MEANS_IT	guide step line | no limit | board colors
+FURYSCHARACTERTRACKER_N2_A_BAR_BEHIND_A_NUMBER	guide step line | no limit | board progress bars
+FURYSCHARACTERTRACKER_N3_A_DIM_DASH_MEANS_NOT	guide step line | no limit | board colors
+FURYSCHARACTERTRACKER_N4_BLUE_MEANS_SOMETHING_YOU_PICKED	guide step line | no limit | board colors
+FURYSCHARACTERTRACKER_N5_AMBER_MEANS_SOMETHING_IS_WAITING	guide step line | no limit | board colors
+FURYSCHARACTERTRACKER_STUCK_ON_WHAT_SOMETHING_MEANS_REST	guide text line | no limit | tooltips
+FURYSCHARACTERTRACKER_CLICK_A_COLUMN_TITLE_TO_SORT	guide text line | no limit | sorting and context menu
+FURYSCHARACTERTRACKER_DIM_ROWS_AT_THE_BOTTOM_ARE	guide text line | no limit | characters not scanned yet
+FURYSCHARACTERTRACKER_WHAT_EACH_TAB_SHOWS	guide page title | one line, ~40 chars | board tabs
+FURYSCHARACTERTRACKER_YOU_DON_T_NEED_TO_LEARN	guide intro text | long, wraps | board tabs
+FURYSCHARACTERTRACKER_OVERVIEW_THE_QUICK_LOOK_HOW_MANY	guide text line, starts with tab name | no limit | Overview tab
+FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_AND_THE_CLASS	guide text line, starts with tab name | no limit | Class tab
+FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING_2	guide text line, starts with tab names | no limit | skill line tabs
+FURYSCHARACTERTRACKER_RESEARCH_CRAFTING_TRAITS_KNOWN_AND_HOW	guide text line, starts with tab name | no limit | Research tab, crafting traits
+FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL_2	guide text line, starts with tab name | no limit | Daily tab
+FURYSCHARACTERTRACKER_WEEKLY_WHO_RAN_THIS_WEEK_S	guide text line, starts with tab name | no limit | Weekly tab, trial and arena
+FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_MOTIFS_COMPANIONS_AND_TIME	guide text line, starts with tab name | no limit | Collections tab
+FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_SKILL_POINTS	guide text line, starts with tab name | no limit | Skill points tab
+FURYSCHARACTERTRACKER_WALLET_CP_GOLD_OTHER_MONEY_BAG	guide text line, starts with tab name | no limit | Wallet & CP tab
+FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_NOTES_ON	guide text line, starts with tab name | no limit | Roles & gear tab
+FURYSCHARACTERTRACKER_THE_ADDON_CAN_TELL_YOU_IN	guide intro text | long, wraps | chat alerts
+FURYSCHARACTERTRACKER_CHAT_LINES_PICK_NONE_IF_YOU	guide description | long, wraps | chat alerts
+FURYSCHARACTERTRACKER_WHEN_YOU_LOG_IN	guide page title | one line, ~40 chars | login options
+FURYSCHARACTERTRACKER_TWO_THINGS_THE_ADDON_CAN_DO	guide intro text | long, wraps | login options
+FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT	guide description | long, wraps | login summary chat line
+FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF	guide description | long, wraps | open board at login
+FURYSCHARACTERTRACKER_FUN_EXTRAS_TO_TRY	guide page title | one line, ~40 chars | board extras
+FURYSCHARACTERTRACKER_UNDER_THE_BOARD_ARE_A_FEW	guide intro text | long, wraps | board extras buttons
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS	guide description | long, wraps | Research timers window
+FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS	LAM button in guide | ~30 chars, cut off | Research timers window
+FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO	tooltip: Show research timers button, setup guide | long, wraps | research timers, slash command
+FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON	text in setup guide (board tools step) | long, wraps | brag card summary screen
+FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD	button in the setup guide, full width | ~30 chars, cut off if longer | brag card summary screen
+FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT	tooltip: Show the brag card button, setup guide | long, wraps | brag card, slash command
+FURYSCHARACTERTRACKER_COPY_FOR_DISCORD_UNDER_THE_BOARD	text in setup guide (board tools step) | long, wraps | copy board tab as text for Discord
+FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_THE_BUTTON_AT_THE	text in setup guide (board tools step) | long, wraps | account and server picker on the board
+FURYSCHARACTERTRACKER_PICK_WHAT_TO_TRACK_OPTIONAL	step title in the setup guide window | one line, ~40 chars | choose tracked tabs and characters
+FURYSCHARACTERTRACKER_DON_T_WANT_EVERY_TAB_OR	step intro text in the setup guide | long, wraps | turn off tabs or characters to track
+FURYSCHARACTERTRACKER_N1_OPEN_CHARACTER_TRACKER_SETTINGS_BUTTON	step line in setup guide | long, wraps | open addon settings
+FURYSCHARACTERTRACKER_N2_CLICK_THE_TABS_TO_TRACK	step line in setup guide; Tabs to track = settings name | long, wraps | tracked tabs
+FURYSCHARACTERTRACKER_N3_CLICK_THE_CHARACTERS_TO_TRACK	step line in setup guide; Characters to track = settings name | long, wraps | tracked characters
+FURYSCHARACTERTRACKER_EVERYTHING_STARTS_ON_SO_YOU_ONLY	line in setup guide, after the numbered steps | long, wraps | tracked tabs and characters
+FURYSCHARACTERTRACKER_WINDOWS_TOOLS_OPTIONAL	step title in the setup guide window | one line, ~40 chars | separate Windows PC tools download
+FURYSCHARACTERTRACKER_WANT_TO_SEE_YOUR_BOARD_WITH	step intro text in the setup guide | long, wraps | offline viewer and Excel export tools
+FURYSCHARACTERTRACKER_N1_DOWNLOAD_THE_ZIP_AND_UNZIP	step line in setup guide; folder path stays English | long, wraps | installing the Windows tools
+FURYSCHARACTERTRACKER_N2_DOUBLE_CLICK_OPEN_OFFLINE_VIEWER	step line in setup guide; file name stays English | long, wraps | offline board viewer in a web browser
+FURYSCHARACTERTRACKER_N3_IN_THE_VIEWER_CLICK_SAVE	step line in setup guide; Save for Excel is an English button, viewer | long, wraps | Excel export
+FURYSCHARACTERTRACKER_YOU_TURNED_NO_EXTRAS_ON_AND	last-step summary in setup guide, no alerts picked | long, wraps | optional alerts
+FURYSCHARACTERTRACKER_YOU_TURNED_ON_OF_NOTHING_HERE	last-step summary in setup guide; %d of %d, then list of extras | long, wraps | optional alerts
+FURYSCHARACTERTRACKER_NEXT_LOG_IN_ON_EACH_OF	last-step text in setup guide | long, wraps | first data read per character
+FURYSCHARACTERTRACKER_OPENS_CHARACTER_TRACKER_SETTINGS_WHERE_EVERY	tooltip: Open settings button, setup guide | long, wraps | addon settings, slash command
+FURYSCHARACTERTRACKER_ONE_PAGE_ON_READING_THE_BOARD	tooltip: How the board works button, setup guide | long, wraps | board help page, slash command
+FURYSCHARACTERTRACKER_WANT_THIS_GUIDE_AGAIN_LATER_CLICK	last-step text in setup guide; Start here = title bar button | long, wraps | reopen the guide
+FURYSCHARACTERTRACKER_FURY_S_CHARACTER_TRACKER_START_HERE	title bar of the setup guide window | one line, ~45 chars | setup walkthrough
+FURYSCHARACTERTRACKER_ACCOUNT_YOU	entry of the account drop-down, %s = your own account name | short | account picker
+FURYSCHARACTERTRACKER_NONE	right-click menu item, empty choice for a manual field | short, ~20 chars | character roster fields
+FURYSCHARACTERTRACKER_DETAILS_FOR_NAME	right-click menu on a character row, %s = character name | ~30 chars plus name | character roster
+FURYSCHARACTERTRACKER_EDIT_THE_NOTE	right-click menu item on a character row | ~25 chars | character notes
+FURYSCHARACTERTRACKER_WRITE_A_NOTE	right-click menu item on a character row | ~25 chars | character notes
+FURYSCHARACTERTRACKER_COPY_NAME_FOR_DISCORD	right-click menu on a character row, %s = character name | ~30 chars plus name | Discord copy text
+FURYSCHARACTERTRACKER_MOVE_UP	right-click menu item on a character row, moves it one row up | ~25 chars | board row order
+FURYSCHARACTERTRACKER_MOVE_DOWN	right-click menu item on a character row, moves it one row down | ~25 chars | board row order
+FURYSCHARACTERTRACKER_MOVE_TO_THE_TOP	right-click menu item on a character row | ~25 chars | board row order
+FURYSCHARACTERTRACKER_MOVE_TO_THE_BOTTOM	right-click menu item on a character row | ~25 chars | board row order
+FURYSCHARACTERTRACKER_REMOVE_NAME_FROM_THE_BOARD	right-click menu on a character row, %s = character name | ~35 chars plus name | hide from board
+FURYSCHARACTERTRACKER_TURNED_OFF_IT_LEFT_THE_BOARD	chat line after removing a character, %s = character name | no limit | tracked characters
+FURYSCHARACTERTRACKER_ACCOUNT_2	prefix on the account drop-down button, board top right | tight, ~10 chars | account and server picker
+FURYSCHARACTERTRACKER_N_DAYS_SAVED_ONE_FOR_EVERY_DAY	Tracked since cell hover tip, %d = count (0 or 2 and more) | no limit | progress history
+FURYSCHARACTERTRACKER_PICK_HEALER	pick value in the Role column and its right-click menu | tight, ~14 chars | group roles
+FURYSCHARACTERTRACKER_PICK_DPS	pick value in the Role column and its right-click menu | tight, ~14 chars | group roles
+FURYSCHARACTERTRACKER_PICK_TANK_DPS	pick value in the Role column and its right-click menu | tight, ~14 chars | group roles
+FURYSCHARACTERTRACKER_PICK_TANK_HEALER	pick value in the Role column and its right-click menu | tight, ~14 chars | group roles
+FURYSCHARACTERTRACKER_PICK_DPS_HEALER	pick value in the Role column and its right-click menu | tight, ~14 chars | group roles
+FURYSCHARACTERTRACKER_PICK_TANK_HEALER_DPS	pick value in the Role column and its right-click menu | tight, ~14 chars | group roles
+FURYSCHARACTERTRACKER_PICK_TRIAL_SET	pick value in the Gear column and its right-click menu | tight, ~14 chars | gear sets
+FURYSCHARACTERTRACKER_PICK_CRAFTED_SET	pick value in the Gear column and its right-click menu | tight, ~14 chars | gear sets
+FURYSCHARACTERTRACKER_PICK_OVERLAND_SET	pick value in the Gear column and its right-click menu | tight, ~14 chars | gear sets
+FURYSCHARACTERTRACKER_PICK_MIXED	pick value in the Gear column and its right-click menu | tight, ~14 chars | gear sets
+FURYSCHARACTERTRACKER_PICK_NONE	pick value in the Gear column and its right-click menu | tight, ~14 chars | gear sets
+FURYSCHARACTERTRACKER_PICK_ALTMER	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_ARGONIAN	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_BOSMER	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_BRETON	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_DARK_ELF	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_IMPERIAL	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_KHAJIIT	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_NORD	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_ORC	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_PICK_REDGUARD	pick value in the Race column and its menu | tight, ~12 chars | character races
+FURYSCHARACTERTRACKER_LINE_TWO_HANDED	skill line name, column header and tooltips | tight, ~12 chars | weapon skill line
+FURYSCHARACTERTRACKER_LINE_ONE_HAND_AND_SHIELD	skill line name, column header and tooltips | tight, ~12 chars | weapon skill line
+FURYSCHARACTERTRACKER_LINE_DUAL_WIELD	skill line name, column header and tooltips | tight, ~12 chars | weapon skill line
+FURYSCHARACTERTRACKER_LINE_DESTRUCTION_STAFF	skill line name, column header and tooltips | tight, ~12 chars | weapon skill line
+FURYSCHARACTERTRACKER_LINE_RESTORATION_STAFF	skill line name, column header and tooltips | tight, ~12 chars | weapon skill line
+FURYSCHARACTERTRACKER_LINE_LIGHT_ARMOR	skill line name, column header and tooltips | tight, ~12 chars | armor skill line
+FURYSCHARACTERTRACKER_LINE_MEDIUM_ARMOR	skill line name, column header and tooltips | tight, ~12 chars | armor skill line
+FURYSCHARACTERTRACKER_LINE_HEAVY_ARMOR	skill line name, column header and tooltips | tight, ~12 chars | armor skill line
+FURYSCHARACTERTRACKER_LINE_DARK_BROTHERHOOD	skill line name, column header and tooltips | tight, ~12 chars | guild skill line
+FURYSCHARACTERTRACKER_LINE_FIGHTERS_GUILD	skill line name, column header and tooltips | tight, ~12 chars | guild skill line
+FURYSCHARACTERTRACKER_LINE_MAGES_GUILD	skill line name, column header and tooltips | tight, ~12 chars | guild skill line
+FURYSCHARACTERTRACKER_LINE_PSIJIC_ORDER	skill line name, column header and tooltips | tight, ~12 chars | guild skill line
+FURYSCHARACTERTRACKER_LINE_THIEVES_GUILD	skill line name, column header and tooltips | tight, ~12 chars | guild skill line
+FURYSCHARACTERTRACKER_LINE_UNDAUNTED	skill line name, column header and tooltips | tight, ~12 chars | guild skill line
+FURYSCHARACTERTRACKER_LINE_ASSAULT	skill line name, column header and tooltips | tight, ~12 chars | Alliance War skill line
+FURYSCHARACTERTRACKER_LINE_EXCAVATION	skill line name, column header and tooltips | tight, ~12 chars | Antiquities skill line
+FURYSCHARACTERTRACKER_KIND_DAILY	kind word inserted into endeavor lines | short | daily endeavors
+FURYSCHARACTERTRACKER_KIND_WEEKLY	kind word inserted into endeavor lines | short | weekly endeavors
+FURYSCHARACTERTRACKER_LEGEND_ESO	legend line under the board in the ESO theme, %s = color codes, keep all four in order | one line, ~200 chars, wraps | board colors (ESO theme)
+FURYSCHARACTERTRACKER_TILE_LINE_ESO	guide text line in the Start here guide, ESO theme | wraps | reading the board (ESO theme)
+FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO	guide step line, ESO theme | no limit | board colors (ESO theme)
+FURYSCHARACTERTRACKER_N4_WHITE_ESO	guide step line, ESO theme | no limit | board colors (ESO theme)
+FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH	chat + inbox line; <<1>> count (2 or more), <<2>> character names | one line | research finished
+FURYSCHARACTERTRACKER_RIDING_READY_BATCH	chat + inbox line; <<1>> count (2 or more), <<2>> character names | one line | riding lesson ready

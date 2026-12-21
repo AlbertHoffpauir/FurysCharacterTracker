@@ -54,7 +54,7 @@ local function ReadScribing(c)
         local craftedAbilityId = GetCraftedAbilityIdAtIndex(index)
         grimoiresTotal = grimoiresTotal + 1
         if IsCraftedAbilityUnlocked(craftedAbilityId) then grimoires = grimoires + 1 end
-        for slot = 1, 3 do   -- primary (focus), secondary (signature), tertiary (affix)
+        for slot = SCRIBING_SLOT_ITERATION_BEGIN, SCRIBING_SLOT_ITERATION_END do   -- primary (focus), secondary (signature), tertiary (affix)
             for scriptIndex = 1, GetNumScriptsInSlotForCraftedAbility(craftedAbilityId, slot) do
                 local scriptId = GetScriptIdAtSlotIndexForCraftedAbility(craftedAbilityId, slot, scriptIndex)
                 if scriptId and scriptId ~= 0 and not seen[scriptId] then

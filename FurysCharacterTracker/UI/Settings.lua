@@ -147,7 +147,7 @@ local function OnPanelClosed(panel)
     changed = false
     CT.Theme.Confirm(GetString(FURYSCHARACTERTRACKER_RELOAD_NOW),
         GetString(FURYSCHARACTERTRACKER_THE_BOARD_ALREADY_SHOWS_ONLY_THE),
-        GetString(FURYSCHARACTERTRACKER_RELOAD_NOW_2), function() ReloadUI("ingame") end)
+        GetString(LIBFURY_THEME_RELOAD_NOW), function() ReloadUI("ingame") end)
 end
 
 -- 1.9.6: every feature sits in its own box that opens and closes. 1.9.10: the shared file does
@@ -170,7 +170,7 @@ function Settings:Build()
     local options = {
         { type = "description",
           text = GetString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_ONE_BOARD_FCT_OPENS_IT) },
-        { type = "button", name = GetString(FURYSCHARACTERTRACKER_START_HERE), width = "half",
+        { type = "button", name = GetString(LIBFURY_START_HERE), width = "half",
           tooltip = GetString(FURYSCHARACTERTRACKER_A_SHORT_GUIDE_THROUGH_THE_FIRST),
           func = function() CT.Walkthrough:Show() end },
         { type = "button", name = GetString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD), width = "half", tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT),
@@ -198,10 +198,10 @@ function Settings:Build()
         { type = "description",
           text = GetString(FURYSCHARACTERTRACKER_KEY_BINDINGS_FOR_THE_BOARD_THE) },
 
-        { type = "header", name = GetString(FURYSCHARACTERTRACKER_WINDOWS_TOOLS), tip = GetString(FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT) },
+        { type = "header", name = GetString(LIBFURY_W_WINDOWS_TOOLS), tip = GetString(FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT) },
         { type = "description",
           text = GetString(FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXCEL_EXPORT_RUN) },
-        { type = "button", name = GetString(FURYSCHARACTERTRACKER_GET_THE_WINDOWS_TOOLS),
+        { type = "button", name = GetString(LIBFURY_W_GET_THE_WINDOWS_TOOLS),
           tooltip = GetString(FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB),
           func = function() RequestOpenUnsafeURL(CT.toolsUrl) end },
 
@@ -220,7 +220,7 @@ function Settings:Build()
     for _, option in ipairs(CharacterOptions()) do options[#options + 1] = option end
     -- 1.9.27: with Fury's Command Center installed, a box that says where this addon's tiles are set.
     if FurysCommandCenter then
-        options[#options + 1] = { type = "header", name = GetString(FURYSCHARACTERTRACKER_COMMAND_CENTER_TILES), tip = GetString(FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE) }
+        options[#options + 1] = { type = "header", name = GetString(LIBFURY_W_COMMAND_CENTER_TILES), tip = GetString(FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE) }
         options[#options + 1] = { type = "description",
             text = GetString(FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2) }
     end

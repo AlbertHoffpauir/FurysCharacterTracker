@@ -1,829 +1,791 @@
--- FurysCharacterTracker: Japanese texts. Each line replaces the English text in lang/en.lua.
+-- FurysCharacterTracker: Japanese texts. Each line replaces the English text in lang/strings.lua.
 -- Machine translation, checked by hand where possible. Better wording is welcome.
 
-SafeAddString(SI_BINDING_NAME_FURYCT_WINDOW, "ボードを開く/閉じる", 1)
-SafeAddString(SI_BINDING_NAME_FURYCT_BRAG, "自慢カードを開く/閉じる", 1)
-SafeAddString(SI_BINDING_NAME_FURYCT_TIMERS, "研究タイマーを開く/閉じる", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL, "レベル%s %s %s  ·  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT, "このアカウントのキャラクター", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAXED_ON, "最大到達", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTER, "キャラクター", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_AS_SAVED_AT_ITS_LAST_LOGOUT, "%s (最後のログアウト時の保存データ)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AS_SAVED, "%s (保存: %s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LOG_IN_ON_THAT_ACCOUNT_TO, "更新するにはそのアカウントでログインしてください", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_READ_YET_THIS_CHARACTER_IS, "まだ何も読み取っていません。このキャラクターはログインの数秒後に読み取られます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION, "旧バージョンで最後に読み取られたもの %d: 新しい列を埋めるには、それぞれ一度ログインしてください", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS, "未読み取り %d (薄い行)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS_LOG_IN, "未読み取り %d (薄い行): それぞれ一度ログインしてください", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_THIS_ACCOUNT_IS, "このアカウントの全キャラクターがここにあります", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_UNREAD_LISTS_THE_OUT_OF, "/fct unread で古いものを一覧表示", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITS_RESET_AT_YOUR_TIME, "  ·  依頼のリセット: %s (現地時間)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_YET_ONE_LINE, "  ·  まだ比較できるものがありません: キャラクターをプレイした日ごとに1行保存され、増えた分は翌日からここに表示されます", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME, "%s  ·  レベル%s %s %s  ·  %s  ·  ゲームから読み取り: %s (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROGRESS, "進捗", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_TURN_IT, "[ %s ]  %s: %s  クリックで%sにします。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ON, "ON", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OFF, "オフ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ON_2, "オン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N4_ALERTS, "4. 通知", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ADDON_ABOUT_CLICK_FOR_ITS_ESOUI_PAGE, "%s: %s  クリックでESOUIのページを開きます (開く前にゲームが確認します)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS, "ボードの使い方", 1)
-SafeAddString(FURYSCHARACTERTRACKER_START_HERE, "ここから開始", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_FROM_THE, "このページは「ここから開始」の最後のステップか /fct guide で再び開けます", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_WITH_THE, "このページはボードの「ここから開始」ボタンで再び開けます", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_TO_SHOW_EVERY_CHARACTER_HERE, "表示するものがありません: ここの全キャラクターがすべての特性を習得済みか、まだ1人も読み取られていません (それぞれ一度ログインしてください)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCHING_1_SLOT_FREE, "研究中 %d  ·  空き 1 枠", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCHING_N_SLOTS_FREE, "研究中 %d  ·  空き %d 枠", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_SLOT_FREE, "空き 1 枠", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NAME_1_SLOT_CRAFTS, "%s: 1 枠 (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AS_SAVED_AT_THAT_ACCOUNT_S, "  ·  そのアカウントの最後のログアウト時の保存内容", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE, "完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOT_FREE_START_MORE, "空き枠あり: 研究を追加できます", 1)
-SafeAddString(FURYSCHARACTERTRACKER_IDLE, "空き", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_RESEARCHING, "研究なし", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YEARS_NONSTOP, "休まず続けて%.1f年分", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAYS_NONSTOP, "休まず続けて%s日分", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOURS_PLAYED, "プレイ時間", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHAMPION_POINTS, "チャンピオンポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_N_ACCOUNT_WIDE, "上限 %s (アカウント共通)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_N_TRACKED, "追跡中の全 %s 本中", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_N_STICKER_BOOK, "全 %s (セットコレクション)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_N, "全 %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LOG_IN_TO_READ, "ログインで読み取り", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOST_ACHIEVEMENT_POINTS, "最多の実績ポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED, "獲得スキルポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACROSS_1_CHARACTER, "1 キャラクターの合計", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACROSS_N_CHARACTERS, "%d キャラクターの合計", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_MAXED, "最大のスキルライン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS_RESEARCHED, "研究済みの特性", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KNOW_EVERY_TRAIT, "全特性を習得: %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTERS, "グランドマスタークラフター", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N7_CRAFTS_AT_50_EVERY_TRAIT, "7つの生産が50 + 全特性", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VAMPIRE_WEREWOLF, "吸血鬼 + ウェアウルフ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BOTH_LINES_MAXED, "両方のラインが最大", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIBING_COMPLETE, "書記完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_GRIMOIRE_AND_SCRIPT, "すべてのグリモアとスクリプト", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_COMPANIONS, "全コンパニオン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_ONE_UNLOCKED, "すべて解放済み", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_MAXED, "騎乗が最大", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY, "速度、スタミナ、積載量", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOST_RECIPES_KNOWN, "最多の習得レシピ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOST_FURNISHING_PLANS, "最多の家具の設計図", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOST_MOTIF_STYLES, "最多のモチーフスタイル", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SET_ITEMS_COLLECTED, "収集したセットアイテム", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OUTFIT_STYLES, "スタイル", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ, "%d / %d キャラクター読み取り済み", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ_FCT_UNREAD, "%d / %d キャラクター読み取り済み (/fct unread)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_CLASSES, "%s  ·  クラス %d / %d  ·  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CLASS_EVERY_ROLE, "全クラス。全ロール。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASSES_ROLES, "クラスとロール", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_PRESS_CTRL_C_TO_COPY, "%s 文字。Ctrl+Cでコピーして、Discordに貼り付けてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_MORE_THAN_THE_ONE_DISCORD, "%s 文字: Nitroなしで1つのDiscordメッセージに入る %s 文字を超えています。2回に分けて貼り付けるか、列の少ないタブをコピーしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_2, "**%s**  ·  レベル%s %s %s  ·  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLE_PICK, "ロール: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS, "スキルポイント %s / %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_ACHIEVEMENT_POINTS, "%s 実績ポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_HOURS, "%s 時間", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINES_MAXED_LIST, "最大ランクのライン: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_RIDING_COMPANIONS, "研究 %s / %s  ·  騎乗 %s / %s  ·  コンパニオン %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEARING_SETS, "装備中: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTE_TEXT, "メモ: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN, "Ctrl+Cでコピーして、Discordに貼り付けてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLE_2, "ロール", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DPS_GEAR, "DPS装備", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TANK_HEALER_GEAR, "タンク/ヒーラー装備", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PLANNED_RACE, "予定の種族", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION_2, "旧バージョンで最後に読み取られたもの %d: 新しい列は「-」になります (それぞれ一度ログインしてください): %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_1_CHARACTER_ON_THIS_ACCOUNT_WERE_READ, "このアカウントの 1 キャラクターは、過去 %d 日以内に読み取り済みです。やることはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_N_CHARACTERS_ON_THIS_ACCOUNT_WERE_READ, "このアカウントの全 %d キャラクターは、過去 %d 日以内に読み取り済みです。やることはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEVER_READ_LOG_IN_ON_EACH, "一度も読み取られていないもの %d (それぞれ数秒ログインしてください): %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_IN_DAYS_OLDEST_FIRST, "未読み取り %d (%d 日間、古い順): %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_D_H, "%d日 %d時間", 1)
-SafeAddString(FURYSCHARACTERTRACKER_H_M, "%d時間 %d分", 1)
-SafeAddString(FURYSCHARACTERTRACKER_M, "%d分", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEVER, "記録なし", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TODAY, "今日", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YESTERDAY, "昨日", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_DAYS_AGO, "%s 日前", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEAPONS, "武器", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2H, "両手", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1H_S, "片手盾", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DW, "二刀", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BOW, "弓", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DESTRO, "破壊杖", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESTO, "回復杖", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ARMOR, "防具", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LIGHT, "軽装", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MEDIUM, "中装", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HEAVY, "重装", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GUILDS_AVA, "ギルドとAvA", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GUILDS, "ギルド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DARK_BRO, "闇一党", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FIGHTERS, "戦士", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAGES, "魔術師", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PSIJIC, "サイジック", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIEVES, "盗賊", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNDAUNTED, "アンドーンテッド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR, "同盟戦争", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WORLD, "ワールド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ANTIQUITIES, "古遺物", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SOUL_MAGIC, "魂の魔術", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEGERDEMAIN, "レジャーデメイン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VAMPIRE, "吸血鬼", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEREWOLF, "人狼", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFTING, "生産", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SMITH, "鍛造", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLOTH, "仕立", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WOOD, "木工", 1)
-SafeAddString(FURYSCHARACTERTRACKER_JEWELRY, "宝飾", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALCHEMY, "錬金術", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ENCHANT, "付呪", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROVIS, "料理", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BLACKSMITHING, "鍛冶", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLOTHING, "仕立て", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ENCHANTING, "付呪術", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROVISIONING, "調理", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WOODWORKING, "木工細工", 1)
-SafeAddString(FURYSCHARACTERTRACKER_JEWELRY_CRAFTING, "宝飾細工", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VIOLET_MAXED_BAR_HOW_FAR_ALONG, "|cA08CFF紫|r 最大  ·  バー = 進み具合  ·  |c8A86B0-|r なし  ·  |c5CC2FF青|r 自分の選択  ·  |cFFC857琥珀色|r 対応待ち  ·  名前をクリックで詳細  ·  右クリックでメニュー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON, "まだ読み取っていません。このキャラクターで一度ログインすると行が埋まります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_2, "まだ読み取っていません。このキャラクターで一度ログインすると (数秒で十分です)、アドオンがすべてを読み取ります。\n右クリックでボードから外せます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN, "クリックでこの列で並べ替え。もう一度クリックで逆順、3回目で自分の並び順に戻ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SEARCH, "検索", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TYPE_PART_OF_A_NAME_OR, "名前の一部や、このタブの列に表示されている内容を入力すると、該当するキャラクターだけを表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_ACCOUNT_AND_MEGASERVER_ON_THE, "ボードに表示するアカウントとメガサーバー。このPCでプレイするアカウントは、アドオンをオンにして一度ログインするとここに表示されます。\n他のアカウントは、最後のログアウト時に保存した内容を表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SETTINGS_ALSO_SETTINGS_ADDONS_FURY_S, "設定\n(設定 > アドオン > Fury's Character Tracker、または /fct settings でも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEW_HERE_A_SHORT_GUIDE_THROUGH, "初めてですか？ 最初の設定の短いガイド: キャラクターをボードに載せる方法、通知、ログイン時の動作。\n(/fct start でも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS, "研究タイマー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_RESEARCH_SLOT_ON_THIS_ACCOUNT, "このアカウントのすべての研究枠: 研究中のもの、残り時間、空いている枠。\n(/fct timers でも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BRAG_CARD, "自慢カード", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOUR_ROSTER_S_BEST_NUMBERS_ON, "全キャラクターの最高記録を1枚のカードに。Discordで共有するスクリーンショットにちょうどいいサイズです。\n(/fct brag でも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COPY_FOR_DISCORD, "Discord用にコピー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_TAB_YOU_ARE_LOOKING_AT, "表示中のタブをテキストにして、Discordに貼り付けられるようにします。\n選択済みの状態で開くので、Ctrl+Cを押して貼り付けてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL, "Excelにエクスポート", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_FREE, "無料のWindowsツール用にボードを保存し、ツールがExcelファイルを書き出します。UIをリロードします (先に確認します)。\nリロード不要の方法: Windowsツールのオフラインビューアーにある「Save for Excel」ボタン。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READ_THIS_CHARACTER, "このキャラを読み取る", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READS_THE_CHARACTER_YOU_ARE_ON, "今プレイ中のキャラクターを読み取ります。ログイン時と進捗があったときにも自動で行われます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_SAVES_THE_BOARD_AND_RELOADS_THE_UI, "ボードを保存してUIをリロードします (/reloadui と同じく数秒かかります)。\n\nファイル自体は無料のWindowsツールが書き出します。/fct tools で入手してから、オフラインビューアーを開いて「Save for Excel」をクリックする (リロードは一切不要) か、Windowsツールのフォルダーにある Turn On Auto Export.cmd を一度ダブルクリックしてください (ゲーム内の設定ではなく、そこにあるファイルです)。するとリロード後に ESO Characters.csv が Documents\\Elder Scrolls Online に作成されます。\n\n今すぐリロードしますか？", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVED_1_CHARACTER_FOR_EXPORT, "1 キャラクターをエクスポート用に保存しました。Windowsツールのフォルダーから Turn On Auto Export.cmd を実行済みなら、数秒で ESO Characters.csv が Documents\\Elder Scrolls Online に作成されます。まだなら、オフラインビューアーを開いて「Save for Excel」をクリックしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVED_N_CHARACTERS_FOR_EXPORT, "%d キャラクターをエクスポート用に保存しました。Windowsツールのフォルダーから Turn On Auto Export.cmd を実行済みなら、数秒で ESO Characters.csv が Documents\\Elder Scrolls Online に作成されます。まだなら、オフラインビューアーを開いて「Save for Excel」をクリックしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_OPEN_THE_BOARD_ALSO_ON, "/fct  ボードを開く (キーでも可: 操作 > キー割り当て > Fury's Character Tracker)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_START_THE_START_HERE_GUIDE, "/fct start  「ここから開始」ガイド: 最初の設定を1ステップずつ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_GUIDE_HOW_THE_BOARD_WORKS, "/fct guide  ボードの使い方を1ページで", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_OVERVIEW_CLASS_WEAPONS_ARMOR_GUILDS, "/fct overview, class, weapons, armor, guilds, world, crafting, traits, daily, weekly, collections, points, wallet, progress, sets  タブを開く", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_BRAG_THE_BRAG_CARD_YOUR, "/fct brag  自慢カード: 最高記録を1画面に、スクリーンショット用", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_TIMERS_RESEARCH_TIMERS_WINDOW_WHAT, "/fct timers  研究タイマーウィンドウ: 各キャラクターの研究内容と残り時間", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_RESEARCH_RESEARCH_SLOTS_AND_TIMERS, "/fct research  研究枠とタイマーをチャットに表示", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_SETTINGS_OPEN_THE_SETTINGS_PAGE, "/fct settings  設定ページを開く (ボードの歯車でも可)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_ALERTS_ON_OFF_CHAT_LINE, "/fct alerts on | off  いずれかのキャラクターで研究か騎乗訓練の準備ができたらチャットに表示", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_UNREAD_CHARACTERS_NEVER_READ_OR, "/fct unread  一度も読み取っていない、または7日間読み取っていないキャラクター (30日なら /fct unread 30)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_SCAN_READ_THIS_CHARACTER_AGAIN, "/fct scan  このキャラクターを今すぐ読み取り直す", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_EXPORT_EXPORT_TO_EXCEL_ASKS, "/fct export  Excelにエクスポート (先に確認してからUIをリロード、ファイルはWindowsツールが書き出します)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_TOOLS_GET_THE_WINDOWS_TOOLS, "/fct tools  GitHubからWindowsツール (オフラインビューアー、Excelエクスポート) を入手", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_GET_YOUR_CHARACTERS_ON_THE, "1. キャラクターをボードに載せる", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LOG_IN_ON_EACH_CHARACTER_ONCE, "各キャラクターで一度ログインしてください。数秒で十分です: ログイン直後にアドオンが読み取ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE, "まだ読み取っていないキャラクターは、ボード下部の薄い行です。/fct unread でチャットに一覧表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE_2, "まだ読み取っていないキャラクターは、ボード下部の薄い行です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AFTER_THAT_A_CHARACTER_UPDATES_BY, "その後は、プレイするたびにキャラクターが自動で更新されます。クリックは不要です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_GAME_SAVES_WHEN_YOU_LOG, "ゲームはログアウト時かUIのリロード時に保存します。その後オフラインビューアーを開き直すと、新しい内容が表示されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_READ_THE_BOARD, "2. ボードの見方", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VIOLET_TILE_MAXED_A_BAR_BEHIND, "紫のタイル = 最大。   数字の後ろのバー = 進み具合。   薄いダッシュ = 未着手。   青 = 自分で選んだもの。   琥珀色 = 対応待ち。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOVER_ANY_CELL_OR_ANY_COLUMN, "セルや列タイトルにカーソルを合わせると意味が表示されます。列タイトルをクリックで並べ替え。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED, "キャラクターをクリックで保存内容をすべて表示。行を右クリックでメニュー: 詳細、上下に移動、メモ、コピー、削除。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED_2, "キャラクターをクリックで保存内容をすべて表示。行を右クリックでDiscord用にコピー。選択、メモ、行の並び順はゲーム内で変更します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BOTTOM_ROW_COUNTS_HOW_MANY, "一番下の行は、各列が最大のキャラクターの数です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_THE_TABS, "3. タブ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OVERVIEW_HOW_MANY_SKILL_LINES_OF, "概要: 種類ごとに最大のスキルラインの数、スキルポイント、研究、騎乗。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_ALLIANCE_THE_THREE, "クラス: レベル、種族、同盟、各キャラクターが使う3つのクラススキルライン、育成済みの他のクラスライン。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING, "武器、防具、ギルドとAvA、ワールド、生産: すべてのスキルラインのランク。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TRAITS_KNOWN_IN_EACH_CRAFT, "研究: 生産ごとの習得済み特性、使用中の研究枠、次の研究完了までの時間。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL, "デイリー: 各キャラクターが今日まだできること。生産依頼、騎乗訓練、空いた研究枠、その日最初のランダムダンジョン、バトルグラウンド、トライビュート戦 (報酬と大きなXPボーナス)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_THE_WEEKLY_LEADERBOARDS_THE_WEEKLY, "週間: 週間リーダーボード (列タイトルに名前のある週間試練と週間アリーナ、果てしなき保管庫、バトルグラウンド)。各行は誰が何をプレイしたか、一番下の行はアカウントの最高スコアと順位です。琥珀色 = 報酬がもらえる上位500位の圏外。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_FURNISHING_PLANS_MOTIFS_SCRI, "コレクション: レシピ、家具の設計図、モチーフ、書記、コンパニオン、プレイ時間。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_POINTS_STILL, "スキルポイント: まだ獲得できるポイントの場所: スカイシャード、パブリックダンジョンのグループイベント、同盟戦争ランク。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WALLET_CP_GOLD_AND_OTHER_CURRENCIES, "所持金とCP: ゴールドと他の通貨、バッグの空き、チャンピオンポイント。銀行は上の行にあります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROGRESS_WHAT_EACH_CHARACTER_GAINED_IN, "進捗: 各キャラクターが過去7日間と30日間で増やしたもの。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_ROLE_GEAR, "ロールと装備: 自分で選んだロール、装備、種族、メモ、各キャラクターが装備中のセット。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N4_ALERTS_EVERYTHING_STARTS_TURNED_OFF, "4. 通知: 最初はすべてオフです。行をクリックで切り替えます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N5_MORE, "5. その他", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR, "研究タイマー、自慢カード、Discord用にコピー: ボードの下のボタン。上部の歯車が設定です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR_2, "研究タイマー、自慢カード、Discord用にコピー、Save for Excel: ボードの下のボタン。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KEYS_FOR_THE_BOARD_AND_ITS, "ボードとそのウィンドウのキー: 操作 > キー割り当て > Fury's Character Tracker。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_ON_THIS_PC_THE, "このPCの他のアカウント: ボード右上のボタンで切り替えます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OFFLINE_VIEWER_AND_EXCEL_EXPORT_THE, "オフラインビューアーとExcelエクスポート: 無料のWindowsツール。ここをクリックで入手できます (ゲームが先に確認します)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALERTS_ARE_SWITCHED_IN_GAME_THE, "通知の切り替えはゲーム内で行います: ゲーム内の「ここから開始」ページ、または 設定 > アドオン > Fury's Character Tracker。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_FINISHED, "研究完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_RESEARCH_FINISHES, "いずれかのキャラクターで研究が完了したらチャットに1行表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY, "騎乗訓練の準備完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_A_CHARACTER, "キャラクターが次の訓練を受けられるようになったらチャットに1行表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUMMARY_AT_LOGIN, "ログイン時のまとめ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ONE_CHAT_LINE_NAMING_WHAT_FINISHED, "不在の間に完了したものをチャットに1行で表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD_AT_LOGIN, "ログイン時にボードを開く", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BOARD_IS_ON_SCREEN_EVERY, "ログインするたびにボードが画面に表示されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OVERVIEW, "概要", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERYTHING_AT_A_GLANCE_HOW_MANY, "すべてを一目で: グループごとに最大のラインの数。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS, "クラス", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHO_EACH_CHARACTER_IS_LEVEL_RACE, "各キャラクターの基本情報: レベル、種族と同盟、使用中の3つのクラススキルライン、純クラスかサブクラスか、育成済みの他のクラスライン。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_RANK_OF_EVERY_WEAPON_SKILL, "すべての武器スキルラインのランク。最高ランクは50です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_RANK_OF_THE_THREE_ARMOR, "3つの防具スキルラインのランク。最高ランクは50です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GUILD_AND_ALLIANCE_WAR_SKILL_LINES, "ギルドと同盟戦争のスキルライン。最高ランクはそれぞれ異なります: 列タイトルにカーソルを合わせてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WORLD_SKILL_LINES_SUCH_AS_LEGERDEMAIN, "レジャーデメイン、魂の魔術、吸血鬼などのワールドスキルラインと、書記。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_RANK_OF_THE_SEVEN_CRAFTING, "7つの生産スキルラインのランクと、研究済みの特性。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH, "研究", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS_KNOWN_AND_MISSING_PER_CRAFT, "生産ごとの習得済みと未習得の特性、研究枠とタイマー。生産にカーソルを合わせると詳細を表示。\n研究タイマー (下のボタン、または /fct timers) はすべての研究を残り時間付きで一覧表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY, "デイリー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_CAN_STILL_DO, "各キャラクターが今日まだできること: 今日のリセット以降の生産依頼、騎乗訓練、空いた研究枠、その日最初のランダムダンジョン、バトルグラウンド、テイルズ・オブ・トリビュート戦 (報酬と大きなXPボーナス)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY, "週間", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ACCOUNT, "このアカウント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_WEEKLY_LEADERBOARDS_WHICH_CHARACTERS_RAN, "週間リーダーボード: どのキャラクターが週間試練、週間アリーナ、果てしなき保管庫をプレイしたか。一番下の行には、バトルグラウンドを含め、それぞれのこのアカウントの最高スコアと順位。さらにキャラクターごとのシロディールの報酬段階。\n琥珀色 = 報酬がもらえる上位500位の圏外のスコア: もっと良いプレイが必要です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COLLECTIONS, "コレクション", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING, "レシピ、家具の設計図、モチーフ、書記、騎乗、コンパニオン、プレイ時間。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_2, "スキルポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHERE_THE_SKILL_POINTS_STILL_TO, "まだ獲得できるスキルポイントの場所: スカイシャード、パブリックダンジョンのグループイベント、同盟戦争ランク。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WALLET_CP, "所持金とCP", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TOTAL, "合計", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GOLD_TEL_VAR_ALLIANCE_POINTS_WRIT, "キャラクターごとのゴールド、テルバー、同盟ポイント、依頼証書、バッグの空きと、ツリーごとに使ったチャンピオンポイント。\n列の上の行には、銀行とアカウント全体で共有するものを表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_GAINED_IN_THE, "各キャラクターが過去7日間と30日間で増やしたもの: ゴールド、プレイ時間、スキルポイント、実績ポイント、特性。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLES_GEAR, "ロールと装備", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOUR_OWN_PICKS_AND_NOTE_PER, "キャラクターごとの自分の選択とメモ、装備中のセット。青いセルをクリックで変更します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE, "研究完了: %s%s、%s %s (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2, "騎乗訓練の準備完了: %s%s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALERTS_ON_A_CHAT_LINE_WHEN_RESEARCH, "通知オン: いずれかのキャラクターで研究か騎乗訓練の準備ができたときにチャットに1行表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALERTS_OFF_A_CHAT_LINE_WHEN_RESEARCH, "通知オフ: いずれかのキャラクターで研究か騎乗訓練の準備ができたときのチャット表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_FINISHED_ON_FCT_RESEARCH_FOR, "研究が完了しました: %s。詳細は /fct research。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY_ON, "騎乗訓練の準備ができました: %s。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EXPORT_AND_RELOAD, "エクスポートしてリロード", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UPDATED, "%s を更新しました。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_IS_TURNED_OFF_IN_CHARACTER_TRACKER, "%s は Character Tracker の設定 > 追跡するキャラクター でオフになっています。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_V_COMMANDS, "%s v%s コマンド:", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITS_OPEN_TODAY, "今日の未完了の依頼", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_WRITS_DONE_TODAY, "今日の依頼はすべて完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_WRIT_OPEN_ON_1_CHARACTER, "未完了の依頼 1 件 (1 キャラクター)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_1_CHARACTER, "未完了の依頼 %d 件 (1 キャラクター)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_N_CHARACTERS, "未完了の依頼 %d 件 (%d キャラクター)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS, "キャラクター", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_CRAFTING_WRITS_NOT_DONE_YET, "今日まだ終わっていないデイリーの生産依頼 (各キャラクターが過去2週間に行った生産のみ)。今はありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITS_NOT_DONE_YET_TODAY, "今日まだ終わっていない依頼:", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_OPEN_THE_DAILY_TAB, "クリックで「デイリー」タブを開きます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_LEFT, "残りのデイリーエンデバー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_NOT_READ_YET_TODAY, "今日のデイリーエンデバーは未読み取り", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_DAILY_ENDEAVORS_DONE, "デイリーエンデバー %d 件すべて完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_DAILY_ENDEAVORS_LEFT, "デイリーエンデバー残り %d / %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_ACCOUNT_S_DAILY_ENDEAVORS_CHALLENGES, "今日まだ終わっていないアカウントのデイリーエンデバー (チャレンジ)。クリックで「デイリー」タブを開きます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RANDOM_DUNGEON, "ランダムダンジョン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BATTLEGROUND, "バトルグラウンド戦", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_TRIAL, "週間試練", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_ARENA, "週間アリーナ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_SLOTS_FREE, "空き %d 枠", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NAME_N_SLOTS_CRAFTS, "%s: %d 枠 (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_WITH_FREE_RESEARCH_SLOTS, "研究枠が空いているキャラクター", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_2, "研究枠", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSONS_READY, "騎乗訓練できるキャラクター", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING, "件の騎乗訓練", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_REWARDS_WAITING_HERE, "ここで待っているデイリー報酬", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_REWARDS, "デイリー報酬", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_TO_SPEND, "使えるスキルポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_SKILL_POINTS_WAITING_TO_BE_SPENT, "未使用のスキルポイントが %d あります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_3, "ポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_WEEKLY_ENDEAVOR_LEFT, "残り 1 件のウィークリーエンデバー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_WEEKLY_ENDEAVORS_LEFT, "残り %d 件のウィークリーエンデバー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_SCORE_YET, "%s: %s、まだスコアなし", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NAME_NO_SCORE_YET, "%s: まだスコアなし", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLIES_LEFT, "残りのウィークリー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLIES, "件のウィークリー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READY_FOR_YOU, "対応できるもの", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_READY_FOR_YOU, "対応できるものはありません", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READY_LIST, "準備完了: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_SLOTS_RIDING_LESSONS_DAILY_REWARDS, "研究枠、騎乗訓練、デイリー報酬、スキルポイント、ウィークリー。今このアカウントで待っているものはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AND_MORE, "   ...ほか %d 件", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT_CHARACTERS_COUNT_FROM, "このアカウント。キャラクターは最後のログイン時点で数えます。クリックで「研究」タブ、Shift+クリックで他のタブを開きます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TAB, "研究タブ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_TAB, "デイリータブ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_TAB, "週間タブ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COLLECTIONS_TAB_RIDING, "コレクションタブ (騎乗)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_TAB, "スキルポイントタブ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ITEM_TRAIT_AND_N_MORE_THIS_WEEK, "%s、%s (今週ほか %d 件)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_NAME, "研究完了: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY_NAME, "騎乗訓練の準備完了: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DUNGEON, "ダンジョン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_FIRST_RANDOM_DUNGEON_OF_THE, "その日最初のランダムダンジョン (ノーマルまたはベテラン) は、報酬に加えて大きなXPボーナスがもらえます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BATTLEGROUND_2, "バトルグラウンド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_FIRST_BATTLEGROUND_OF_THE_DAY, "その日最初のバトルグラウンドは、報酬に加えて大きなXPボーナスがもらえます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIBUTE, "トライビュート", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TALES_OF_TRIBUTE_MATCH, "テイルズ・オブ・トリビュート戦", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHALLENGES_HAVE_RESET_SINCE_THE_LAST_READ, "%sエンデバーが前回の読み取り以降にリセットされました", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHALLENGES_OF_DONE, "%sエンデバー %d / %d 完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TODAY_S_REWARD_FOR_A_FROM, "グループ検索からの%sの今日の報酬。%s\n完了 = 獲得済み (再び獲得できるまでの時間付き)。準備完了 = 獲得待ち。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READY_2, "準備完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_3, "未読み取り: このキャラクターで一度ログインしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_NAME, "%sのデイリー報酬を受け取れます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_WITH_XP_BONUS, "%sのデイリー報酬を受け取れます (大きなXPボーナス付き)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_REWARD_EARNED_THE_NEXT_ONE, "%sのデイリー報酬を獲得済み。次は %s 後に準備できます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIALS, "試練", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIALS_TRIAL_QUESTS_THIS_CHARACTER_HANDED, "試練: このキャラクターが過去7日間に報告した試練クエスト。\nこのバージョンを使い始めた日から数えます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_TRIAL_QUEST_HANDED_IN_DURING, "過去7日間に報告した試練クエストはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIAL_QUESTS_HANDED_IN_LAST_7, "報告した試練クエスト (過去7日間)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD_AND_XP_BONUS, "%s のデイリー報酬とXPボーナス", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD, "%s のデイリー報酬", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIAL_QUESTS_LAST_7_DAYS, "試練クエスト (過去7日間)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTER_2, "キャラ名", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOUR_CHARACTERS_CLICK_ONE_FOR_EVERYTHING, "あなたのキャラクター。クリックで保存内容をすべて表示。右クリックでメニュー。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME_2, "%s\nレベル%s %s %s\nゲームから読み取り: %s (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_FOR_DETAILS_RIGHT_CLICK_FOR, "\n\nクリックで詳細。右クリックでメニュー。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_CLASS, "キャラクターのクラス。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RACE, "種族", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_RACE, "キャラクターの種族。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE, "同盟", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_ALLIANCE, "キャラクターの同盟。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_3, "レベル", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTER_LEVEL_50_IS_THE_TOP, "キャラクターレベル。最高は50で、その先はアカウント全体で共有するチャンピオンポイントです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACH_POINTS, "実績pt", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_EARNED_ON_THIS_CHARACTER, "このキャラクターで獲得した実績ポイント。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_N, "実績ポイント: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOURS_2, "時間", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOURS_PLAYED_PLAYED, "プレイ時間 (/played)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOURS_PLAYED_ON_THIS_CHARACTER, "このキャラクターのプレイ時間。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UPDATED_2, "更新日", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UPDATED_THE_LAST_DAY_THIS_CHARACTER, "更新日: このキャラクターをゲームから最後に読み取った日。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READ_FROM_THE_GAME_AGO, "ゲームから読み取り: %s。\n/fct unread で古くなったキャラクターを一覧表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_3, "実績ポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PURE_CLASS_ALL_THREE_LINES_ARE_ITS_OWN, "純粋な %s: 3つのラインがすべて自クラスのものなので、クラスマスタリーがあります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_2, "そのクラス", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUBCLASSING_1_LINE_FROM_ANOTHER_CLASS, "サブクラス: 1 ラインが他のクラスから来ているため、クラスマスタリーはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUBCLASSING_N_LINES_FROM_ANOTHER_CLASS, "サブクラス: %d ラインが他のクラスから来ているため、クラスマスタリーはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_IN_TRAINING, "育成中", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_LINE_N, "クラスライン %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_CLASS_SKILL_LINE_THIS_CHARACTER_IS_USING, "このキャラクターが使用中のクラススキルラインとそのランク (最高ランクは %s)。\nサブクラスでは、3つのうち最大2つを他のクラスから使えます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_CLASS_LINE_HERE, "ここにクラスラインはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BUILD, "構成", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BUILD_PURE_WHEN_ALL_THREE_CLASS, "構成: 使用中の3つのクラスラインがすべて自クラスなら「純粋」、1つか2つが他のクラスなら「サブクラス」。\n純粋なクラス構成にはクラスマスタリーがあり、サブクラスにするとなくなります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PURE_2, "純粋", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUBCLASS, "サブクラス", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAXED, "最大", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAXED_HOW_MANY_OF_THE_THREE_AT_RANK, "最大: 使用中の3つのクラスラインのうち、ランク %s に達しているものの数。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OTHER_CLASS_LINES, "他のクラスライン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OTHER_CLASS_LINES_THIS_CHARACTER_HAS, "このキャラクターが持つ他のクラスライン: 育成中のラインと、以前育成して今は使っていないライン。\nセルにカーソルを合わせると全一覧を表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_OTHER_CLASS_LINES_TRAINED, "育成済みの他のクラスラインはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_IN_USE, "未使用", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_LINES, "クラスライン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_4, "%s (レベル%d)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COMPANIONS, "コンパニオン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COMPANIONS_THIS_CHARACTER_CAN_SUMMON_EACH, "このキャラクターが呼び出せるコンパニオン。\nコンパニオンを使うには、キャラクターごとにそのコンパニオンの最初のクエストを終える必要があります。\nセルにカーソルを合わせると名前とレベルを表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_COMPANIONS_UNLOCKED, "解放済みのコンパニオンなし", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNLOCKED_LIST, "解放済み: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_N, "レベル %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_2, "%s %s / %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNLOCKED_2, "解放済み", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RAPPORT_LIST, "関係: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_COMPANION_S_LEVEL_SHOWS_HERE, "コンパニオンのレベルは、このバージョンで一度連れ出すとここに表示されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HEAD, "頭", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHOULDERS, "肩", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHEST, "胴", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HANDS, "手", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WAIST, "腰", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEGS, "脚", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FEET, "足", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NECKLACE, "ネックレス", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RING, "指輪", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAIN_HAND, "メインハンド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OFF_HAND, "オフハンド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BACK_BAR, "バックバー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BACK_BAR_OFF_HAND, "バックバーのオフハンド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEARING_2, "装備中", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEARING_THE_SETS_THIS_CHARACTER_HAD, "装備中: このキャラクターが最後に読み取られたときに着けていたセットと、それぞれの部位数。\nセルにカーソルを合わせると全スロットを表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_SETS, "セットなし", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_EQUIPPED, "何も装備していません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KNOWN_VALUE_OF_TOTAL, "%s: %s / %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RECIPES, "レシピ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RECIPES_PROVISIONING_RECIPES_FOOD_AND_DRINK, "レシピ: このキャラクターが習得している調理レシピ (食べ物と飲み物)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROVISIONING_RECIPES_KNOWN, "習得済みの調理レシピ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURNISHING, "家具", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURNISHING_FURNISHING_PLANS_THIS_CHARACTER_KNOWS, "家具: このキャラクターが習得している家具の設計図 (設計図、型紙、図案など)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURNISHING_PLANS_KNOWN, "習得済みの家具の設計図", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURNISHING_PLANS, "家具の設計図", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOTIFS, "モチーフ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOTIFS_CRAFTING_STYLES_THIS_CHARACTER_KNOWS, "モチーフ: このキャラクターが完全に習得している生産スタイル。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOTIF_STYLES_KNOWN_IN_FULL, "完全に習得したモチーフスタイル", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_GAME_S_OWN_COUNT_IT, "\nゲーム自体の集計です。生産系アドオンとは1つか2つずれることがあります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOTIF_STYLES, "モチーフスタイル", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIBING, "書記", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIBING_GRIMOIRES_AND_SCRIPTS_THIS_CHARACTER, "書記: このキャラクターが習得したグリモアとスクリプト。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIBING_LEARNED_OF_GRIMOIRES_SCRIPTS, "書記習得: %d / %d (グリモア + スクリプト)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GRIMOIRES_SCRIPTS, "\nグリモア %d / %d\nスクリプト %d / %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GRIMOIRES, "グリモア", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIPTS, "スクリプト", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_HEADER_YOUR_OWN_PICK, "%s: 自分で選ぶ項目。セルをクリックで選択。\n%s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLE_YOUR_OWN_PICK_CHANGE_IT, "ロール: 自分で選ぶ項目。「ロールと装備」タブで変更します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_ROLE_S_YOU_PLAY_THIS, "このキャラクターでプレイするロール。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_DPS_GEAR_YOU_HAVE_FARMED, "このキャラクター用に集めたDPS装備。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_TANK_OR_HEALER_GEAR_YOU, "このキャラクター用に集めたタンクまたはヒーラー装備。\nDPS/ヒーラーの場合: DPS装備 = DPSロール、こちら = ヒーラーロール。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_RACE_CHANGE_YOU_PLAN_BLANK, "予定している種族変更 (空欄 = なし)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTE_3, "メモ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTE_ANYTHING_YOU_WANT_TO_REMEMBER, "メモ: このキャラクターについて覚えておきたいこと。セルをクリックで書き込みます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_NOTE_YET, "メモはまだありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_EDIT, "\n\nクリックで編集。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOUR_PICKS, "自分の選択", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GOLD, "ゴールド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GOLD_CARRIED, "所持ゴールド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_PTS, "スキルpt", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACH_PTS, "実績", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS, "特性数", 1)
-SafeAddString(FURYSCHARACTERTRACKER_D, "%s %d日", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CHANGE_OVER_THE_LAST_DAYS, "%s: 過去 %d 日間の変化。\n追跡期間がそれより短いキャラクターは、最初の日からの変化を表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_WITH_YET_A, "まだ比較できるものがありません。\nこのバージョンから、このキャラクターをプレイした日ごとに1行保存されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SINCE_NOW, "%s: %s (%s 以降)\n現在: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRACKED_SINCE, "追跡開始日", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRACKED_SINCE_THE_FIRST_DAY_THIS, "追跡開始日: このキャラクターの進捗が最初に保存された日。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRACKING_STARTS_THE_NEXT_TIME_YOU, "次にこのキャラクターでログインしたときに追跡が始まります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_DAY_SAVED_ONE_FOR_EVERY_DAY, "1日分を保存済み (このキャラクターをプレイした日ごとに1つ)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAYS, "%s (%d 日間)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROGRESS_OVER_TIME, "進捗の推移", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAIT_N, "特性 %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ITEM_N, "アイテム %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_4, "\n未読み取り: このキャラクターでログインしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_TRAITS, "%s: 特性 %d / %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED, "すべての特性を研究済み。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCHING_OF_SLOTS, "\n研究中 %d / %d 枠", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DURATION_LEFT, "残り %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE_LOG_IN_TO_UPDATE, "完了 (ログインで更新)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MISSING, "\n未習得", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_TRAITS_2, "特性 %d / %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_BUSY_N, "%s: 使用中の枠 %d/%d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN, "%s: 使用中の枠 %d/%d、次の完了まで %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_BUSY_IDLE, "%s: 使用中の枠 %d/%d。空き: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN_IDLE, "%s: 使用中の枠 %d/%d、次の完了まで %s。空き: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_HAS_EVERY_TRAIT_RESEARCHED, "全キャラクターがすべての特性を研究済みです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS_RESEARCHED_SMITHING_CLOTHING_WOODWORKING, "研究済みの特性 (鍛冶、仕立て、木工、宝飾)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TRAITS_RESEARCHED_OUT_OF_N, "研究: 研究済みの特性数 (全 %s)。\n鍛冶、縫製、木工、宝飾の36アイテムそれぞれに9つの特性があります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT_TRAITS_RESEARCHED_IN_THIS_CRAFT, "%s: この生産で研究済みの特性。\nセルにカーソルを合わせると、研究中のものと未習得の特性をすべて表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL, "すべて", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED_2, "\nすべての特性を研究済み。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_2, "枠数", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_RESEARCH_SLOTS_IN_USE_OUT, "枠数: 使用中の研究枠 (このキャラクターの枠数のうち)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_SLOTS_BUSY_RIGHT_NOW_ACROSS, "今使用中の研究枠 (まだ研究する特性が残っている生産のみ)。\n紫 = すべての枠が稼働中。プレイ中でないキャラクターもリアルタイムでカウントダウンします。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FREE_SLOTS, "空き枠", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FREE_SLOTS_RESEARCH_SLOTS_WITH_NOTHING, "空き枠: 何も入っていない研究枠、または研究が完了した枠。\n琥珀色 = 対応待ちの枠があります。ダッシュ = すべての枠が稼働中、または研究するものが残っていません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_FREE_RESEARCH_SLOT, "空いている研究枠はありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FREE_RESEARCH_SLOTS, "空いている研究枠", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_DONE, "次の完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_DONE_TIME_UNTIL_THIS_CHARACTER, "次の完了: このキャラクターの次の研究が完了するまでの時間。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_RESEARCH_FINISHES_IN_TIME, "次の研究完了まで %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_RESEARCHING_2, "研究中のものはありません", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FINISHED_SINCE_THIS_CHARACTER_WAS_LAST, "\n前回の読み取り以降に %d 件完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DETAILS_NOT_READ_YET_LOG, "研究の詳細は未読み取り: このキャラクターで一度ログインしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_TRAITS_COMPLETE, "%s: 特性 %d / %d  ·  完了済み", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_TRAITS_RESEARCH_SLOTS, "%s: 特性 %d / %d  ·  研究枠 %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE_2, "完了済み", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCHING, "    研究中 %s: %s  ·  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_2, "騎乗", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY_CAPACITY, "速度 + スタミナ + 積載量", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_SPEED_STAMINA_CARRY_CAPACITY_OUT_OF_N, "騎乗: 速度 + スタミナ + 積載量 (最大 %s、各60)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON, "騎乗訓練", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_TIME_UNTIL_THIS_CHARACTER, "騎乗訓練: このキャラクターが厩舎で次の訓練を受けられるまでの時間。\n準備完了 = 今受けられます。最大 = 学ぶものはもうありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_MAXED_N_OF_N, "騎乗が最大 (%s / %s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_RIDING_LESSON_IS_READY_VISIT, "騎乗訓練の準備ができました: 厩舎の主人を訪ねてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_RIDING_LESSON_AT_TIME, "次の騎乗訓練: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AT_TIME, "時刻: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AND_MORE_2, "  ほか %d 件", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS, "スカイシャード", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_COLLECTED_OUT_OF_EVERY_SKYSHARD, "集めたスカイシャード (ゲーム内の全スカイシャードのうち)。スカイシャード3つでスキルポイント1つ。\nセルにカーソルを合わせると、まだ残っているゾーンを表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_SKYSHARD_COLLECTED, "すべてのスカイシャードを収集済み。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_1_SKILL_POINT, "スカイシャード: %d / %d\n残り %d (1 ポイント分)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_N_SKILL_POINTS, "スカイシャード: %d / %d\n残り %d (%d ポイント分)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_SKILL_POINT_WAITING_TO_BE_SPENT, "未使用のスキルポイントが 1 あります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ZONES_WITH_SKYSHARDS_LEFT, "\nスカイシャードが残っているゾーン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHARD_PTS_LEFT, "残りシャードpt", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_THIS_CHARACTER_CAN_STILL, "このキャラクターがスカイシャードからまだ獲得できるスキルポイント。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN_FROM, "スカイシャードからまだ獲得できるスキルポイント。ゾーンは「スカイシャード」列に一覧表示されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS, "パブリックダンジョン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS_WHERE_THIS_CHARACTER_HAS, "このキャラクターがグループイベントを終えたパブリックダンジョン。グループイベント1つでスキルポイント1つ。\nセルにカーソルを合わせると、まだのものを表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_PUBLIC_DUNGEON_GROUP_EVENT_DONE, "パブリックダンジョンのグループイベントをすべて完了。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_1_SKILL_POINT, "パブリックダンジョンのグループイベント完了: %d / %d\nここであと 1 スキルポイント獲得できます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_N_SKILL_POINTS, "パブリックダンジョンのグループイベント完了: %d / %d\nここであと %d スキルポイント獲得できます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_STILL_TO_DO, "\n未完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AVA_RANK, "AvAランク", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OUT_OF_N, "同盟戦争ランク (最大 %s)。ランクごとにスキルポイントが1つもらえます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_1_SKILL_POINT_TO_EARN, "同盟戦争ランク %d / %d\nここであと 1 スキルポイント獲得できます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_N_SKILL_POINTS_TO_EARN, "同盟戦争ランク %d / %d\nここであと %d スキルポイント獲得できます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN, "まだ獲得できるスキルポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK, "同盟戦争ランク", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_LEFT_IN_ZONES, "スカイシャードが残っている場所: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GROUP_EVENTS_LEFT_LIST, "残りのグループイベント: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_ASSAULT_SUPPORT_RANKS_WITH, "同盟戦争: 突撃 (支援も一緒にランクアップ)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ANTIQUITIES_EXCAVATION_SCRYING_RANKS_WITH_IT, "古遺物: 発掘 (占いも一緒にランクアップ)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_GAME_HIDES_THIS_LINE_WHEN, "\n治療するとゲームはこのラインを隠します。ここではこれまでの最高ランクを表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINE_RANK_THE_TOP_RANK, "%s\nスキルラインのランク。最高ランクは %d です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOW_MANY_OF_THE_SKILL_LINES, "%s: %d 本の%sスキルラインのうち、最高ランクに達している数。\nセルにカーソルを合わせると各ラインを表示。または「%s」タブを開いてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTER_ALL_7_LINES_MAXED, "グランドマスタークラフター: 7つのラインがすべて最大で、全特性を研究済み", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_THE_MOST_A_CHARACTER_CAN, "獲得スキルポイント: 使用済みと未割り当ての合計。\n1キャラクターが獲得できる最大値: %s。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_OF_NOT_ASSIGNED, "獲得スキルポイント: %d / %d\n未割り当て: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNASSIGNED, "未割当", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNASSIGNED_SKILL_POINTS_THIS_CHARACTER_HAS, "未割当: このキャラクターが獲得してまだ使っていないスキルポイント。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_SKILL_POINT_IS_SPENT, "スキルポイントはすべて使用済みです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_ASSIGNED, "未割り当て", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFTING_LINES_AT_50, "50に達した生産ライン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_MAXED, "%s (%d / %d 最大)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_NOT_READ_YET_LOG_IN, "銀行: 未読み取り。このアカウントのいずれかのキャラクターでログインしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_GOLD_TEL_VAR_AP_VOUCHERS, "銀行: %s ゴールド  ·  %s テルバー  ·  %s AP  ·  %s 証書  ·  空き %d/%d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_IN_THE_BANK, "銀行の中身", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_GOLD_N, "  ゴールド  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_TEL_VAR_N, "  テルバー  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_ALLIANCE_POINTS_N, "  同盟ポイント  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_WRIT_VOUCHERS_N, "  依頼証書  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_SPACE, "  銀行の空き  %d / %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHARED_BY_THE_WHOLE_ACCOUNT, "\nアカウント全体で共有", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_CURRENCIES, "  ·  アカウント: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VALUE_BY_THIS_CHARACTER_THE_BOTTOM_ROW, "%s (このキャラクター)。一番下の行は合計です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CP_TREE_N, "CP %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHAMPION_POINTS_SPENT_IN_THIS_TREE, "このツリーで使ったチャンピオンポイント (このキャラクターがこのツリーに使えるポイントのうち)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET, "未読み取り", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SPENT_NOT_SPENT_VIOLET_EVERY_POINT, "%s: 使用済み %d、未使用 %d\n紫 = このツリーのポイントをすべて使用済み", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TEL_VAR_2, "テルバー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TEL_VAR_STONES_CARRIED, "所持テルバーストーン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AP, "AP", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_POINTS_HELD, "所持同盟ポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VOUCHERS, "証書", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRIT_VOUCHERS_HELD, "所持依頼証書", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BAG, "バッグ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BAG_BACKPACK_SLOTS_USED_OUT_OF, "バッグ: 使用中のバッグ枠 (このキャラクターの枠数のうち)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BACKPACK_USED_FREE, "バッグ: 使用 %d、空き %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_POINTS_2, "同盟ポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRIT_VOUCHERS_2, "依頼証書", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_WEEKLY_TRIAL_A_TRIAL_OR, "週間試練 (試練、週によってはグループアリーナ)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_WEEKLY_ARENA_CHALLENGE, "週間アリーナチャレンジ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ARCHIVE_SOLO, "書庫ソロ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_SOLO, "果てしなき保管庫 (ソロ)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ARCHIVE_DUO, "書庫デュオ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_DUO, "果てしなき保管庫 (デュオ)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BATTLEGROUNDS, "バトルグラウンド (週間)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BATTLEGROUND_LEADERBOARD, "バトルグラウンドのリーダーボード", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCORE_NO_PLACE, "%s  順位なし", 1)
-SafeAddString(FURYSCHARACTERTRACKER_STARTED, "開始", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_YET_LOG, "このキャラクター: 未読み取り。一度ログインしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_SINCE_THE, "このキャラクター: 新しい週が始まってから未読み取り。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_COMPLETED_IT_THIS_WEEK, "このキャラクター: 今週クリア済み。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_STARTED_IT_THIS_WEEK_NOT, "このキャラクター: 今週開始、未クリア。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_RUN_THIS_WEEK, "このキャラクター: 今週は未プレイ。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ACCOUNT_NO_SCORE_THIS_WEEK, "このアカウント: 今週のスコアなし。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_PLACE, "このアカウント: 最高スコア %s、順位 %s。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_NO_PLACE, "このアカウント: 最高スコア %s、リーダーボードの順位なし。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_LEADERBOARD_REWARDS_GO_TO_THE, "リーダーボードの報酬は上位 %d アカウントに与えられるため、もっと良いプレイが必要です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_INSIDE_THE_TOP_WHERE_THE_LEADERBOARD, "リーダーボードの報酬がもらえる上位 %d 以内です。他の人のプレイで順位は変わることがあります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_WEEK_ENDS_IN_TIME, "今週の終了まで %s。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_LEADERBOARD_KEEPS_ONE_ENTRY_PER, "リーダーボードにはアカウントごとに1件 (最高スコア) が載ります。一番下の行に表示されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_WEEK_EACH_ROW_WHETHER_THAT, "%s (今週)。\n各行: そのキャラクターがプレイしたか (完了または開始)。\n一番下の行: このアカウントの最高スコアと順位。リーダーボードにはアカウントごとに1件が載り、報酬は上位 %d に与えられます。\n琥珀色 = 上位 %d の圏外、または順位なしのスコア: もっと良いプレイが必要です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_READ_FOR_THIS_WEEK_YET, "今週の分はまだ何も読み取っていません: このアカウントのキャラクターでログインしてください", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUMMARY_THE_WEEK_ENDS_IN_TIME, "週の終了まで %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BOTTOM_ROW_THIS_ACCOUNT_S_BEST, "一番下の行 = このアカウントの最高スコアと順位", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEEDS_A_BETTER_RUN_FOR_THE_REWARDS, "報酬にはより良い記録が必要: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CYRODIIL, "シロディール", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CYRODIIL_THE_REWARD_TIER_THIS_CHARACTER, "シロディール: このキャラクターがホームキャンペーンで獲得した報酬段階。\n報酬はキャンペーン終了時にメールで届きます。キャンペーンの期間は7日か30日: セルにカーソルを合わせると、どちらかと終了時期を表示。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TIER_N, "段階 %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_HOME_CAMPAIGN_OR_NOT_READ, "ホームキャンペーンなし、または未読み取り: このキャラクターで一度ログインしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CAMPAIGN_HAS_ENDED_SINCE_THIS, "このキャラクターの前回の読み取り以降に、キャンペーンが終了しました。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOME_CAMPAIGN_NAME, "ホームキャンペーン: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_REWARD_TIER_EARNED_N, "獲得した報酬段階: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_REWARD_TIER_EARNED_YET, "報酬段階はまだ獲得していません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_TIER_OF_ALLIANCE_POINTS, "次の段階: %s / %s 同盟ポイント", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CAMPAIGN_ENDS_IN_TIME, "キャンペーン終了まで %s。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CYRODIIL_CAMPAIGN, "シロディール: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_WEEK, "今週", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DELIVER, "納品", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT_WRIT_TODAY_NOT_TAKEN_STARTED_DELIVER, "%s の今日の依頼: - 未受注、開始、納品 (報告できる状態)、完了。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT_WRIT_NOT_TAKEN_TODAY, "%s の依頼: 今日は未受注", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRIT_2, "%s の依頼: %s (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_STARTED_2, "受注済み", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READY_TO_DELIVER, "納品可能", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE_TODAY, "今日完了", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME, "\n依頼は毎日 %s (現地時間) にリセットされます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE_CRAFTING_WRITS_TURNED_IN_SINCE, "完了: 今日のリセット以降に納品した生産依頼 (7件中)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFTING_WRITS_TURNED_IN_SINCE_TODAY, "今日のリセット以降に納品した生産依頼", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT_WRIT, "%s の依頼", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WINDOWS_MOVED_BACK_TO_THE_MIDDLE, "ウィンドウを画面中央に戻しました。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURNED_ON_ABOUT, "オンの場合: %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_OF_ITS_OWN_A_COLUMN, "独自の読み取りなし: 列は元のタブがオンの間だけ表示されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_SKILL_LINES_IN_USE_SUBCLASSING, "使用中のクラススキルライン、サブクラス。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_ONE_READER_SERVES_WEAPONS, "スキルライン。武器、防具、ギルドとAvA、ワールド、生産、スキルポイントは1つの読み取りを共有し、どれか1つがオンなら動作します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_GUILDS, "スキルライン (武器、ギルドとAvA、ワールド、生産、スキルポイントと共有)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_ARMOR, "スキルライン (武器、防具、ワールド、生産、スキルポイントと共有)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_AND_SCRIBING, "スキルライン (共有) と書記。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_THE_RESEARCH_COLUMN, "スキルライン (共有)。「研究」列には「研究」タブがオンである必要があります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS_RESEARCH_SLOTS_AND_TIMERS_THE, "特性、研究枠、タイマー。研究の通知にも必要です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_WRITS_THE_RIDING_LESSON_AND, "デイリーの依頼、騎乗訓練、その日最初のランダムダンジョン、バトルグラウンド、テイルズ・オブ・トリビュート戦。空いた研究枠には「研究」タブがオンである必要があります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_LEADERBOARDS_AND_THE_CYRODIIL_REWARD, "週間リーダーボードとシロディールの報酬段階。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING_2, "レシピ、家具の設計図、モチーフ、書記、騎乗、コンパニオン、セットアイテム、スタイル。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_PUBLIC_DUNGEONS_ALLIANCE_WAR_RANK, "スカイシャード、パブリックダンジョン、同盟戦争ランク、スキルポイント (スキルラインは共有)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GOLD_CURRENCIES_WRIT_VOUCHERS_BAG_SPACE, "ゴールド、通貨、依頼証書、バッグの空き、チャンピオンポイント。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GAINS_OVER_7_AND_30_DAYS, "7日間と30日間の増加分 (読み取りが続いている部分のみ)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_SETS_EACH_CHARACTER_IS_WEARING, "各キャラクターが装備中のセット。自分の選択とメモは常に残ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TABS_TO_TRACK, "追跡するタブ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_THE_TABS_YOU_USE_A, "使うタブを選んでください。オフにしたタブはボードから消え、そのタブだけが読み取る内容は読み取られなくなります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EACH_TAB_READS_ITS_OWN_PART_OF_YOUR, "各タブはキャラクター情報のうち担当する部分を読み取ります。オフにしたタブはすぐにボードから消えます。リロード後はその部分の読み取りを停止し、ゲームイベントもタイマーも使いません。以前に読み取った内容は残るので、タブをオンに戻すと続きから再開します。最初はすべてのタブがオンです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURN_ALL_ON, "すべてオン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_TAB_ON_THE_BOARD_AND, "すべてのタブをボードに表示し、すべてを読み取ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURN_ALL_OFF, "すべてオフ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_TAB_OFF_SO_YOU_CAN, "すべてのタブをオフにし、使いたいものだけをオンにできます。\nすべてオフでも、ボードには「概要」が残ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READS_TURNED_OFF_THE_TAB_LEAVES_THE_BOARD, "読み取り: %s\nオフ: タブはボードから消え、リロード後はそのタブだけが読み取る内容は読み取られません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_TO_TRACK, "追跡するキャラクター", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_THE_CHARACTERS_ON_THE_BOARD, "ボードに載せるキャラクターを、このPCの全アカウントから選びます。オフにしたキャラクターは、ログインしても読み取られません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_THAT_PLAYS, "このPCでプレイする全アカウントの全キャラクターを、アカウントごとに表示します。オフにしたキャラクターはボードから消え、ログインしてもアドオンは何も読み取りません (今そのキャラクターでプレイ中なら次のリロードから)。以前に読み取った内容は残ります。ボードで右クリック > 外す でもキャラクターをオフにできます。最初は全キャラクターがオンです。\n他のアカウントのリストは、そのアカウントが最後のログアウト時に保存したものです。そのアカウントについての選択は、ここでログアウトかリロードしたときに保存され、そのアカウントがログインしたときに反映されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_ON, "全アカウントの全キャラクターをボードに表示し、ログイン時に読み取ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_OFF, "全アカウントの全キャラクターをオフにし、使いたいものだけをオンにできます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_THIS_ACCOUNT, "%s  (このアカウント)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_ARE_ON_THIS_CHARACTER_NOW, "\n今このキャラクターでプレイ中です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_6, "レベル%d %s。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURNED_OFF_NOT_ON_THE_BOARD, "\nオフ: ボードに表示されず、ログインしても読み取られません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RELOAD_NOW, "今すぐリロードしますか？", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BOARD_ALREADY_SHOWS_ONLY_THE, "ボードにはすでに選んだタブとキャラクターだけが表示されています。\n\nリロードすると、オフにしたものの読み取りをやめ、オンにしたものの読み取りを始めます。次のログインまでそのままにしても構いません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RELOAD_NOW_2, "今すぐリロード", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_ONE_BOARD_FCT_OPENS_IT, "全キャラクターを1つのボードに。/fct で開きます。初めてですか？「ここから開始」が最初の設定を1ステップずつ案内します。新しくインストールした時点では、以下はすべてオフです。機能ごとに欄が分かれており、欄をクリックすると開きます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_SHORT_GUIDE_THROUGH_THE_FIRST, "最初の設定の短いガイド: 通知、ログイン時の動作、Windowsツール。\n(/fct start でも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD, "ボードを開く", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT, "キャラクターボードを開きます。\n(/fct や割り当てたキーでも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALERTS_WHILE_YOU_PLAY, "プレイ中の通知", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHAT_LINES_WHEN_RESEARCH_FINISHES_OR, "研究の完了や騎乗訓練の準備ができたときのチャット行と、ログイン時のまとめ。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE, "研究と騎乗の行 (プレイ中とログイン時)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BOARD, "ボード", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENING_THE_BOARD_AT_LOGIN_AND, "ログイン時にボードを開く設定と、ウィンドウの位置。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESET_WINDOW_POSITIONS, "ウィンドウ位置をリセット", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVES_EVERY_WINDOW_OF_THE_ADDON, "アドオンのすべてのウィンドウを画面中央に戻します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KEY_BINDINGS_FOR_THE_BOARD_THE, "ボード、自慢カード、研究タイマーのキー割り当て: 操作 > Fury's Addons > Fury's Character Tracker。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WINDOWS_TOOLS, "Windowsツール", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT, "オフラインビューアーとExcelへのエクスポート (別途無料ダウンロード)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXCEL_EXPORT_RUN, "オフラインビューアーとExcelエクスポートはゲームの外で動くため、ESOUIの規則によりアドオンのダウンロードには含まれません。別の無料zipになっています: 任意のフォルダー (例: Documents\\Elder Scrolls Online) に解凍してください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GET_THE_WINDOWS_TOOLS, "Windowsツールを入手", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB, "ブラウザでGitHubのダウンロードページを開きます。開く前にゲームが確認します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_WINDOWS, "Excelにエクスポート (Windows)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEEDS_THE_WINDOWS_TOOLS_THE_EASY_WAY, "Windowsツール (上のボタン) が必要です。簡単な方法: オフラインビューアーを開いて、そこで「Save for Excel」をクリック。設定もリロードも不要です。もう1つの方法: Windowsツールのフォルダーにある Turn On Auto Export.cmd を一度ダブルクリックします (ここの設定ではなく、そこにあるファイルです)。小さな補助プログラムが起動し、以後はここかボードの「Excelにエクスポート」で、UIのリロードから数秒後に ESO Characters.csv が Documents\\Elder Scrolls Online に保存されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_NOW, "今すぐExcelにエクスポート", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_WINDOWS, "Windowsツール用にボードを保存し、UIをリロードします。先に確認するので、キャンセルもできます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OFFLINE_VIEWER_WINDOWS, "オフラインビューアー (Windows)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_OFFLINE_VIEWER_CMD_SHOWS_EVERYTHING_SAVED, "Windowsツールの Open Offline Viewer.cmd は、このPCの全アカウントと全メガサーバーの保存内容を、ゲームを起動せずにブラウザで表示します。独自の「ここから開始」ページと「Save for Excel」ボタンがあります。ゲームはログアウト時か /reloadui で保存します。新しいデータを見るには、もう一度実行してください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COMMAND_CENTER_TILES, "Command Center のタイル", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE, "Command Center にあるこのアドオンのタイル。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2, "Command Center のバーにあるこのアドオンのタイルは、キャラクターで対応待ちのものを表示します。それぞれのオン/オフは、Command Center の設定 (/fury settings) の「タイル」にある Fury's Character Tracker の欄で切り替えます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SELECT_ALL, "すべて選択", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SELECTS_ALL_THE_TEXT_THEN_PRESS, "テキストをすべて選択します。その後Ctrl+Cでコピーしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVE_NOTE, "メモを保存", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVES_THE_NOTE_AND_CLOSES_THIS, "メモを保存してこのウィンドウを閉じます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLEAR_NOTE, "メモを消去", 1)
-SafeAddString(FURYSCHARACTERTRACKER_REMOVES_THIS_CHARACTER_S_NOTE, "このキャラクターのメモを削除します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN_2, "Ctrl+Cでコピーして、貼り付けてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTE_FOR_NAME, "%s のメモ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ANYTHING_YOU_WANT_TO_REMEMBER_ABOUT, "このキャラクターについて覚えておきたいこと (%d 文字まで)。「ロールと装備」タブと、名前にカーソルを合わせたときに表示されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT, "クラフト", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ITEM_2, "アイテム", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TIME_LEFT, "残り時間", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FINISHES, "完了時刻", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2, "クリックでこの列で並べ替え。もう一度クリックで逆順、3回目で対応が必要な順に戻ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TYPE_PART_OF_A_CHARACTER_CRAFT, "キャラクター、生産、アイテム、特性の一部を入力すると、該当する行だけを表示します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AMBER_NEEDS_YOU_DONE_OR_IDLE, "|cFFC857琥珀色|r 対応待ち (完了または空き)  ·  白 研究中  ·  30秒ごとに更新  ·  /fct timers", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_FITS_THE_SEARCH, "検索に一致するものはありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_GUIDE_TAKES_ABOUT_TWO_MINUTES, "このガイドは約2分です。いつでも「戻る」「次へ」「スキップ」できます。ここのスイッチはすべて本物で、Character Tracker の設定にも同じものがあります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HALFWAY_THERE_EVERYTHING_FROM_HERE_ON, "半分まで来ました。ここから先はおまけです: ボードはもう使えます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THAT_S_THE_WHOLE_TOUR_EVERYTHING, "ツアーはこれで終わりです。ここで見たものはすべて Character Tracker の設定にもあり、機能ごとに欄が分かれています。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER, "Fury's Character Tracker へようこそ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ADDON_PUTS_EVERY_CHARACTER_YOU, "このアドオンは、持っているすべてのキャラクターを1つの大きなボードに並べます。誰に依頼が残っているか、誰の研究が終わったか、誰がお金持ちかなどが、1人ずつログインしなくてもわかります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HERE_IS_THE_WHOLE_IDEA_IN, "使い方は3ステップです:", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_LOG_IN_ON_EACH_OF, "1. 各キャラクターで一度ログインします。数秒で十分です。アドオンが自動で読み取ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_TYPE_FCT_IN_CHAT_AND, "2. チャットに /fct と入力してEnterを押します。ボードが開きます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_LOOK_AT_THE_BOARD_ANY, "3. キャラクターの様子を知りたいときは、いつでもボードを見てください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THAT_S_IT_YOU_NEVER_HAVE, "これだけです。何かを入力する必要はありません。プレイ中、アドオンがボードを最新に保ちます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOW_TO_OPEN_THE_BOARD, "ボードの開き方", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THERE_ARE_THREE_WAYS_TO_OPEN, "ボードを開く方法は3つあります。好きなものを選んでください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND, "1. チャットに /fct と入力してEnterを押す。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_SET_A_KEY_PRESS_ESC, "2. キーを設定する: Escを押し、「操作」をクリックしてから Fury's Addons をクリック。Fury's Character Tracker の下で、ボードの横の空欄をクリックして使いたいキーを押します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_CLICK_THE_BUTTON_BELOW_TRY, "3. 下のボタンをクリックする。今試してみてください。ボードがこのガイドの横に開きます。隅のXで閉じるとここに戻ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO, "このガイドの横にキャラクターボードを開きます。\n(/fct でも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOW_TO_READ_THE_BOARD, "ボードの読み方", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EACH_ROW_IS_ONE_CHARACTER_EACH, "1行が1キャラクターです。上部のタブは「生産」や「所持金」のようにそれぞれ別の内容です。色の意味は次のとおりです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_A_VIOLET_TILE_MEANS_IT, "1. 紫のタイルは最大という意味です。そこでやることはもうありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_A_BAR_BEHIND_A_NUMBER, "2. 数字の後ろのバーは進み具合を表します。バーが長いほど完了に近いです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_A_DIM_DASH_MEANS_NOT, "3. 薄いダッシュは未着手という意味です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N4_BLUE_MEANS_SOMETHING_YOU_PICKED, "4. 青はロールのように自分で選んだものです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N5_AMBER_MEANS_SOMETHING_IS_WAITING, "5. 琥珀色は、完了した研究のように対応を待っているものです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_STUCK_ON_WHAT_SOMETHING_MEANS_REST, "意味がわからないときは？ マウスをその上に置いてください。小さな説明が表示されます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_A_COLUMN_TITLE_TO_SORT, "列タイトルをクリックで並べ替え。キャラクター名をクリックで保存内容をすべて表示。行を右クリックでその他の操作。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DIM_ROWS_AT_THE_BOTTOM_ARE, "下部の薄い行は、アドオンがまだ読み取っていないキャラクターです。一度ログインすると明るくなります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHAT_EACH_TAB_SHOWS, "各タブの内容", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_DON_T_NEED_TO_LEARN, "今日すべてを覚える必要はありません。どこを見ればいいかわかるよう、各タブを1行で紹介します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OVERVIEW_THE_QUICK_LOOK_HOW_MANY, "概要: ひと目で確認。各キャラクターが最大にしたスキルラインの数。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_AND_THE_CLASS, "クラス: レベル、種族、各キャラクターが使うクラススキルライン。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING_2, "武器、防具、ギルドとAvA、ワールド、生産: 各スキルラインの進み具合。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_CRAFTING_TRAITS_KNOWN_AND_HOW, "研究: 習得済みの生産の特性と、研究完了までの時間。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL_2, "デイリー: 依頼や騎乗訓練など、各キャラクターが今日まだできること。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_WHO_RAN_THIS_WEEK_S, "週間: 今週の試練とアリーナを誰がプレイしたか、そしてあなたのスコア。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_MOTIFS_COMPANIONS_AND_TIME, "コレクション: レシピ、モチーフ、コンパニオン、プレイ時間。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_SKILL_POINTS, "スキルポイント: まだ獲得していないスキルポイントが隠れている場所。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WALLET_CP_GOLD_OTHER_MONEY_BAG, "所持金とCP: ゴールド、他の通貨、バッグの空き、チャンピオンポイント。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_NOTES_ON, "ロールと装備: 各キャラクターについての自分のメモと、装備中のセット。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_ADDON_CAN_TELL_YOU_IN, "いずれかのキャラクターで何かの準備ができたら、アドオンがチャットで知らせます。このPCの他のアカウントのキャラクターも対象です。スイッチをクリックでオン、もう一度クリックでオフ。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHAT_LINES_PICK_NONE_IF_YOU, "チャット行: ボードだけで確認してチャットには何も出したくない場合は「なし」を選んでください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHEN_YOU_LOG_IN, "ログイン時", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TWO_THINGS_THE_ADDON_CAN_DO, "ログインするたびにアドオンができることが2つあります。どちらも任意です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT, "不在の間に完了したものをすべてチャット1行で。たくさんのキャラクターをプレイする人に便利です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF, "ログインするたびにボードが自動で開きます。好きな人もいれば、邪魔に感じる人もいます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FUN_EXTRAS_TO_TRY, "試してほしいおまけ機能", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNDER_THE_BOARD_ARE_A_FEW, "ボードの下にいくつかボタンがあります。おすすめはこちら。ボタンをクリックして今試してみてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS, "研究タイマー: 全キャラクターの進行中の研究を、早く終わる順に。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS, "研究タイマーを表示", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO, "研究タイマーのウィンドウを開きます。\n(/fct timers や割り当てたキーでも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON, "自慢カード: 最高記録を1画面に、スクリーンショット用。友達に見せましょう。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD, "自慢カードを表示", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT, "自慢カードを開きます。\n(/fct brag や割り当てたキーでも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COPY_FOR_DISCORD_UNDER_THE_BOARD, "Discord用にコピー (ボードの下): 表示中のタブをテキストに。選択済みの状態で開きます。Ctrl+Cを押して、どこにでも貼り付けてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_THE_BUTTON_AT_THE, "他のアカウント: ボード右上のボタンで、表示するアカウントとサーバーを選びます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_WHAT_TO_TRACK_OPTIONAL, "追跡する対象を選ぶ (任意)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DON_T_WANT_EVERY_TAB_OR, "すべてのタブやキャラクターは要りませんか？ 一部をオフにできます。オフにしたタブやキャラクターは一切読み取らないので、アドオンの処理もさらに減ります。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_OPEN_CHARACTER_TRACKER_SETTINGS_BUTTON, "1. Character Tracker の設定を開く (最後のステップのボタン、または /fct settings)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_CLICK_THE_TABS_TO_TRACK, "2. 「追跡するタブ」欄をクリック。使わないタブのチェックを外します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_CLICK_THE_CHARACTERS_TO_TRACK, "3. 「追跡するキャラクター」欄をクリック。ボードに載せたくないキャラクターのチェックを外します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERYTHING_STARTS_ON_SO_YOU_ONLY, "最初はすべてオンなので、減らしたいときだけ必要です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WINDOWS_TOOLS_OPTIONAL, "Windowsツール (任意)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WANT_TO_SEE_YOUR_BOARD_WITH, "ゲームを閉じたままボードを見たり、Excelに取り込んだりしたいですか？ そのためのWindowsツールです。ゲームの外で動くため、別の無料ダウンロードになっています。ボードを使うだけなら不要です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_DOWNLOAD_THE_ZIP_AND_UNZIP, "1. zipをダウンロードして、任意のフォルダー (例: Documents\\Elder Scrolls Online) に解凍します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_DOUBLE_CLICK_OPEN_OFFLINE_VIEWER, "2. Open Offline Viewer.cmd をダブルクリック。Webブラウザでボードが開きます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_IN_THE_VIEWER_CLICK_SAVE, "3. ビューアーで「Save for Excel」をクリックすると、Excelで開けるファイルを作成します。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_TURNED_NO_EXTRAS_ON_AND, "おまけ機能はどれもオンにしていませんが、それで大丈夫です: ボードはなくても動きます。やはり通知が欲しい場合は「戻る」をクリックしてください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_TURNED_ON_OF_NOTHING_HERE, "%d / %d をオンにしました: %s。ここではリロードは不要です。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_RE_ALL_SET, "準備完了です", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_LOG_IN_ON_EACH_OF, "次は: 各キャラクターで一度ログインしてから、/fct と入力して全員を確認してください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_SETTINGS, "設定を開く", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_CHARACTER_TRACKER_SETTINGS_WHERE_EVERY, "Character Tracker の設定を開きます。機能ごとに欄があり、詳細をすべて確認できます。\n(/fct settings でも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ONE_PAGE_ON_READING_THE_BOARD, "ボードの読み方を1ページで: 色、各タブの用途など。\n(/fct guide でも開けます)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WANT_THIS_GUIDE_AGAIN_LATER_CLICK, "後でこのガイドをもう一度見たいときは、ボードのタイトルバーの「ここから開始」をクリックするか、/fct start と入力してください。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURY_S_CHARACTER_TRACKER_START_HERE, "Fury's Character Tracker: ここから開始", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_YOU, "%s  (あなた)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NONE, "(なし)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DETAILS_FOR_NAME, "%s の詳細", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EDIT_THE_NOTE, "メモを編集", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITE_A_NOTE, "メモを書く", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COPY_NAME_FOR_DISCORD, "%s をDiscord用にコピー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVE_UP, "上に移動", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVE_DOWN, "下に移動", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVE_TO_THE_TOP, "一番上に移動", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVE_TO_THE_BOTTOM, "一番下に移動", 1)
-SafeAddString(FURYSCHARACTERTRACKER_REMOVE_NAME_FROM_THE_BOARD, "%s をボードから外す", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURNED_OFF_IT_LEFT_THE_BOARD, "%s をオフにしました: ボードから外れ、ログインしても読み取られません。Character Tracker の設定 > 追跡するキャラクター でオンに戻せます。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_2, "アカウント: ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_DAYS_SAVED_ONE_FOR_EVERY_DAY, "%d日分を保存済み (このキャラクターをプレイした日ごとに1つ)。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TANK, "タンク", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_HEALER, "ヒーラー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_DPS, "DPS", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TANK_DPS, "タンク/DPS", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TANK_HEALER, "タンク/ヒーラー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_DPS_HEALER, "DPS/ヒーラー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TANK_HEALER_DPS, "タンク/ヒーラー/DPS", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TRIAL_SET, "試練セット", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_CRAFTED_SET, "クラフトセット", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_OVERLAND_SET, "フィールドセット", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_MIXED, "混合", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_NONE, "なし", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_ALTMER, "アルトマー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_ARGONIAN, "アルゴニアン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_BOSMER, "ボズマー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_BRETON, "ブレトン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_DARK_ELF, "ダークエルフ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_IMPERIAL, "インペリアル", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_KHAJIIT, "カジート", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_NORD, "ノルド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_ORC, "オーク", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_REDGUARD, "レッドガード", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_TWO_HANDED, "両手武器", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_ONE_HAND_AND_SHIELD, "片手武器と盾", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_DUAL_WIELD, "二刀流", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_BOW, "弓", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_DESTRUCTION_STAFF, "破壊の杖", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_RESTORATION_STAFF, "回復の杖", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_LIGHT_ARMOR, "軽装鎧", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_MEDIUM_ARMOR, "中装鎧", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_HEAVY_ARMOR, "重装鎧", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_DARK_BROTHERHOOD, "闇の一党", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_FIGHTERS_GUILD, "戦士ギルド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_MAGES_GUILD, "魔術師ギルド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_PSIJIC_ORDER, "サイジック会", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_THIEVES_GUILD, "盗賊ギルド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_UNDAUNTED, "アンドーンテッド", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_ASSAULT, "突撃", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_EXCAVATION, "発掘", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_SOUL_MAGIC, "魂の魔術", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_LEGERDEMAIN, "レジャーデメイン", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_VAMPIRE, "吸血鬼", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_WEREWOLF, "人狼", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_BLACKSMITHING, "鍛冶", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_CLOTHING, "仕立て", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_WOODWORKING, "木工細工", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_JEWELRY_CRAFTING, "宝飾細工", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_ALCHEMY, "錬金術", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_ENCHANTING, "付呪術", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_PROVISIONING, "調理", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KIND_DAILY, "デイリー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KIND_WEEKLY, "ウィークリー", 1)
-
+local strings = {
+SI_BINDING_NAME_FURYCT_WINDOW = "ボードを開く/閉じる",
+SI_BINDING_NAME_FURYCT_BRAG = "自慢カードを開く/閉じる",
+SI_BINDING_NAME_FURYCT_TIMERS = "研究タイマーを開く/閉じる",
+FURYSCHARACTERTRACKER_LEVEL = "レベル%s %s %s  ·  %s",
+FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT = "このアカウントのキャラクター",
+FURYSCHARACTERTRACKER_MAXED_ON = "最大到達",
+FURYSCHARACTERTRACKER_CHARACTER = "キャラクター",
+FURYSCHARACTERTRACKER_ACCOUNT_AS_SAVED_AT_ITS_LAST_LOGOUT = "%s (最後のログアウト時の保存データ)",
+FURYSCHARACTERTRACKER_AS_SAVED = "%s (保存: %s)",
+FURYSCHARACTERTRACKER_LOG_IN_ON_THAT_ACCOUNT_TO = "更新するにはそのアカウントでログインしてください",
+FURYSCHARACTERTRACKER_NOTHING_READ_YET_THIS_CHARACTER_IS = "まだ何も読み取っていません。このキャラクターはログインの数秒後に読み取られます。",
+FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION = "旧バージョンで最後に読み取られたもの %d: 新しい列を埋めるには、それぞれ一度ログインしてください",
+FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS = "未読み取り %d (薄い行)",
+FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS_LOG_IN = "未読み取り %d (薄い行): それぞれ一度ログインしてください",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_THIS_ACCOUNT_IS = "このアカウントの全キャラクターがここにあります",
+FURYSCHARACTERTRACKER_FCT_UNREAD_LISTS_THE_OUT_OF = "/fct unread で古いものを一覧表示",
+FURYSCHARACTERTRACKER_WRITS_RESET_AT_YOUR_TIME = "  ·  依頼のリセット: %s (現地時間)",
+FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_YET_ONE_LINE = "  ·  まだ比較できるものがありません: キャラクターをプレイした日ごとに1行保存され、増えた分は翌日からここに表示されます",
+FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME = "%s  ·  レベル%s %s %s  ·  %s  ·  ゲームから読み取り: %s (%s)",
+FURYSCHARACTERTRACKER_PROGRESS = "進捗",
+FURYSCHARACTERTRACKER_CLICK_TO_TURN_IT = "[ %s ]  %s: %s  クリックで%sにします。",
+FURYSCHARACTERTRACKER_ON = "ON",
+FURYSCHARACTERTRACKER_OFF = "オフ",
+FURYSCHARACTERTRACKER_ON_2 = "オン",
+FURYSCHARACTERTRACKER_N4_ALERTS = "4. 通知",
+FURYSCHARACTERTRACKER_ADDON_ABOUT_CLICK_FOR_ITS_ESOUI_PAGE = "%s: %s  クリックでESOUIのページを開きます (開く前にゲームが確認します)。",
+FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS = "ボードの使い方",
+FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_FROM_THE = "このページは「ここから開始」の最後のステップか /fct guide で再び開けます",
+FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_WITH_THE = "このページはボードの「ここから開始」ボタンで再び開けます",
+FURYSCHARACTERTRACKER_NOTHING_TO_SHOW_EVERY_CHARACTER_HERE = "表示するものがありません: ここの全キャラクターがすべての特性を習得済みか、まだ1人も読み取られていません (それぞれ一度ログインしてください)。",
+FURYSCHARACTERTRACKER_RESEARCHING_1_SLOT_FREE = "研究中 %d  ·  空き 1 枠",
+FURYSCHARACTERTRACKER_RESEARCHING_N_SLOTS_FREE = "研究中 %d  ·  空き %d 枠",
+FURYSCHARACTERTRACKER_N1_SLOT_FREE = "空き 1 枠",
+FURYSCHARACTERTRACKER_NAME_1_SLOT_CRAFTS = "%s: 1 枠 (%s)",
+FURYSCHARACTERTRACKER_AS_SAVED_AT_THAT_ACCOUNT_S = "  ·  そのアカウントの最後のログアウト時の保存内容",
+FURYSCHARACTERTRACKER_DONE = "完了",
+FURYSCHARACTERTRACKER_SLOT_FREE_START_MORE = "空き枠あり: 研究を追加できます",
+FURYSCHARACTERTRACKER_IDLE = "空き",
+FURYSCHARACTERTRACKER_NOTHING_RESEARCHING = "研究なし",
+FURYSCHARACTERTRACKER_YEARS_NONSTOP = "休まず続けて%.1f年分",
+FURYSCHARACTERTRACKER_DAYS_NONSTOP = "休まず続けて%s日分",
+FURYSCHARACTERTRACKER_HOURS_PLAYED = "プレイ時間",
+FURYSCHARACTERTRACKER_CHAMPION_POINTS = "チャンピオンポイント",
+FURYSCHARACTERTRACKER_OF_N_ACCOUNT_WIDE = "上限 %s (アカウント共通)",
+FURYSCHARACTERTRACKER_OF_N_TRACKED = "追跡中の全 %s 本中",
+FURYSCHARACTERTRACKER_OF_N_STICKER_BOOK = "全 %s (セットコレクション)",
+FURYSCHARACTERTRACKER_OF_N = "全 %s",
+FURYSCHARACTERTRACKER_LOG_IN_TO_READ = "ログインで読み取り",
+FURYSCHARACTERTRACKER_MOST_ACHIEVEMENT_POINTS = "最多の実績ポイント",
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED = "獲得スキルポイント",
+FURYSCHARACTERTRACKER_ACROSS_1_CHARACTER = "1 キャラクターの合計",
+FURYSCHARACTERTRACKER_ACROSS_N_CHARACTERS = "%d キャラクターの合計",
+FURYSCHARACTERTRACKER_SKILL_LINES_MAXED = "最大のスキルライン",
+FURYSCHARACTERTRACKER_TRAITS_RESEARCHED = "研究済みの特性",
+FURYSCHARACTERTRACKER_KNOW_EVERY_TRAIT = "全特性を習得: %d",
+FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTERS = "グランドマスタークラフター",
+FURYSCHARACTERTRACKER_N7_CRAFTS_AT_50_EVERY_TRAIT = "7つの生産が50 + 全特性",
+FURYSCHARACTERTRACKER_VAMPIRE_WEREWOLF = "吸血鬼 + ウェアウルフ",
+FURYSCHARACTERTRACKER_BOTH_LINES_MAXED = "両方のラインが最大",
+FURYSCHARACTERTRACKER_SCRIBING_COMPLETE = "書記完了",
+FURYSCHARACTERTRACKER_EVERY_GRIMOIRE_AND_SCRIPT = "すべてのグリモアとスクリプト",
+FURYSCHARACTERTRACKER_ALL_COMPANIONS = "全コンパニオン",
+FURYSCHARACTERTRACKER_EVERY_ONE_UNLOCKED = "すべて解放済み",
+FURYSCHARACTERTRACKER_RIDING_MAXED = "騎乗が最大",
+FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY = "速度、スタミナ、積載量",
+FURYSCHARACTERTRACKER_MOST_RECIPES_KNOWN = "最多の習得レシピ",
+FURYSCHARACTERTRACKER_MOST_FURNISHING_PLANS = "最多の家具の設計図",
+FURYSCHARACTERTRACKER_MOST_MOTIF_STYLES = "最多のモチーフスタイル",
+FURYSCHARACTERTRACKER_SET_ITEMS_COLLECTED = "収集したセットアイテム",
+FURYSCHARACTERTRACKER_OUTFIT_STYLES = "スタイル",
+FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ = "%d / %d キャラクター読み取り済み",
+FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ_FCT_UNREAD = "%d / %d キャラクター読み取り済み (/fct unread)",
+FURYSCHARACTERTRACKER_OF_CLASSES = "%s  ·  クラス %d / %d  ·  %s",
+FURYSCHARACTERTRACKER_EVERY_CLASS_EVERY_ROLE = "全クラス。全ロール。",
+FURYSCHARACTERTRACKER_CLASSES_ROLES = "クラスとロール",
+FURYSCHARACTERTRACKER_CHARACTERS_PRESS_CTRL_C_TO_COPY = "%s 文字。Ctrl+Cでコピーして、Discordに貼り付けてください。",
+FURYSCHARACTERTRACKER_CHARACTERS_MORE_THAN_THE_ONE_DISCORD = "%s 文字: Nitroなしで1つのDiscordメッセージに入る %s 文字を超えています。2回に分けて貼り付けるか、列の少ないタブをコピーしてください。",
+FURYSCHARACTERTRACKER_LEVEL_2 = "**%s**  ·  レベル%s %s %s  ·  %s",
+FURYSCHARACTERTRACKER_ROLE_PICK = "ロール: %s",
+FURYSCHARACTERTRACKER_SKILL_POINTS = "スキルポイント %s / %s",
+FURYSCHARACTERTRACKER_N_ACHIEVEMENT_POINTS = "%s 実績ポイント",
+FURYSCHARACTERTRACKER_N_HOURS = "%s 時間",
+FURYSCHARACTERTRACKER_LINES_MAXED_LIST = "最大ランクのライン: %s",
+FURYSCHARACTERTRACKER_RESEARCH_RIDING_COMPANIONS = "研究 %s / %s  ·  騎乗 %s / %s  ·  コンパニオン %s",
+FURYSCHARACTERTRACKER_WEARING_SETS = "装備中: %s",
+FURYSCHARACTERTRACKER_NOTE_TEXT = "メモ: %s",
+FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN = "Ctrl+Cでコピーして、Discordに貼り付けてください。",
+FURYSCHARACTERTRACKER_ROLE_2 = "ロール",
+FURYSCHARACTERTRACKER_DPS_GEAR = "DPS装備",
+FURYSCHARACTERTRACKER_TANK_HEALER_GEAR = "タンク/ヒーラー装備",
+FURYSCHARACTERTRACKER_PLANNED_RACE = "予定の種族",
+FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION_2 = "旧バージョンで最後に読み取られたもの %d: 新しい列は「-」になります (それぞれ一度ログインしてください): %s",
+FURYSCHARACTERTRACKER_ALL_1_CHARACTER_ON_THIS_ACCOUNT_WERE_READ = "このアカウントの 1 キャラクターは、過去 %d 日以内に読み取り済みです。やることはありません。",
+FURYSCHARACTERTRACKER_ALL_N_CHARACTERS_ON_THIS_ACCOUNT_WERE_READ = "このアカウントの全 %d キャラクターは、過去 %d 日以内に読み取り済みです。やることはありません。",
+FURYSCHARACTERTRACKER_NEVER_READ_LOG_IN_ON_EACH = "一度も読み取られていないもの %d (それぞれ数秒ログインしてください): %s",
+FURYSCHARACTERTRACKER_NOT_READ_IN_DAYS_OLDEST_FIRST = "未読み取り %d (%d 日間、古い順): %s",
+FURYSCHARACTERTRACKER_D_H = "%d日 %d時間",
+FURYSCHARACTERTRACKER_H_M = "%d時間 %d分",
+FURYSCHARACTERTRACKER_M = "%d分",
+FURYSCHARACTERTRACKER_NEVER = "記録なし",
+FURYSCHARACTERTRACKER_TODAY = "今日",
+FURYSCHARACTERTRACKER_YESTERDAY = "昨日",
+FURYSCHARACTERTRACKER_N_DAYS_AGO = "%s 日前",
+FURYSCHARACTERTRACKER_WEAPONS = "武器",
+FURYSCHARACTERTRACKER_N2H = "両手",
+FURYSCHARACTERTRACKER_N1H_S = "片手盾",
+FURYSCHARACTERTRACKER_DW = "二刀",
+FURYSCHARACTERTRACKER_BOW = "弓",
+FURYSCHARACTERTRACKER_DESTRO = "破壊杖",
+FURYSCHARACTERTRACKER_RESTO = "回復杖",
+FURYSCHARACTERTRACKER_MEDIUM = "中装",
+FURYSCHARACTERTRACKER_GUILDS_AVA = "ギルドとAvA",
+FURYSCHARACTERTRACKER_GUILDS = "ギルド",
+FURYSCHARACTERTRACKER_DARK_BRO = "闇一党",
+FURYSCHARACTERTRACKER_FIGHTERS = "戦士",
+FURYSCHARACTERTRACKER_MAGES = "魔術師",
+FURYSCHARACTERTRACKER_PSIJIC = "サイジック",
+FURYSCHARACTERTRACKER_THIEVES = "盗賊",
+FURYSCHARACTERTRACKER_UNDAUNTED = "アンドーンテッド",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR = "同盟戦争",
+FURYSCHARACTERTRACKER_WORLD = "ワールド",
+FURYSCHARACTERTRACKER_ANTIQUITIES = "古遺物",
+FURYSCHARACTERTRACKER_SOUL_MAGIC = "魂の魔術",
+FURYSCHARACTERTRACKER_LEGERDEMAIN = "レジャーデメイン",
+FURYSCHARACTERTRACKER_WEREWOLF = "人狼",
+FURYSCHARACTERTRACKER_CRAFTING = "生産",
+FURYSCHARACTERTRACKER_SMITH = "鍛造",
+FURYSCHARACTERTRACKER_CLOTH = "仕立",
+FURYSCHARACTERTRACKER_WOOD = "木工",
+FURYSCHARACTERTRACKER_JEWELRY = "宝飾",
+FURYSCHARACTERTRACKER_ALCHEMY = "錬金術",
+FURYSCHARACTERTRACKER_ENCHANT = "付呪",
+FURYSCHARACTERTRACKER_PROVIS = "料理",
+FURYSCHARACTERTRACKER_BLACKSMITHING = "鍛冶",
+FURYSCHARACTERTRACKER_CLOTHING = "仕立て",
+FURYSCHARACTERTRACKER_ENCHANTING = "付呪術",
+FURYSCHARACTERTRACKER_PROVISIONING = "調理",
+FURYSCHARACTERTRACKER_WOODWORKING = "木工細工",
+FURYSCHARACTERTRACKER_JEWELRY_CRAFTING = "宝飾細工",
+FURYSCHARACTERTRACKER_VIOLET_MAXED_BAR_HOW_FAR_ALONG = "|cA08CFF紫|r 最大  ·  バー = 進み具合  ·  |c8A86B0-|r なし  ·  |c5CC2FF青|r 自分の選択  ·  |cFFC857琥珀色|r 対応待ち  ·  名前をクリックで詳細  ·  右クリックでメニュー",
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON = "まだ読み取っていません。このキャラクターで一度ログインすると行が埋まります。",
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_2 = "まだ読み取っていません。このキャラクターで一度ログインすると (数秒で十分です)、アドオンがすべてを読み取ります。\n右クリックでボードから外せます。",
+FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN = "クリックでこの列で並べ替え。もう一度クリックで逆順、3回目で自分の並び順に戻ります。",
+FURYSCHARACTERTRACKER_TYPE_PART_OF_A_NAME_OR = "名前の一部や、このタブの列に表示されている内容を入力すると、該当するキャラクターだけを表示します。",
+FURYSCHARACTERTRACKER_THE_ACCOUNT_AND_MEGASERVER_ON_THE = "ボードに表示するアカウントとメガサーバー。このPCでプレイするアカウントは、アドオンをオンにして一度ログインするとここに表示されます。\n他のアカウントは、最後のログアウト時に保存した内容を表示します。",
+FURYSCHARACTERTRACKER_SETTINGS_ALSO_SETTINGS_ADDONS_FURY_S = "設定\n(設定 > アドオン > Fury's Character Tracker、または /fct settings でも開けます)",
+FURYSCHARACTERTRACKER_NEW_HERE_A_SHORT_GUIDE_THROUGH = "初めてですか？ 最初の設定の短いガイド: キャラクターをボードに載せる方法、通知、ログイン時の動作。\n(/fct start でも開けます)",
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS = "研究タイマー",
+FURYSCHARACTERTRACKER_EVERY_RESEARCH_SLOT_ON_THIS_ACCOUNT = "このアカウントのすべての研究枠: 研究中のもの、残り時間、空いている枠。\n(/fct timers でも開けます)",
+FURYSCHARACTERTRACKER_BRAG_CARD = "自慢カード",
+FURYSCHARACTERTRACKER_YOUR_ROSTER_S_BEST_NUMBERS_ON = "全キャラクターの最高記録を1枚のカードに。Discordで共有するスクリーンショットにちょうどいいサイズです。\n(/fct brag でも開けます)",
+FURYSCHARACTERTRACKER_THE_TAB_YOU_ARE_LOOKING_AT = "表示中のタブをテキストにして、Discordに貼り付けられるようにします。\n選択済みの状態で開くので、Ctrl+Cを押して貼り付けてください。",
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL = "Excelにエクスポート",
+FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_FREE = "無料のWindowsツール用にボードを保存し、ツールがExcelファイルを書き出します。UIをリロードします (先に確認します)。\nリロード不要の方法: Windowsツールのオフラインビューアーにある「Save for Excel」ボタン。",
+FURYSCHARACTERTRACKER_READ_THIS_CHARACTER = "このキャラを読み取る",
+FURYSCHARACTERTRACKER_READS_THE_CHARACTER_YOU_ARE_ON = "今プレイ中のキャラクターを読み取ります。ログイン時と進捗があったときにも自動で行われます。",
+FURYSCHARACTERTRACKER_THIS_SAVES_THE_BOARD_AND_RELOADS_THE_UI = "ボードを保存してUIをリロードします (/reloadui と同じく数秒かかります)。\n\nファイル自体は無料のWindowsツールが書き出します。/fct tools で入手してから、オフラインビューアーを開いて「Save for Excel」をクリックする (リロードは一切不要) か、Windowsツールのフォルダーにある Turn On Auto Export.cmd を一度ダブルクリックしてください (ゲーム内の設定ではなく、そこにあるファイルです)。するとリロード後に ESO Characters.csv が Documents\\Elder Scrolls Online に作成されます。\n\n今すぐリロードしますか？",
+FURYSCHARACTERTRACKER_SAVED_1_CHARACTER_FOR_EXPORT = "1 キャラクターをエクスポート用に保存しました。Windowsツールのフォルダーから Turn On Auto Export.cmd を実行済みなら、数秒で ESO Characters.csv が Documents\\Elder Scrolls Online に作成されます。まだなら、オフラインビューアーを開いて「Save for Excel」をクリックしてください。",
+FURYSCHARACTERTRACKER_SAVED_N_CHARACTERS_FOR_EXPORT = "%d キャラクターをエクスポート用に保存しました。Windowsツールのフォルダーから Turn On Auto Export.cmd を実行済みなら、数秒で ESO Characters.csv が Documents\\Elder Scrolls Online に作成されます。まだなら、オフラインビューアーを開いて「Save for Excel」をクリックしてください。",
+FURYSCHARACTERTRACKER_FCT_OPEN_THE_BOARD_ALSO_ON = "/fct  ボードを開く (キーでも可: 操作 > キー割り当て > Fury's Character Tracker)",
+FURYSCHARACTERTRACKER_FCT_START_THE_START_HERE_GUIDE = "/fct start  「ここから開始」ガイド: 最初の設定を1ステップずつ",
+FURYSCHARACTERTRACKER_FCT_GUIDE_HOW_THE_BOARD_WORKS = "/fct guide  ボードの使い方を1ページで",
+FURYSCHARACTERTRACKER_FCT_OVERVIEW_CLASS_WEAPONS_ARMOR_GUILDS = "/fct overview, class, weapons, armor, guilds, world, crafting, traits, daily, weekly, collections, points, wallet, progress, sets  タブを開く",
+FURYSCHARACTERTRACKER_FCT_BRAG_THE_BRAG_CARD_YOUR = "/fct brag  自慢カード: 最高記録を1画面に、スクリーンショット用",
+FURYSCHARACTERTRACKER_FCT_TIMERS_RESEARCH_TIMERS_WINDOW_WHAT = "/fct timers  研究タイマーウィンドウ: 各キャラクターの研究内容と残り時間",
+FURYSCHARACTERTRACKER_FCT_RESEARCH_RESEARCH_SLOTS_AND_TIMERS = "/fct research  研究枠とタイマーをチャットに表示",
+FURYSCHARACTERTRACKER_FCT_SETTINGS_OPEN_THE_SETTINGS_PAGE = "/fct settings  設定ページを開く (ボードの歯車でも可)",
+FURYSCHARACTERTRACKER_FCT_ALERTS_ON_OFF_CHAT_LINE = "/fct alerts on | off  いずれかのキャラクターで研究か騎乗訓練の準備ができたらチャットに表示",
+FURYSCHARACTERTRACKER_FCT_UNREAD_CHARACTERS_NEVER_READ_OR = "/fct unread  一度も読み取っていない、または7日間読み取っていないキャラクター (30日なら /fct unread 30)",
+FURYSCHARACTERTRACKER_FCT_SCAN_READ_THIS_CHARACTER_AGAIN = "/fct scan  このキャラクターを今すぐ読み取り直す",
+FURYSCHARACTERTRACKER_FCT_EXPORT_EXPORT_TO_EXCEL_ASKS = "/fct export  Excelにエクスポート (先に確認してからUIをリロード、ファイルはWindowsツールが書き出します)",
+FURYSCHARACTERTRACKER_FCT_TOOLS_GET_THE_WINDOWS_TOOLS = "/fct tools  GitHubからWindowsツール (オフラインビューアー、Excelエクスポート) を入手",
+FURYSCHARACTERTRACKER_N1_GET_YOUR_CHARACTERS_ON_THE = "1. キャラクターをボードに載せる",
+FURYSCHARACTERTRACKER_LOG_IN_ON_EACH_CHARACTER_ONCE = "各キャラクターで一度ログインしてください。数秒で十分です: ログイン直後にアドオンが読み取ります。",
+FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE = "まだ読み取っていないキャラクターは、ボード下部の薄い行です。/fct unread でチャットに一覧表示します。",
+FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE_2 = "まだ読み取っていないキャラクターは、ボード下部の薄い行です。",
+FURYSCHARACTERTRACKER_AFTER_THAT_A_CHARACTER_UPDATES_BY = "その後は、プレイするたびにキャラクターが自動で更新されます。クリックは不要です。",
+FURYSCHARACTERTRACKER_THE_GAME_SAVES_WHEN_YOU_LOG = "ゲームはログアウト時かUIのリロード時に保存します。その後オフラインビューアーを開き直すと、新しい内容が表示されます。",
+FURYSCHARACTERTRACKER_N2_READ_THE_BOARD = "2. ボードの見方",
+FURYSCHARACTERTRACKER_VIOLET_TILE_MAXED_A_BAR_BEHIND = "紫のタイル = 最大。   数字の後ろのバー = 進み具合。   薄いダッシュ = 未着手。   青 = 自分で選んだもの。   琥珀色 = 対応待ち。",
+FURYSCHARACTERTRACKER_HOVER_ANY_CELL_OR_ANY_COLUMN = "セルや列タイトルにカーソルを合わせると意味が表示されます。列タイトルをクリックで並べ替え。",
+FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED = "キャラクターをクリックで保存内容をすべて表示。行を右クリックでメニュー: 詳細、上下に移動、メモ、コピー、削除。",
+FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED_2 = "キャラクターをクリックで保存内容をすべて表示。行を右クリックでDiscord用にコピー。選択、メモ、行の並び順はゲーム内で変更します。",
+FURYSCHARACTERTRACKER_THE_BOTTOM_ROW_COUNTS_HOW_MANY = "一番下の行は、各列が最大のキャラクターの数です。",
+FURYSCHARACTERTRACKER_N3_THE_TABS = "3. タブ",
+FURYSCHARACTERTRACKER_OVERVIEW_HOW_MANY_SKILL_LINES_OF = "概要: 種類ごとに最大のスキルラインの数、スキルポイント、研究、騎乗。",
+FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_ALLIANCE_THE_THREE = "クラス: レベル、種族、同盟、各キャラクターが使う3つのクラススキルライン、育成済みの他のクラスライン。",
+FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING = "武器、防具、ギルドとAvA、ワールド、生産: すべてのスキルラインのランク。",
+FURYSCHARACTERTRACKER_RESEARCH_TRAITS_KNOWN_IN_EACH_CRAFT = "研究: 生産ごとの習得済み特性、使用中の研究枠、次の研究完了までの時間。",
+FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL = "デイリー: 各キャラクターが今日まだできること。生産依頼、騎乗訓練、空いた研究枠、その日最初のランダムダンジョン、バトルグラウンド、トライビュート戦 (報酬と大きなXPボーナス)。",
+FURYSCHARACTERTRACKER_WEEKLY_THE_WEEKLY_LEADERBOARDS_THE_WEEKLY = "週間: 週間リーダーボード (列タイトルに名前のある週間試練と週間アリーナ、果てしなき保管庫、バトルグラウンド)。各行は誰が何をプレイしたか、一番下の行はアカウントの最高スコアと順位です。琥珀色 = 報酬がもらえる上位500位の圏外。",
+FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_FURNISHING_PLANS_MOTIFS_SCRI = "コレクション: レシピ、家具の設計図、モチーフ、書記、コンパニオン、プレイ時間。",
+FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_POINTS_STILL = "スキルポイント: まだ獲得できるポイントの場所: スカイシャード、パブリックダンジョンのグループイベント、同盟戦争ランク。",
+FURYSCHARACTERTRACKER_WALLET_CP_GOLD_AND_OTHER_CURRENCIES = "所持金とCP: ゴールドと他の通貨、バッグの空き、チャンピオンポイント。銀行は上の行にあります。",
+FURYSCHARACTERTRACKER_PROGRESS_WHAT_EACH_CHARACTER_GAINED_IN = "進捗: 各キャラクターが過去7日間と30日間で増やしたもの。",
+FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_ROLE_GEAR = "ロールと装備: 自分で選んだロール、装備、種族、メモ、各キャラクターが装備中のセット。",
+FURYSCHARACTERTRACKER_N4_ALERTS_EVERYTHING_STARTS_TURNED_OFF = "4. 通知: 最初はすべてオフです。行をクリックで切り替えます。",
+FURYSCHARACTERTRACKER_N5_MORE = "5. その他",
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR = "研究タイマー、自慢カード、Discord用にコピー: ボードの下のボタン。上部の歯車が設定です。",
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR_2 = "研究タイマー、自慢カード、Discord用にコピー、Save for Excel: ボードの下のボタン。",
+FURYSCHARACTERTRACKER_KEYS_FOR_THE_BOARD_AND_ITS = "ボードとそのウィンドウのキー: 操作 > キー割り当て > Fury's Character Tracker。",
+FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_ON_THIS_PC_THE = "このPCの他のアカウント: ボード右上のボタンで切り替えます。",
+FURYSCHARACTERTRACKER_OFFLINE_VIEWER_AND_EXCEL_EXPORT_THE = "オフラインビューアーとExcelエクスポート: 無料のWindowsツール。ここをクリックで入手できます (ゲームが先に確認します)。",
+FURYSCHARACTERTRACKER_ALERTS_ARE_SWITCHED_IN_GAME_THE = "通知の切り替えはゲーム内で行います: ゲーム内の「ここから開始」ページ、または 設定 > アドオン > Fury's Character Tracker。",
+FURYSCHARACTERTRACKER_RESEARCH_FINISHED = "研究完了",
+FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_RESEARCH_FINISHES = "いずれかのキャラクターで研究が完了したらチャットに1行表示。",
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY = "騎乗訓練の準備完了",
+FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_A_CHARACTER = "キャラクターが次の訓練を受けられるようになったらチャットに1行表示。",
+FURYSCHARACTERTRACKER_SUMMARY_AT_LOGIN = "ログイン時のまとめ",
+FURYSCHARACTERTRACKER_ONE_CHAT_LINE_NAMING_WHAT_FINISHED = "不在の間に完了したものをチャットに1行で表示。",
+FURYSCHARACTERTRACKER_OPEN_THE_BOARD_AT_LOGIN = "ログイン時にボードを開く",
+FURYSCHARACTERTRACKER_THE_BOARD_IS_ON_SCREEN_EVERY = "ログインするたびにボードが画面に表示されます。",
+FURYSCHARACTERTRACKER_OVERVIEW = "概要",
+FURYSCHARACTERTRACKER_EVERYTHING_AT_A_GLANCE_HOW_MANY = "すべてを一目で: グループごとに最大のラインの数。",
+FURYSCHARACTERTRACKER_WHO_EACH_CHARACTER_IS_LEVEL_RACE = "各キャラクターの基本情報: レベル、種族と同盟、使用中の3つのクラススキルライン、純クラスかサブクラスか、育成済みの他のクラスライン。",
+FURYSCHARACTERTRACKER_THE_RANK_OF_EVERY_WEAPON_SKILL = "すべての武器スキルラインのランク。最高ランクは50です。",
+FURYSCHARACTERTRACKER_THE_RANK_OF_THE_THREE_ARMOR = "3つの防具スキルラインのランク。最高ランクは50です。",
+FURYSCHARACTERTRACKER_GUILD_AND_ALLIANCE_WAR_SKILL_LINES = "ギルドと同盟戦争のスキルライン。最高ランクはそれぞれ異なります: 列タイトルにカーソルを合わせてください。",
+FURYSCHARACTERTRACKER_WORLD_SKILL_LINES_SUCH_AS_LEGERDEMAIN = "レジャーデメイン、魂の魔術、吸血鬼などのワールドスキルラインと、書記。",
+FURYSCHARACTERTRACKER_THE_RANK_OF_THE_SEVEN_CRAFTING = "7つの生産スキルラインのランクと、研究済みの特性。",
+FURYSCHARACTERTRACKER_RESEARCH = "研究",
+FURYSCHARACTERTRACKER_TRAITS_KNOWN_AND_MISSING_PER_CRAFT = "生産ごとの習得済みと未習得の特性、研究枠とタイマー。生産にカーソルを合わせると詳細を表示。\n研究タイマー (下のボタン、または /fct timers) はすべての研究を残り時間付きで一覧表示します。",
+FURYSCHARACTERTRACKER_DAILY = "デイリー",
+FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_CAN_STILL_DO = "各キャラクターが今日まだできること: 今日のリセット以降の生産依頼、騎乗訓練、空いた研究枠、その日最初のランダムダンジョン、バトルグラウンド、テイルズ・オブ・トリビュート戦 (報酬と大きなXPボーナス)。",
+FURYSCHARACTERTRACKER_WEEKLY = "週間",
+FURYSCHARACTERTRACKER_THE_WEEKLY_LEADERBOARDS_WHICH_CHARACTERS_RAN = "週間リーダーボード: どのキャラクターが週間試練、週間アリーナ、果てしなき保管庫をプレイしたか。一番下の行には、バトルグラウンドを含め、それぞれのこのアカウントの最高スコアと順位。さらにキャラクターごとのシロディールの報酬段階。\n琥珀色 = 報酬がもらえる上位500位の圏外のスコア: もっと良いプレイが必要です。",
+FURYSCHARACTERTRACKER_COLLECTIONS = "コレクション",
+FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING = "レシピ、家具の設計図、モチーフ、書記、騎乗、コンパニオン、プレイ時間。",
+FURYSCHARACTERTRACKER_WHERE_THE_SKILL_POINTS_STILL_TO = "まだ獲得できるスキルポイントの場所: スカイシャード、パブリックダンジョンのグループイベント、同盟戦争ランク。",
+FURYSCHARACTERTRACKER_WALLET_CP = "所持金とCP",
+FURYSCHARACTERTRACKER_TOTAL = "合計",
+FURYSCHARACTERTRACKER_GOLD_TEL_VAR_ALLIANCE_POINTS_WRIT = "キャラクターごとのゴールド、テルバー、同盟ポイント、依頼証書、バッグの空きと、ツリーごとに使ったチャンピオンポイント。\n列の上の行には、銀行とアカウント全体で共有するものを表示します。",
+FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_GAINED_IN_THE = "各キャラクターが過去7日間と30日間で増やしたもの: ゴールド、プレイ時間、スキルポイント、実績ポイント、特性。",
+FURYSCHARACTERTRACKER_ROLES_GEAR = "ロールと装備",
+FURYSCHARACTERTRACKER_YOUR_OWN_PICKS_AND_NOTE_PER = "キャラクターごとの自分の選択とメモ、装備中のセット。青いセルをクリックで変更します。",
+FURYSCHARACTERTRACKER_RESEARCH_DONE = "研究完了: %s%s、%s %s (%s)",
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2 = "騎乗訓練の準備完了: %s%s",
+FURYSCHARACTERTRACKER_ALERTS_ON_A_CHAT_LINE_WHEN_RESEARCH = "通知オン: いずれかのキャラクターで研究か騎乗訓練の準備ができたときにチャットに1行表示します。",
+FURYSCHARACTERTRACKER_ALERTS_OFF_A_CHAT_LINE_WHEN_RESEARCH = "通知オフ: いずれかのキャラクターで研究か騎乗訓練の準備ができたときのチャット表示。",
+FURYSCHARACTERTRACKER_RESEARCH_FINISHED_ON_FCT_RESEARCH_FOR = "研究が完了しました: %s。詳細は /fct research。",
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_ON = "騎乗訓練の準備ができました: %s。",
+FURYSCHARACTERTRACKER_EXPORT_AND_RELOAD = "エクスポートしてリロード",
+FURYSCHARACTERTRACKER_UPDATED = "%s を更新しました。",
+FURYSCHARACTERTRACKER_IS_TURNED_OFF_IN_CHARACTER_TRACKER = "%s は Character Tracker の設定 > 追跡するキャラクター でオフになっています。",
+FURYSCHARACTERTRACKER_WRITS_OPEN_TODAY = "今日の未完了の依頼",
+FURYSCHARACTERTRACKER_ALL_WRITS_DONE_TODAY = "今日の依頼はすべて完了",
+FURYSCHARACTERTRACKER_N1_WRIT_OPEN_ON_1_CHARACTER = "未完了の依頼 1 件 (1 キャラクター)",
+FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_1_CHARACTER = "未完了の依頼 %d 件 (1 キャラクター)",
+FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_N_CHARACTERS = "未完了の依頼 %d 件 (%d キャラクター)",
+FURYSCHARACTERTRACKER_CHARACTERS = "キャラクター",
+FURYSCHARACTERTRACKER_DAILY_CRAFTING_WRITS_NOT_DONE_YET = "今日まだ終わっていないデイリーの生産依頼 (各キャラクターが過去2週間に行った生産のみ)。今はありません。",
+FURYSCHARACTERTRACKER_WRITS_NOT_DONE_YET_TODAY = "今日まだ終わっていない依頼:",
+FURYSCHARACTERTRACKER_CLICK_TO_OPEN_THE_DAILY_TAB = "クリックで「デイリー」タブを開きます。",
+FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_LEFT = "残りのデイリーエンデバー",
+FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_NOT_READ_YET_TODAY = "今日のデイリーエンデバーは未読み取り",
+FURYSCHARACTERTRACKER_ALL_DAILY_ENDEAVORS_DONE = "デイリーエンデバー %d 件すべて完了",
+FURYSCHARACTERTRACKER_OF_DAILY_ENDEAVORS_LEFT = "デイリーエンデバー残り %d / %d",
+FURYSCHARACTERTRACKER_THE_ACCOUNT_S_DAILY_ENDEAVORS_CHALLENGES = "今日まだ終わっていないアカウントのデイリーエンデバー (チャレンジ)。クリックで「デイリー」タブを開きます。",
+FURYSCHARACTERTRACKER_RANDOM_DUNGEON = "ランダムダンジョン",
+FURYSCHARACTERTRACKER_BATTLEGROUND = "バトルグラウンド戦",
+FURYSCHARACTERTRACKER_WEEKLY_TRIAL = "週間試練",
+FURYSCHARACTERTRACKER_WEEKLY_ARENA = "週間アリーナ",
+FURYSCHARACTERTRACKER_N_SLOTS_FREE = "空き %d 枠",
+FURYSCHARACTERTRACKER_NAME_N_SLOTS_CRAFTS = "%s: %d 枠 (%s)",
+FURYSCHARACTERTRACKER_CHARACTERS_WITH_FREE_RESEARCH_SLOTS = "研究枠が空いているキャラクター",
+FURYSCHARACTERTRACKER_RESEARCH_2 = "研究枠",
+FURYSCHARACTERTRACKER_RIDING_LESSONS_READY = "騎乗訓練できるキャラクター",
+FURYSCHARACTERTRACKER_RIDING = "件の騎乗訓練",
+FURYSCHARACTERTRACKER_DAILY_REWARDS_WAITING_HERE = "ここで待っているデイリー報酬",
+FURYSCHARACTERTRACKER_DAILY_REWARDS = "デイリー報酬",
+FURYSCHARACTERTRACKER_SKILL_POINTS_TO_SPEND = "使えるスキルポイント",
+FURYSCHARACTERTRACKER_N_SKILL_POINTS_WAITING_TO_BE_SPENT = "未使用のスキルポイントが %d あります。",
+FURYSCHARACTERTRACKER_SKILL_POINTS_3 = "ポイント",
+FURYSCHARACTERTRACKER_N1_WEEKLY_ENDEAVOR_LEFT = "残り 1 件のウィークリーエンデバー",
+FURYSCHARACTERTRACKER_N_WEEKLY_ENDEAVORS_LEFT = "残り %d 件のウィークリーエンデバー",
+FURYSCHARACTERTRACKER_NO_SCORE_YET = "%s: %s、まだスコアなし",
+FURYSCHARACTERTRACKER_NAME_NO_SCORE_YET = "%s: まだスコアなし",
+FURYSCHARACTERTRACKER_WEEKLIES_LEFT = "残りのウィークリー",
+FURYSCHARACTERTRACKER_WEEKLIES = "件のウィークリー",
+FURYSCHARACTERTRACKER_READY_FOR_YOU = "対応できるもの",
+FURYSCHARACTERTRACKER_NOTHING_READY_FOR_YOU = "対応できるものはありません",
+FURYSCHARACTERTRACKER_READY_LIST = "準備完了: %s",
+FURYSCHARACTERTRACKER_RESEARCH_SLOTS_RIDING_LESSONS_DAILY_REWARDS = "研究枠、騎乗訓練、デイリー報酬、スキルポイント、ウィークリー。今このアカウントで待っているものはありません。",
+FURYSCHARACTERTRACKER_AND_MORE = "   ...ほか %d 件",
+FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT_CHARACTERS_COUNT_FROM = "このアカウント。キャラクターは最後のログイン時点で数えます。クリックで「研究」タブ、Shift+クリックで他のタブを開きます。",
+FURYSCHARACTERTRACKER_RESEARCH_TAB = "研究タブ",
+FURYSCHARACTERTRACKER_DAILY_TAB = "デイリータブ",
+FURYSCHARACTERTRACKER_WEEKLY_TAB = "週間タブ",
+FURYSCHARACTERTRACKER_COLLECTIONS_TAB_RIDING = "コレクションタブ (騎乗)",
+FURYSCHARACTERTRACKER_SKILL_POINTS_TAB = "スキルポイントタブ",
+FURYSCHARACTERTRACKER_ITEM_TRAIT_AND_N_MORE_THIS_WEEK = "%s、%s (今週ほか %d 件)",
+FURYSCHARACTERTRACKER_RESEARCH_DONE_NAME = "研究完了: %s",
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_NAME = "騎乗訓練の準備完了: %s",
+FURYSCHARACTERTRACKER_DUNGEON = "ダンジョン",
+FURYSCHARACTERTRACKER_THE_FIRST_RANDOM_DUNGEON_OF_THE = "その日最初のランダムダンジョン (ノーマルまたはベテラン) は、報酬に加えて大きなXPボーナスがもらえます。",
+FURYSCHARACTERTRACKER_BATTLEGROUND_2 = "バトルグラウンド",
+FURYSCHARACTERTRACKER_THE_FIRST_BATTLEGROUND_OF_THE_DAY = "その日最初のバトルグラウンドは、報酬に加えて大きなXPボーナスがもらえます。",
+FURYSCHARACTERTRACKER_TRIBUTE = "トライビュート",
+FURYSCHARACTERTRACKER_TALES_OF_TRIBUTE_MATCH = "テイルズ・オブ・トリビュート戦",
+FURYSCHARACTERTRACKER_CHALLENGES_HAVE_RESET_SINCE_THE_LAST_READ = "%sエンデバーが前回の読み取り以降にリセットされました",
+FURYSCHARACTERTRACKER_CHALLENGES_OF_DONE = "%sエンデバー %d / %d 完了",
+FURYSCHARACTERTRACKER_TODAY_S_REWARD_FOR_A_FROM = "グループ検索からの%sの今日の報酬。%s\n完了 = 獲得済み (再び獲得できるまでの時間付き)。準備完了 = 獲得待ち。",
+FURYSCHARACTERTRACKER_READY_2 = "準備完了",
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_3 = "未読み取り: このキャラクターで一度ログインしてください。",
+FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_NAME = "%sのデイリー報酬を受け取れます。",
+FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_WITH_XP_BONUS = "%sのデイリー報酬を受け取れます (大きなXPボーナス付き)。",
+FURYSCHARACTERTRACKER_DAILY_REWARD_EARNED_THE_NEXT_ONE = "%sのデイリー報酬を獲得済み。次は %s 後に準備できます。",
+FURYSCHARACTERTRACKER_TRIALS_TRIAL_QUESTS_THIS_CHARACTER_HANDED = "試練: このキャラクターが過去7日間に報告した試練クエスト。\nこのバージョンを使い始めた日から数えます。",
+FURYSCHARACTERTRACKER_NO_TRIAL_QUEST_HANDED_IN_DURING = "過去7日間に報告した試練クエストはありません。",
+FURYSCHARACTERTRACKER_TRIAL_QUESTS_HANDED_IN_LAST_7 = "報告した試練クエスト (過去7日間)",
+FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD_AND_XP_BONUS = "%s のデイリー報酬とXPボーナス",
+FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD = "%s のデイリー報酬",
+FURYSCHARACTERTRACKER_TRIAL_QUESTS_LAST_7_DAYS = "試練クエスト (過去7日間)",
+FURYSCHARACTERTRACKER_CHARACTER_2 = "キャラ名",
+FURYSCHARACTERTRACKER_YOUR_CHARACTERS_CLICK_ONE_FOR_EVERYTHING = "あなたのキャラクター。クリックで保存内容をすべて表示。右クリックでメニュー。",
+FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME_2 = "%s\nレベル%s %s %s\nゲームから読み取り: %s (%s)",
+FURYSCHARACTERTRACKER_CLICK_FOR_DETAILS_RIGHT_CLICK_FOR = "\n\nクリックで詳細。右クリックでメニュー。",
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_CLASS = "キャラクターのクラス。",
+FURYSCHARACTERTRACKER_RACE = "種族",
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_RACE = "キャラクターの種族。",
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_ALLIANCE = "キャラクターの同盟。",
+FURYSCHARACTERTRACKER_LEVEL_3 = "レベル",
+FURYSCHARACTERTRACKER_CHARACTER_LEVEL_50_IS_THE_TOP = "キャラクターレベル。最高は50で、その先はアカウント全体で共有するチャンピオンポイントです。",
+FURYSCHARACTERTRACKER_ACH_POINTS = "実績pt",
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_EARNED_ON_THIS_CHARACTER = "このキャラクターで獲得した実績ポイント。",
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_N = "実績ポイント: %s",
+FURYSCHARACTERTRACKER_HOURS_2 = "時間",
+FURYSCHARACTERTRACKER_HOURS_PLAYED_PLAYED = "プレイ時間 (/played)",
+FURYSCHARACTERTRACKER_HOURS_PLAYED_ON_THIS_CHARACTER = "このキャラクターのプレイ時間。",
+FURYSCHARACTERTRACKER_UPDATED_2 = "更新日",
+FURYSCHARACTERTRACKER_UPDATED_THE_LAST_DAY_THIS_CHARACTER = "更新日: このキャラクターをゲームから最後に読み取った日。",
+FURYSCHARACTERTRACKER_READ_FROM_THE_GAME_AGO = "ゲームから読み取り: %s。\n/fct unread で古くなったキャラクターを一覧表示します。",
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_3 = "実績ポイント",
+FURYSCHARACTERTRACKER_PURE_CLASS_ALL_THREE_LINES_ARE_ITS_OWN = "純粋な %s: 3つのラインがすべて自クラスのものなので、クラスマスタリーがあります。",
+FURYSCHARACTERTRACKER_CLASS_2 = "そのクラス",
+FURYSCHARACTERTRACKER_SUBCLASSING_1_LINE_FROM_ANOTHER_CLASS = "サブクラス: 1 ラインが他のクラスから来ているため、クラスマスタリーはありません。",
+FURYSCHARACTERTRACKER_SUBCLASSING_N_LINES_FROM_ANOTHER_CLASS = "サブクラス: %d ラインが他のクラスから来ているため、クラスマスタリーはありません。",
+FURYSCHARACTERTRACKER_IN_TRAINING = "育成中",
+FURYSCHARACTERTRACKER_CLASS_LINE_N = "クラスライン %s",
+FURYSCHARACTERTRACKER_A_CLASS_SKILL_LINE_THIS_CHARACTER_IS_USING = "このキャラクターが使用中のクラススキルラインとそのランク (最高ランクは %s)。\nサブクラスでは、3つのうち最大2つを他のクラスから使えます。",
+FURYSCHARACTERTRACKER_NO_CLASS_LINE_HERE = "ここにクラスラインはありません。",
+FURYSCHARACTERTRACKER_BUILD = "構成",
+FURYSCHARACTERTRACKER_BUILD_PURE_WHEN_ALL_THREE_CLASS = "構成: 使用中の3つのクラスラインがすべて自クラスなら「純粋」、1つか2つが他のクラスなら「サブクラス」。\n純粋なクラス構成にはクラスマスタリーがあり、サブクラスにするとなくなります。",
+FURYSCHARACTERTRACKER_PURE_2 = "純粋",
+FURYSCHARACTERTRACKER_SUBCLASS = "サブクラス",
+FURYSCHARACTERTRACKER_MAXED = "最大",
+FURYSCHARACTERTRACKER_MAXED_HOW_MANY_OF_THE_THREE_AT_RANK = "最大: 使用中の3つのクラスラインのうち、ランク %s に達しているものの数。",
+FURYSCHARACTERTRACKER_OTHER_CLASS_LINES = "他のクラスライン",
+FURYSCHARACTERTRACKER_OTHER_CLASS_LINES_THIS_CHARACTER_HAS = "このキャラクターが持つ他のクラスライン: 育成中のラインと、以前育成して今は使っていないライン。\nセルにカーソルを合わせると全一覧を表示。",
+FURYSCHARACTERTRACKER_NO_OTHER_CLASS_LINES_TRAINED = "育成済みの他のクラスラインはありません。",
+FURYSCHARACTERTRACKER_NOT_IN_USE = "未使用",
+FURYSCHARACTERTRACKER_CLASS_LINES = "クラスライン",
+FURYSCHARACTERTRACKER_LEVEL_4 = "%s (レベル%d)",
+FURYSCHARACTERTRACKER_COMPANIONS = "コンパニオン",
+FURYSCHARACTERTRACKER_COMPANIONS_THIS_CHARACTER_CAN_SUMMON_EACH = "このキャラクターが呼び出せるコンパニオン。\nコンパニオンを使うには、キャラクターごとにそのコンパニオンの最初のクエストを終える必要があります。\nセルにカーソルを合わせると名前とレベルを表示。",
+FURYSCHARACTERTRACKER_NO_COMPANIONS_UNLOCKED = "解放済みのコンパニオンなし",
+FURYSCHARACTERTRACKER_UNLOCKED_LIST = "解放済み: %s",
+FURYSCHARACTERTRACKER_LEVEL_N = "レベル %s",
+FURYSCHARACTERTRACKER_OF_2 = "%s %s / %s",
+FURYSCHARACTERTRACKER_UNLOCKED_2 = "解放済み",
+FURYSCHARACTERTRACKER_RAPPORT_LIST = "関係: %s",
+FURYSCHARACTERTRACKER_A_COMPANION_S_LEVEL_SHOWS_HERE = "コンパニオンのレベルは、このバージョンで一度連れ出すとここに表示されます。",
+FURYSCHARACTERTRACKER_HEAD = "頭",
+FURYSCHARACTERTRACKER_SHOULDERS = "肩",
+FURYSCHARACTERTRACKER_CHEST = "胴",
+FURYSCHARACTERTRACKER_HANDS = "手",
+FURYSCHARACTERTRACKER_WAIST = "腰",
+FURYSCHARACTERTRACKER_LEGS = "脚",
+FURYSCHARACTERTRACKER_FEET = "足",
+FURYSCHARACTERTRACKER_NECKLACE = "ネックレス",
+FURYSCHARACTERTRACKER_RING = "指輪",
+FURYSCHARACTERTRACKER_MAIN_HAND = "メインハンド",
+FURYSCHARACTERTRACKER_OFF_HAND = "オフハンド",
+FURYSCHARACTERTRACKER_BACK_BAR_OFF_HAND = "バックバーのオフハンド",
+FURYSCHARACTERTRACKER_WEARING_2 = "装備中",
+FURYSCHARACTERTRACKER_WEARING_THE_SETS_THIS_CHARACTER_HAD = "装備中: このキャラクターが最後に読み取られたときに着けていたセットと、それぞれの部位数。\nセルにカーソルを合わせると全スロットを表示。",
+FURYSCHARACTERTRACKER_NO_SETS = "セットなし",
+FURYSCHARACTERTRACKER_NOTHING_EQUIPPED = "何も装備していません。",
+FURYSCHARACTERTRACKER_KNOWN_VALUE_OF_TOTAL = "%s: %s / %s",
+FURYSCHARACTERTRACKER_RECIPES = "レシピ",
+FURYSCHARACTERTRACKER_RECIPES_PROVISIONING_RECIPES_FOOD_AND_DRINK = "レシピ: このキャラクターが習得している調理レシピ (食べ物と飲み物)。",
+FURYSCHARACTERTRACKER_PROVISIONING_RECIPES_KNOWN = "習得済みの調理レシピ",
+FURYSCHARACTERTRACKER_FURNISHING = "家具",
+FURYSCHARACTERTRACKER_FURNISHING_FURNISHING_PLANS_THIS_CHARACTER_KNOWS = "家具: このキャラクターが習得している家具の設計図 (設計図、型紙、図案など)。",
+FURYSCHARACTERTRACKER_FURNISHING_PLANS_KNOWN = "習得済みの家具の設計図",
+FURYSCHARACTERTRACKER_FURNISHING_PLANS = "家具の設計図",
+FURYSCHARACTERTRACKER_MOTIFS = "モチーフ",
+FURYSCHARACTERTRACKER_MOTIFS_CRAFTING_STYLES_THIS_CHARACTER_KNOWS = "モチーフ: このキャラクターが完全に習得している生産スタイル。",
+FURYSCHARACTERTRACKER_MOTIF_STYLES_KNOWN_IN_FULL = "完全に習得したモチーフスタイル",
+FURYSCHARACTERTRACKER_THE_GAME_S_OWN_COUNT_IT = "\nゲーム自体の集計です。生産系アドオンとは1つか2つずれることがあります。",
+FURYSCHARACTERTRACKER_MOTIF_STYLES = "モチーフスタイル",
+FURYSCHARACTERTRACKER_SCRIBING = "書記",
+FURYSCHARACTERTRACKER_SCRIBING_GRIMOIRES_AND_SCRIPTS_THIS_CHARACTER = "書記: このキャラクターが習得したグリモアとスクリプト。",
+FURYSCHARACTERTRACKER_SCRIBING_LEARNED_OF_GRIMOIRES_SCRIPTS = "書記習得: %d / %d (グリモア + スクリプト)",
+FURYSCHARACTERTRACKER_GRIMOIRES_SCRIPTS = "\nグリモア %d / %d\nスクリプト %d / %d",
+FURYSCHARACTERTRACKER_GRIMOIRES = "グリモア",
+FURYSCHARACTERTRACKER_SCRIPTS = "スクリプト",
+FURYSCHARACTERTRACKER_PICK_HEADER_YOUR_OWN_PICK = "%s: 自分で選ぶ項目。セルをクリックで選択。\n%s",
+FURYSCHARACTERTRACKER_ROLE_YOUR_OWN_PICK_CHANGE_IT = "ロール: 自分で選ぶ項目。「ロールと装備」タブで変更します。",
+FURYSCHARACTERTRACKER_THE_ROLE_S_YOU_PLAY_THIS = "このキャラクターでプレイするロール。",
+FURYSCHARACTERTRACKER_THE_DPS_GEAR_YOU_HAVE_FARMED = "このキャラクター用に集めたDPS装備。",
+FURYSCHARACTERTRACKER_THE_TANK_OR_HEALER_GEAR_YOU = "このキャラクター用に集めたタンクまたはヒーラー装備。\nDPS/ヒーラーの場合: DPS装備 = DPSロール、こちら = ヒーラーロール。",
+FURYSCHARACTERTRACKER_A_RACE_CHANGE_YOU_PLAN_BLANK = "予定している種族変更 (空欄 = なし)。",
+FURYSCHARACTERTRACKER_NOTE_3 = "メモ",
+FURYSCHARACTERTRACKER_NOTE_ANYTHING_YOU_WANT_TO_REMEMBER = "メモ: このキャラクターについて覚えておきたいこと。セルをクリックで書き込みます。",
+FURYSCHARACTERTRACKER_NO_NOTE_YET = "メモはまだありません。",
+FURYSCHARACTERTRACKER_CLICK_TO_EDIT = "\n\nクリックで編集。",
+FURYSCHARACTERTRACKER_YOUR_PICKS = "自分の選択",
+FURYSCHARACTERTRACKER_GOLD_CARRIED = "所持ゴールド",
+FURYSCHARACTERTRACKER_SKILL_PTS = "スキルpt",
+FURYSCHARACTERTRACKER_ACH_PTS = "実績",
+FURYSCHARACTERTRACKER_TRAITS = "特性数",
+FURYSCHARACTERTRACKER_D = "%s %d日",
+FURYSCHARACTERTRACKER_THE_CHANGE_OVER_THE_LAST_DAYS = "%s: 過去 %d 日間の変化。\n追跡期間がそれより短いキャラクターは、最初の日からの変化を表示します。",
+FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_WITH_YET_A = "まだ比較できるものがありません。\nこのバージョンから、このキャラクターをプレイした日ごとに1行保存されます。",
+FURYSCHARACTERTRACKER_SINCE_NOW = "%s: %s (%s 以降)\n現在: %s",
+FURYSCHARACTERTRACKER_TRACKED_SINCE = "追跡開始日",
+FURYSCHARACTERTRACKER_TRACKED_SINCE_THE_FIRST_DAY_THIS = "追跡開始日: このキャラクターの進捗が最初に保存された日。",
+FURYSCHARACTERTRACKER_TRACKING_STARTS_THE_NEXT_TIME_YOU = "次にこのキャラクターでログインしたときに追跡が始まります。",
+FURYSCHARACTERTRACKER_N1_DAY_SAVED_ONE_FOR_EVERY_DAY = "1日分を保存済み (このキャラクターをプレイした日ごとに1つ)。",
+FURYSCHARACTERTRACKER_DAYS = "%s (%d 日間)",
+FURYSCHARACTERTRACKER_PROGRESS_OVER_TIME = "進捗の推移",
+FURYSCHARACTERTRACKER_TRAIT_N = "特性 %s",
+FURYSCHARACTERTRACKER_ITEM_N = "アイテム %s",
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_4 = "\n未読み取り: このキャラクターでログインしてください。",
+FURYSCHARACTERTRACKER_OF_TRAITS = "%s: 特性 %d / %d",
+FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED = "すべての特性を研究済み。",
+FURYSCHARACTERTRACKER_RESEARCHING_OF_SLOTS = "\n研究中 %d / %d 枠",
+FURYSCHARACTERTRACKER_DURATION_LEFT = "残り %s",
+FURYSCHARACTERTRACKER_DONE_LOG_IN_TO_UPDATE = "完了 (ログインで更新)",
+FURYSCHARACTERTRACKER_MISSING = "\n未習得",
+FURYSCHARACTERTRACKER_OF_TRAITS_2 = "特性 %d / %d",
+FURYSCHARACTERTRACKER_SLOTS_BUSY_N = "%s: 使用中の枠 %d/%d",
+FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN = "%s: 使用中の枠 %d/%d、次の完了まで %s",
+FURYSCHARACTERTRACKER_SLOTS_BUSY_IDLE = "%s: 使用中の枠 %d/%d。空き: %s",
+FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN_IDLE = "%s: 使用中の枠 %d/%d、次の完了まで %s。空き: %s",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_HAS_EVERY_TRAIT_RESEARCHED = "全キャラクターがすべての特性を研究済みです。",
+FURYSCHARACTERTRACKER_TRAITS_RESEARCHED_SMITHING_CLOTHING_WOODWORKING = "研究済みの特性 (鍛冶、仕立て、木工、宝飾)",
+FURYSCHARACTERTRACKER_RESEARCH_TRAITS_RESEARCHED_OUT_OF_N = "研究: 研究済みの特性数 (全 %s)。\n鍛冶、縫製、木工、宝飾の36アイテムそれぞれに9つの特性があります。",
+FURYSCHARACTERTRACKER_CRAFT_TRAITS_RESEARCHED_IN_THIS_CRAFT = "%s: この生産で研究済みの特性。\nセルにカーソルを合わせると、研究中のものと未習得の特性をすべて表示。",
+FURYSCHARACTERTRACKER_ALL = "すべて",
+FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED_2 = "\nすべての特性を研究済み。",
+FURYSCHARACTERTRACKER_SLOTS_2 = "枠数",
+FURYSCHARACTERTRACKER_SLOTS_RESEARCH_SLOTS_IN_USE_OUT = "枠数: 使用中の研究枠 (このキャラクターの枠数のうち)。",
+FURYSCHARACTERTRACKER_RESEARCH_SLOTS_BUSY_RIGHT_NOW_ACROSS = "今使用中の研究枠 (まだ研究する特性が残っている生産のみ)。\n紫 = すべての枠が稼働中。プレイ中でないキャラクターもリアルタイムでカウントダウンします。",
+FURYSCHARACTERTRACKER_FREE_SLOTS = "空き枠",
+FURYSCHARACTERTRACKER_FREE_SLOTS_RESEARCH_SLOTS_WITH_NOTHING = "空き枠: 何も入っていない研究枠、または研究が完了した枠。\n琥珀色 = 対応待ちの枠があります。ダッシュ = すべての枠が稼働中、または研究するものが残っていません。",
+FURYSCHARACTERTRACKER_NO_FREE_RESEARCH_SLOT = "空いている研究枠はありません。",
+FURYSCHARACTERTRACKER_FREE_RESEARCH_SLOTS = "空いている研究枠",
+FURYSCHARACTERTRACKER_NEXT_DONE = "次の完了",
+FURYSCHARACTERTRACKER_NEXT_DONE_TIME_UNTIL_THIS_CHARACTER = "次の完了: このキャラクターの次の研究が完了するまでの時間。",
+FURYSCHARACTERTRACKER_NEXT_RESEARCH_FINISHES_IN_TIME = "次の研究完了まで %s",
+FURYSCHARACTERTRACKER_NOTHING_RESEARCHING_2 = "研究中のものはありません",
+FURYSCHARACTERTRACKER_FINISHED_SINCE_THIS_CHARACTER_WAS_LAST = "\n前回の読み取り以降に %d 件完了",
+FURYSCHARACTERTRACKER_RESEARCH_DETAILS_NOT_READ_YET_LOG = "研究の詳細は未読み取り: このキャラクターで一度ログインしてください。",
+FURYSCHARACTERTRACKER_OF_TRAITS_COMPLETE = "%s: 特性 %d / %d  ·  完了済み",
+FURYSCHARACTERTRACKER_OF_TRAITS_RESEARCH_SLOTS = "%s: 特性 %d / %d  ·  研究枠 %d",
+FURYSCHARACTERTRACKER_DONE_2 = "完了済み",
+FURYSCHARACTERTRACKER_RESEARCHING = "    研究中 %s: %s  ·  %s",
+FURYSCHARACTERTRACKER_RIDING_2 = "騎乗",
+FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY_CAPACITY = "速度 + スタミナ + 積載量",
+FURYSCHARACTERTRACKER_RIDING_SPEED_STAMINA_CARRY_CAPACITY_OUT_OF_N = "騎乗: 速度 + スタミナ + 積載量 (最大 %s、各60)。",
+FURYSCHARACTERTRACKER_RIDING_LESSON = "騎乗訓練",
+FURYSCHARACTERTRACKER_RIDING_LESSON_TIME_UNTIL_THIS_CHARACTER = "騎乗訓練: このキャラクターが厩舎で次の訓練を受けられるまでの時間。\n準備完了 = 今受けられます。最大 = 学ぶものはもうありません。",
+FURYSCHARACTERTRACKER_RIDING_MAXED_N_OF_N = "騎乗が最大 (%s / %s)",
+FURYSCHARACTERTRACKER_A_RIDING_LESSON_IS_READY_VISIT = "騎乗訓練の準備ができました: 厩舎の主人を訪ねてください。",
+FURYSCHARACTERTRACKER_NEXT_RIDING_LESSON_AT_TIME = "次の騎乗訓練: %s",
+FURYSCHARACTERTRACKER_AT_TIME = "時刻: %s",
+FURYSCHARACTERTRACKER_AND_MORE_2 = "  ほか %d 件",
+FURYSCHARACTERTRACKER_SKYSHARDS = "スカイシャード",
+FURYSCHARACTERTRACKER_SKYSHARDS_COLLECTED_OUT_OF_EVERY_SKYSHARD = "集めたスカイシャード (ゲーム内の全スカイシャードのうち)。スカイシャード3つでスキルポイント1つ。\nセルにカーソルを合わせると、まだ残っているゾーンを表示。",
+FURYSCHARACTERTRACKER_EVERY_SKYSHARD_COLLECTED = "すべてのスカイシャードを収集済み。",
+FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_1_SKILL_POINT = "スカイシャード: %d / %d\n残り %d (1 ポイント分)。",
+FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_N_SKILL_POINTS = "スカイシャード: %d / %d\n残り %d (%d ポイント分)。",
+FURYSCHARACTERTRACKER_N1_SKILL_POINT_WAITING_TO_BE_SPENT = "未使用のスキルポイントが 1 あります。",
+FURYSCHARACTERTRACKER_ZONES_WITH_SKYSHARDS_LEFT = "\nスカイシャードが残っているゾーン",
+FURYSCHARACTERTRACKER_SHARD_PTS_LEFT = "残りシャードpt",
+FURYSCHARACTERTRACKER_SKILL_POINTS_THIS_CHARACTER_CAN_STILL = "このキャラクターがスカイシャードからまだ獲得できるスキルポイント。",
+FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN_FROM = "スカイシャードからまだ獲得できるスキルポイント。ゾーンは「スカイシャード」列に一覧表示されます。",
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS = "パブリックダンジョン",
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS_WHERE_THIS_CHARACTER_HAS = "このキャラクターがグループイベントを終えたパブリックダンジョン。グループイベント1つでスキルポイント1つ。\nセルにカーソルを合わせると、まだのものを表示。",
+FURYSCHARACTERTRACKER_EVERY_PUBLIC_DUNGEON_GROUP_EVENT_DONE = "パブリックダンジョンのグループイベントをすべて完了。",
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_1_SKILL_POINT = "パブリックダンジョンのグループイベント完了: %d / %d\nここであと 1 スキルポイント獲得できます。",
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_N_SKILL_POINTS = "パブリックダンジョンのグループイベント完了: %d / %d\nここであと %d スキルポイント獲得できます。",
+FURYSCHARACTERTRACKER_STILL_TO_DO = "\n未完了",
+FURYSCHARACTERTRACKER_AVA_RANK = "AvAランク",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OUT_OF_N = "同盟戦争ランク (最大 %s)。ランクごとにスキルポイントが1つもらえます。",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_1_SKILL_POINT_TO_EARN = "同盟戦争ランク %d / %d\nここであと 1 スキルポイント獲得できます。",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_N_SKILL_POINTS_TO_EARN = "同盟戦争ランク %d / %d\nここであと %d スキルポイント獲得できます。",
+FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN = "まだ獲得できるスキルポイント",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK = "同盟戦争ランク",
+FURYSCHARACTERTRACKER_SKYSHARDS_LEFT_IN_ZONES = "スカイシャードが残っている場所: %s",
+FURYSCHARACTERTRACKER_GROUP_EVENTS_LEFT_LIST = "残りのグループイベント: %s",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_ASSAULT_SUPPORT_RANKS_WITH = "同盟戦争: 突撃 (支援も一緒にランクアップ)",
+FURYSCHARACTERTRACKER_ANTIQUITIES_EXCAVATION_SCRYING_RANKS_WITH_IT = "古遺物: 発掘 (占いも一緒にランクアップ)",
+FURYSCHARACTERTRACKER_THE_GAME_HIDES_THIS_LINE_WHEN = "\n治療するとゲームはこのラインを隠します。ここではこれまでの最高ランクを表示します。",
+FURYSCHARACTERTRACKER_SKILL_LINE_RANK_THE_TOP_RANK = "%s\nスキルラインのランク。最高ランクは %d です。",
+FURYSCHARACTERTRACKER_HOW_MANY_OF_THE_SKILL_LINES = "%s: %d 本の%sスキルラインのうち、最高ランクに達している数。\nセルにカーソルを合わせると各ラインを表示。または「%s」タブを開いてください。",
+FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTER_ALL_7_LINES_MAXED = "グランドマスタークラフター: 7つのラインがすべて最大で、全特性を研究済み",
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_THE_MOST_A_CHARACTER_CAN = "獲得スキルポイント: 使用済みと未割り当ての合計。\n1キャラクターが獲得できる最大値: %s。",
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_OF_NOT_ASSIGNED = "獲得スキルポイント: %d / %d\n未割り当て: %s",
+FURYSCHARACTERTRACKER_UNASSIGNED = "未割当",
+FURYSCHARACTERTRACKER_UNASSIGNED_SKILL_POINTS_THIS_CHARACTER_HAS = "未割当: このキャラクターが獲得してまだ使っていないスキルポイント。",
+FURYSCHARACTERTRACKER_EVERY_SKILL_POINT_IS_SPENT = "スキルポイントはすべて使用済みです。",
+FURYSCHARACTERTRACKER_NOT_ASSIGNED = "未割り当て",
+FURYSCHARACTERTRACKER_CRAFTING_LINES_AT_50 = "50に達した生産ライン",
+FURYSCHARACTERTRACKER_OF_MAXED = "%s (%d / %d 最大)",
+FURYSCHARACTERTRACKER_BANK_NOT_READ_YET_LOG_IN = "銀行: 未読み取り。このアカウントのいずれかのキャラクターでログインしてください。",
+FURYSCHARACTERTRACKER_BANK_GOLD_TEL_VAR_AP_VOUCHERS = "銀行: %s ゴールド  ·  %s テルバー  ·  %s AP  ·  %s 証書  ·  空き %d/%d",
+FURYSCHARACTERTRACKER_IN_THE_BANK = "銀行の中身",
+FURYSCHARACTERTRACKER_BANK_GOLD_N = "  ゴールド  %s",
+FURYSCHARACTERTRACKER_BANK_TEL_VAR_N = "  テルバー  %s",
+FURYSCHARACTERTRACKER_BANK_ALLIANCE_POINTS_N = "  同盟ポイント  %s",
+FURYSCHARACTERTRACKER_BANK_WRIT_VOUCHERS_N = "  依頼証書  %s",
+FURYSCHARACTERTRACKER_BANK_SPACE = "  銀行の空き  %d / %d",
+FURYSCHARACTERTRACKER_SHARED_BY_THE_WHOLE_ACCOUNT = "\nアカウント全体で共有",
+FURYSCHARACTERTRACKER_ACCOUNT_CURRENCIES = "  ·  アカウント: %s",
+FURYSCHARACTERTRACKER_VALUE_BY_THIS_CHARACTER_THE_BOTTOM_ROW = "%s (このキャラクター)。一番下の行は合計です。",
+FURYSCHARACTERTRACKER_CHAMPION_POINTS_SPENT_IN_THIS_TREE = "このツリーで使ったチャンピオンポイント (このキャラクターがこのツリーに使えるポイントのうち)。",
+FURYSCHARACTERTRACKER_NOT_READ_YET = "未読み取り",
+FURYSCHARACTERTRACKER_SPENT_NOT_SPENT_VIOLET_EVERY_POINT = "%s: 使用済み %d、未使用 %d\n紫 = このツリーのポイントをすべて使用済み",
+FURYSCHARACTERTRACKER_TEL_VAR_2 = "テルバー",
+FURYSCHARACTERTRACKER_TEL_VAR_STONES_CARRIED = "所持テルバーストーン",
+FURYSCHARACTERTRACKER_AP = "AP",
+FURYSCHARACTERTRACKER_ALLIANCE_POINTS_HELD = "所持同盟ポイント",
+FURYSCHARACTERTRACKER_VOUCHERS = "証書",
+FURYSCHARACTERTRACKER_WRIT_VOUCHERS_HELD = "所持依頼証書",
+FURYSCHARACTERTRACKER_BAG = "バッグ",
+FURYSCHARACTERTRACKER_BAG_BACKPACK_SLOTS_USED_OUT_OF = "バッグ: 使用中のバッグ枠 (このキャラクターの枠数のうち)。",
+FURYSCHARACTERTRACKER_BACKPACK_USED_FREE = "バッグ: 使用 %d、空き %d",
+FURYSCHARACTERTRACKER_ALLIANCE_POINTS_2 = "同盟ポイント",
+FURYSCHARACTERTRACKER_WRIT_VOUCHERS_2 = "依頼証書",
+FURYSCHARACTERTRACKER_THE_WEEKLY_TRIAL_A_TRIAL_OR = "週間試練 (試練、週によってはグループアリーナ)",
+FURYSCHARACTERTRACKER_THE_WEEKLY_ARENA_CHALLENGE = "週間アリーナチャレンジ",
+FURYSCHARACTERTRACKER_ARCHIVE_SOLO = "書庫ソロ",
+FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_SOLO = "果てしなき保管庫 (ソロ)",
+FURYSCHARACTERTRACKER_ARCHIVE_DUO = "書庫デュオ",
+FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_DUO = "果てしなき保管庫 (デュオ)",
+FURYSCHARACTERTRACKER_BATTLEGROUNDS = "バトルグラウンド (週間)",
+FURYSCHARACTERTRACKER_THE_BATTLEGROUND_LEADERBOARD = "バトルグラウンドのリーダーボード",
+FURYSCHARACTERTRACKER_SCORE_NO_PLACE = "%s  順位なし",
+FURYSCHARACTERTRACKER_STARTED = "開始",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_YET_LOG = "このキャラクター: 未読み取り。一度ログインしてください。",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_SINCE_THE = "このキャラクター: 新しい週が始まってから未読み取り。",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_COMPLETED_IT_THIS_WEEK = "このキャラクター: 今週クリア済み。",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_STARTED_IT_THIS_WEEK_NOT = "このキャラクター: 今週開始、未クリア。",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_RUN_THIS_WEEK = "このキャラクター: 今週は未プレイ。",
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_NO_SCORE_THIS_WEEK = "このアカウント: 今週のスコアなし。",
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_PLACE = "このアカウント: 最高スコア %s、順位 %s。",
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_NO_PLACE = "このアカウント: 最高スコア %s、リーダーボードの順位なし。",
+FURYSCHARACTERTRACKER_THE_LEADERBOARD_REWARDS_GO_TO_THE = "リーダーボードの報酬は上位 %d アカウントに与えられるため、もっと良いプレイが必要です。",
+FURYSCHARACTERTRACKER_INSIDE_THE_TOP_WHERE_THE_LEADERBOARD = "リーダーボードの報酬がもらえる上位 %d 以内です。他の人のプレイで順位は変わることがあります。",
+FURYSCHARACTERTRACKER_THE_WEEK_ENDS_IN_TIME = "今週の終了まで %s。",
+FURYSCHARACTERTRACKER_A_LEADERBOARD_KEEPS_ONE_ENTRY_PER = "リーダーボードにはアカウントごとに1件 (最高スコア) が載ります。一番下の行に表示されます。",
+FURYSCHARACTERTRACKER_THIS_WEEK_EACH_ROW_WHETHER_THAT = "%s (今週)。\n各行: そのキャラクターがプレイしたか (完了または開始)。\n一番下の行: このアカウントの最高スコアと順位。リーダーボードにはアカウントごとに1件が載り、報酬は上位 %d に与えられます。\n琥珀色 = 上位 %d の圏外、または順位なしのスコア: もっと良いプレイが必要です。",
+FURYSCHARACTERTRACKER_NOTHING_READ_FOR_THIS_WEEK_YET = "今週の分はまだ何も読み取っていません: このアカウントのキャラクターでログインしてください",
+FURYSCHARACTERTRACKER_SUMMARY_THE_WEEK_ENDS_IN_TIME = "週の終了まで %s",
+FURYSCHARACTERTRACKER_BOTTOM_ROW_THIS_ACCOUNT_S_BEST = "一番下の行 = このアカウントの最高スコアと順位",
+FURYSCHARACTERTRACKER_NEEDS_A_BETTER_RUN_FOR_THE_REWARDS = "報酬にはより良い記録が必要: %s",
+FURYSCHARACTERTRACKER_CYRODIIL = "シロディール",
+FURYSCHARACTERTRACKER_CYRODIIL_THE_REWARD_TIER_THIS_CHARACTER = "シロディール: このキャラクターがホームキャンペーンで獲得した報酬段階。\n報酬はキャンペーン終了時にメールで届きます。キャンペーンの期間は7日か30日: セルにカーソルを合わせると、どちらかと終了時期を表示。",
+FURYSCHARACTERTRACKER_TIER_N = "段階 %s",
+FURYSCHARACTERTRACKER_NO_HOME_CAMPAIGN_OR_NOT_READ = "ホームキャンペーンなし、または未読み取り: このキャラクターで一度ログインしてください。",
+FURYSCHARACTERTRACKER_THE_CAMPAIGN_HAS_ENDED_SINCE_THIS = "このキャラクターの前回の読み取り以降に、キャンペーンが終了しました。",
+FURYSCHARACTERTRACKER_HOME_CAMPAIGN_NAME = "ホームキャンペーン: %s",
+FURYSCHARACTERTRACKER_REWARD_TIER_EARNED_N = "獲得した報酬段階: %s",
+FURYSCHARACTERTRACKER_NO_REWARD_TIER_EARNED_YET = "報酬段階はまだ獲得していません。",
+FURYSCHARACTERTRACKER_NEXT_TIER_OF_ALLIANCE_POINTS = "次の段階: %s / %s 同盟ポイント",
+FURYSCHARACTERTRACKER_THE_CAMPAIGN_ENDS_IN_TIME = "キャンペーン終了まで %s。",
+FURYSCHARACTERTRACKER_CYRODIIL_CAMPAIGN = "シロディール: %s",
+FURYSCHARACTERTRACKER_DELIVER = "納品",
+FURYSCHARACTERTRACKER_CRAFT_WRIT_TODAY_NOT_TAKEN_STARTED_DELIVER = "%s の今日の依頼: - 未受注、開始、納品 (報告できる状態)、完了。",
+FURYSCHARACTERTRACKER_CRAFT_WRIT_NOT_TAKEN_TODAY = "%s の依頼: 今日は未受注",
+FURYSCHARACTERTRACKER_WRIT_2 = "%s の依頼: %s (%s)",
+FURYSCHARACTERTRACKER_STARTED_2 = "受注済み",
+FURYSCHARACTERTRACKER_READY_TO_DELIVER = "納品可能",
+FURYSCHARACTERTRACKER_DONE_TODAY = "今日完了",
+FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME = "\n依頼は毎日 %s (現地時間) にリセットされます。",
+FURYSCHARACTERTRACKER_DONE_CRAFTING_WRITS_TURNED_IN_SINCE = "完了: 今日のリセット以降に納品した生産依頼 (7件中)。",
+FURYSCHARACTERTRACKER_CRAFTING_WRITS_TURNED_IN_SINCE_TODAY = "今日のリセット以降に納品した生産依頼",
+FURYSCHARACTERTRACKER_CRAFT_WRIT = "%s の依頼",
+FURYSCHARACTERTRACKER_WINDOWS_MOVED_BACK_TO_THE_MIDDLE = "ウィンドウを画面中央に戻しました。",
+FURYSCHARACTERTRACKER_TURNED_ON_ABOUT = "オンの場合: %s",
+FURYSCHARACTERTRACKER_NOTHING_OF_ITS_OWN_A_COLUMN = "独自の読み取りなし: 列は元のタブがオンの間だけ表示されます。",
+FURYSCHARACTERTRACKER_CLASS_SKILL_LINES_IN_USE_SUBCLASSING = "使用中のクラススキルライン、サブクラス。",
+FURYSCHARACTERTRACKER_SKILL_LINES_ONE_READER_SERVES_WEAPONS = "スキルライン。武器、防具、ギルドとAvA、ワールド、生産、スキルポイントは1つの読み取りを共有し、どれか1つがオンなら動作します。",
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_GUILDS = "スキルライン (武器、ギルドとAvA、ワールド、生産、スキルポイントと共有)。",
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_ARMOR = "スキルライン (武器、防具、ワールド、生産、スキルポイントと共有)。",
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_AND_SCRIBING = "スキルライン (共有) と書記。",
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_THE_RESEARCH_COLUMN = "スキルライン (共有)。「研究」列には「研究」タブがオンである必要があります。",
+FURYSCHARACTERTRACKER_TRAITS_RESEARCH_SLOTS_AND_TIMERS_THE = "特性、研究枠、タイマー。研究の通知にも必要です。",
+FURYSCHARACTERTRACKER_DAILY_WRITS_THE_RIDING_LESSON_AND = "デイリーの依頼、騎乗訓練、その日最初のランダムダンジョン、バトルグラウンド、テイルズ・オブ・トリビュート戦。空いた研究枠には「研究」タブがオンである必要があります。",
+FURYSCHARACTERTRACKER_WEEKLY_LEADERBOARDS_AND_THE_CYRODIIL_REWARD = "週間リーダーボードとシロディールの報酬段階。",
+FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING_2 = "レシピ、家具の設計図、モチーフ、書記、騎乗、コンパニオン、セットアイテム、スタイル。",
+FURYSCHARACTERTRACKER_SKYSHARDS_PUBLIC_DUNGEONS_ALLIANCE_WAR_RANK = "スカイシャード、パブリックダンジョン、同盟戦争ランク、スキルポイント (スキルラインは共有)。",
+FURYSCHARACTERTRACKER_GOLD_CURRENCIES_WRIT_VOUCHERS_BAG_SPACE = "ゴールド、通貨、依頼証書、バッグの空き、チャンピオンポイント。",
+FURYSCHARACTERTRACKER_GAINS_OVER_7_AND_30_DAYS = "7日間と30日間の増加分 (読み取りが続いている部分のみ)。",
+FURYSCHARACTERTRACKER_THE_SETS_EACH_CHARACTER_IS_WEARING = "各キャラクターが装備中のセット。自分の選択とメモは常に残ります。",
+FURYSCHARACTERTRACKER_TABS_TO_TRACK = "追跡するタブ",
+FURYSCHARACTERTRACKER_PICK_THE_TABS_YOU_USE_A = "使うタブを選んでください。オフにしたタブはボードから消え、そのタブだけが読み取る内容は読み取られなくなります。",
+FURYSCHARACTERTRACKER_EACH_TAB_READS_ITS_OWN_PART_OF_YOUR = "各タブはキャラクター情報のうち担当する部分を読み取ります。オフにしたタブはすぐにボードから消えます。リロード後はその部分の読み取りを停止し、ゲームイベントもタイマーも使いません。以前に読み取った内容は残るので、タブをオンに戻すと続きから再開します。最初はすべてのタブがオンです。",
+FURYSCHARACTERTRACKER_TURN_ALL_ON = "すべてオン",
+FURYSCHARACTERTRACKER_EVERY_TAB_ON_THE_BOARD_AND = "すべてのタブをボードに表示し、すべてを読み取ります。",
+FURYSCHARACTERTRACKER_TURN_ALL_OFF = "すべてオフ",
+FURYSCHARACTERTRACKER_EVERY_TAB_OFF_SO_YOU_CAN = "すべてのタブをオフにし、使いたいものだけをオンにできます。\nすべてオフでも、ボードには「概要」が残ります。",
+FURYSCHARACTERTRACKER_READS_TURNED_OFF_THE_TAB_LEAVES_THE_BOARD = "読み取り: %s\nオフ: タブはボードから消え、リロード後はそのタブだけが読み取る内容は読み取られません。",
+FURYSCHARACTERTRACKER_CHARACTERS_TO_TRACK = "追跡するキャラクター",
+FURYSCHARACTERTRACKER_PICK_THE_CHARACTERS_ON_THE_BOARD = "ボードに載せるキャラクターを、このPCの全アカウントから選びます。オフにしたキャラクターは、ログインしても読み取られません。",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_THAT_PLAYS = "このPCでプレイする全アカウントの全キャラクターを、アカウントごとに表示します。オフにしたキャラクターはボードから消え、ログインしてもアドオンは何も読み取りません (今そのキャラクターでプレイ中なら次のリロードから)。以前に読み取った内容は残ります。ボードで右クリック > 外す でもキャラクターをオフにできます。最初は全キャラクターがオンです。\n他のアカウントのリストは、そのアカウントが最後のログアウト時に保存したものです。そのアカウントについての選択は、ここでログアウトかリロードしたときに保存され、そのアカウントがログインしたときに反映されます。",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_ON = "全アカウントの全キャラクターをボードに表示し、ログイン時に読み取ります。",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_OFF = "全アカウントの全キャラクターをオフにし、使いたいものだけをオンにできます。",
+FURYSCHARACTERTRACKER_ACCOUNT_THIS_ACCOUNT = "%s  (このアカウント)",
+FURYSCHARACTERTRACKER_YOU_ARE_ON_THIS_CHARACTER_NOW = "\n今このキャラクターでプレイ中です。",
+FURYSCHARACTERTRACKER_LEVEL_6 = "レベル%d %s。",
+FURYSCHARACTERTRACKER_TURNED_OFF_NOT_ON_THE_BOARD = "\nオフ: ボードに表示されず、ログインしても読み取られません。",
+FURYSCHARACTERTRACKER_RELOAD_NOW = "今すぐリロードしますか？",
+FURYSCHARACTERTRACKER_THE_BOARD_ALREADY_SHOWS_ONLY_THE = "ボードにはすでに選んだタブとキャラクターだけが表示されています。\n\nリロードすると、オフにしたものの読み取りをやめ、オンにしたものの読み取りを始めます。次のログインまでそのままにしても構いません。",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_ONE_BOARD_FCT_OPENS_IT = "全キャラクターを1つのボードに。/fct で開きます。初めてですか？「ここから開始」が最初の設定を1ステップずつ案内します。新しくインストールした時点では、以下はすべてオフです。機能ごとに欄が分かれており、欄をクリックすると開きます。",
+FURYSCHARACTERTRACKER_A_SHORT_GUIDE_THROUGH_THE_FIRST = "最初の設定の短いガイド: 通知、ログイン時の動作、Windowsツール。\n(/fct start でも開けます)",
+FURYSCHARACTERTRACKER_OPEN_THE_BOARD = "ボードを開く",
+FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT = "キャラクターボードを開きます。\n(/fct や割り当てたキーでも開けます)",
+FURYSCHARACTERTRACKER_ALERTS_WHILE_YOU_PLAY = "プレイ中の通知",
+FURYSCHARACTERTRACKER_CHAT_LINES_WHEN_RESEARCH_FINISHES_OR = "研究の完了や騎乗訓練の準備ができたときのチャット行と、ログイン時のまとめ。",
+FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE = "研究と騎乗の行 (プレイ中とログイン時)。",
+FURYSCHARACTERTRACKER_BOARD = "ボード",
+FURYSCHARACTERTRACKER_OPENING_THE_BOARD_AT_LOGIN_AND = "ログイン時にボードを開く設定と、ウィンドウの位置。",
+FURYSCHARACTERTRACKER_RESET_WINDOW_POSITIONS = "ウィンドウ位置をリセット",
+FURYSCHARACTERTRACKER_MOVES_EVERY_WINDOW_OF_THE_ADDON = "アドオンのすべてのウィンドウを画面中央に戻します。",
+FURYSCHARACTERTRACKER_KEY_BINDINGS_FOR_THE_BOARD_THE = "ボード、自慢カード、研究タイマーのキー割り当て: 操作 > Fury's Addons > Fury's Character Tracker。",
+FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT = "オフラインビューアーとExcelへのエクスポート (別途無料ダウンロード)。",
+FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXCEL_EXPORT_RUN = "オフラインビューアーとExcelエクスポートはゲームの外で動くため、ESOUIの規則によりアドオンのダウンロードには含まれません。別の無料zipになっています: 任意のフォルダー (例: Documents\\Elder Scrolls Online) に解凍してください。",
+FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB = "ブラウザでGitHubのダウンロードページを開きます。開く前にゲームが確認します。",
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_WINDOWS = "Excelにエクスポート (Windows)",
+FURYSCHARACTERTRACKER_NEEDS_THE_WINDOWS_TOOLS_THE_EASY_WAY = "Windowsツール (上のボタン) が必要です。簡単な方法: オフラインビューアーを開いて、そこで「Save for Excel」をクリック。設定もリロードも不要です。もう1つの方法: Windowsツールのフォルダーにある Turn On Auto Export.cmd を一度ダブルクリックします (ここの設定ではなく、そこにあるファイルです)。小さな補助プログラムが起動し、以後はここかボードの「Excelにエクスポート」で、UIのリロードから数秒後に ESO Characters.csv が Documents\\Elder Scrolls Online に保存されます。",
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_NOW = "今すぐExcelにエクスポート",
+FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_WINDOWS = "Windowsツール用にボードを保存し、UIをリロードします。先に確認するので、キャンセルもできます。",
+FURYSCHARACTERTRACKER_OFFLINE_VIEWER_WINDOWS = "オフラインビューアー (Windows)",
+FURYSCHARACTERTRACKER_OPEN_OFFLINE_VIEWER_CMD_SHOWS_EVERYTHING_SAVED = "Windowsツールの Open Offline Viewer.cmd は、このPCの全アカウントと全メガサーバーの保存内容を、ゲームを起動せずにブラウザで表示します。独自の「ここから開始」ページと「Save for Excel」ボタンがあります。ゲームはログアウト時か /reloadui で保存します。新しいデータを見るには、もう一度実行してください。",
+FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE = "Command Center にあるこのアドオンのタイル。",
+FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2 = "Command Center のバーにあるこのアドオンのタイルは、キャラクターで対応待ちのものを表示します。それぞれのオン/オフは、Command Center の設定 (/fury settings) の「タイル」にある Fury's Character Tracker の欄で切り替えます。",
+FURYSCHARACTERTRACKER_SAVE_NOTE = "メモを保存",
+FURYSCHARACTERTRACKER_SAVES_THE_NOTE_AND_CLOSES_THIS = "メモを保存してこのウィンドウを閉じます。",
+FURYSCHARACTERTRACKER_CLEAR_NOTE = "メモを消去",
+FURYSCHARACTERTRACKER_REMOVES_THIS_CHARACTER_S_NOTE = "このキャラクターのメモを削除します。",
+FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN_2 = "Ctrl+Cでコピーして、貼り付けてください。",
+FURYSCHARACTERTRACKER_NOTE_FOR_NAME = "%s のメモ",
+FURYSCHARACTERTRACKER_ANYTHING_YOU_WANT_TO_REMEMBER_ABOUT = "このキャラクターについて覚えておきたいこと (%d 文字まで)。「ロールと装備」タブと、名前にカーソルを合わせたときに表示されます。",
+FURYSCHARACTERTRACKER_CRAFT = "クラフト",
+FURYSCHARACTERTRACKER_TIME_LEFT = "残り時間",
+FURYSCHARACTERTRACKER_FINISHES = "完了時刻",
+FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2 = "クリックでこの列で並べ替え。もう一度クリックで逆順、3回目で対応が必要な順に戻ります。",
+FURYSCHARACTERTRACKER_TYPE_PART_OF_A_CHARACTER_CRAFT = "キャラクター、生産、アイテム、特性の一部を入力すると、該当する行だけを表示します。",
+FURYSCHARACTERTRACKER_AMBER_NEEDS_YOU_DONE_OR_IDLE = "|cFFC857琥珀色|r 対応待ち (完了または空き)  ·  白 研究中  ·  30秒ごとに更新  ·  /fct timers",
+FURYSCHARACTERTRACKER_NOTHING_FITS_THE_SEARCH = "検索に一致するものはありません。",
+FURYSCHARACTERTRACKER_THIS_GUIDE_TAKES_ABOUT_TWO_MINUTES = "このガイドは約2分です。いつでも「戻る」「次へ」「スキップ」できます。ここのスイッチはすべて本物で、Character Tracker の設定にも同じものがあります。",
+FURYSCHARACTERTRACKER_HALFWAY_THERE_EVERYTHING_FROM_HERE_ON = "半分まで来ました。ここから先はおまけです: ボードはもう使えます。",
+FURYSCHARACTERTRACKER_THAT_S_THE_WHOLE_TOUR_EVERYTHING = "ツアーはこれで終わりです。ここで見たものはすべて Character Tracker の設定にもあり、機能ごとに欄が分かれています。",
+FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER = "Fury's Character Tracker へようこそ",
+FURYSCHARACTERTRACKER_THIS_ADDON_PUTS_EVERY_CHARACTER_YOU = "このアドオンは、持っているすべてのキャラクターを1つの大きなボードに並べます。誰に依頼が残っているか、誰の研究が終わったか、誰がお金持ちかなどが、1人ずつログインしなくてもわかります。",
+FURYSCHARACTERTRACKER_N1_LOG_IN_ON_EACH_OF = "1. 各キャラクターで一度ログインします。数秒で十分です。アドオンが自動で読み取ります。",
+FURYSCHARACTERTRACKER_N2_TYPE_FCT_IN_CHAT_AND = "2. チャットに /fct と入力してEnterを押します。ボードが開きます。",
+FURYSCHARACTERTRACKER_N3_LOOK_AT_THE_BOARD_ANY = "3. キャラクターの様子を知りたいときは、いつでもボードを見てください。",
+FURYSCHARACTERTRACKER_THAT_S_IT_YOU_NEVER_HAVE = "これだけです。何かを入力する必要はありません。プレイ中、アドオンがボードを最新に保ちます。",
+FURYSCHARACTERTRACKER_HOW_TO_OPEN_THE_BOARD = "ボードの開き方",
+FURYSCHARACTERTRACKER_THERE_ARE_THREE_WAYS_TO_OPEN = "ボードを開く方法は3つあります。好きなものを選んでください。",
+FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND = "1. チャットに /fct と入力してEnterを押す。",
+FURYSCHARACTERTRACKER_N2_SET_A_KEY_PRESS_ESC = "2. キーを設定する: Escを押し、「操作」をクリックしてから Fury's Addons をクリック。Fury's Character Tracker の下で、ボードの横の空欄をクリックして使いたいキーを押します。",
+FURYSCHARACTERTRACKER_N3_CLICK_THE_BUTTON_BELOW_TRY = "3. 下のボタンをクリックする。今試してみてください。ボードがこのガイドの横に開きます。隅のXで閉じるとここに戻ります。",
+FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO = "このガイドの横にキャラクターボードを開きます。\n(/fct でも開けます)",
+FURYSCHARACTERTRACKER_HOW_TO_READ_THE_BOARD = "ボードの読み方",
+FURYSCHARACTERTRACKER_EACH_ROW_IS_ONE_CHARACTER_EACH = "1行が1キャラクターです。上部のタブは「生産」や「所持金」のようにそれぞれ別の内容です。色の意味は次のとおりです。",
+FURYSCHARACTERTRACKER_N1_A_VIOLET_TILE_MEANS_IT = "1. 紫のタイルは最大という意味です。そこでやることはもうありません。",
+FURYSCHARACTERTRACKER_N2_A_BAR_BEHIND_A_NUMBER = "2. 数字の後ろのバーは進み具合を表します。バーが長いほど完了に近いです。",
+FURYSCHARACTERTRACKER_N3_A_DIM_DASH_MEANS_NOT = "3. 薄いダッシュは未着手という意味です。",
+FURYSCHARACTERTRACKER_N4_BLUE_MEANS_SOMETHING_YOU_PICKED = "4. 青はロールのように自分で選んだものです。",
+FURYSCHARACTERTRACKER_N5_AMBER_MEANS_SOMETHING_IS_WAITING = "5. 琥珀色は、完了した研究のように対応を待っているものです。",
+FURYSCHARACTERTRACKER_STUCK_ON_WHAT_SOMETHING_MEANS_REST = "意味がわからないときは？ マウスをその上に置いてください。小さな説明が表示されます。",
+FURYSCHARACTERTRACKER_CLICK_A_COLUMN_TITLE_TO_SORT = "列タイトルをクリックで並べ替え。キャラクター名をクリックで保存内容をすべて表示。行を右クリックでその他の操作。",
+FURYSCHARACTERTRACKER_DIM_ROWS_AT_THE_BOTTOM_ARE = "下部の薄い行は、アドオンがまだ読み取っていないキャラクターです。一度ログインすると明るくなります。",
+FURYSCHARACTERTRACKER_WHAT_EACH_TAB_SHOWS = "各タブの内容",
+FURYSCHARACTERTRACKER_YOU_DON_T_NEED_TO_LEARN = "今日すべてを覚える必要はありません。どこを見ればいいかわかるよう、各タブを1行で紹介します。",
+FURYSCHARACTERTRACKER_OVERVIEW_THE_QUICK_LOOK_HOW_MANY = "概要: ひと目で確認。各キャラクターが最大にしたスキルラインの数。",
+FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_AND_THE_CLASS = "クラス: レベル、種族、各キャラクターが使うクラススキルライン。",
+FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING_2 = "武器、防具、ギルドとAvA、ワールド、生産: 各スキルラインの進み具合。",
+FURYSCHARACTERTRACKER_RESEARCH_CRAFTING_TRAITS_KNOWN_AND_HOW = "研究: 習得済みの生産の特性と、研究完了までの時間。",
+FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL_2 = "デイリー: 依頼や騎乗訓練など、各キャラクターが今日まだできること。",
+FURYSCHARACTERTRACKER_WEEKLY_WHO_RAN_THIS_WEEK_S = "週間: 今週の試練とアリーナを誰がプレイしたか、そしてあなたのスコア。",
+FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_MOTIFS_COMPANIONS_AND_TIME = "コレクション: レシピ、モチーフ、コンパニオン、プレイ時間。",
+FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_SKILL_POINTS = "スキルポイント: まだ獲得していないスキルポイントが隠れている場所。",
+FURYSCHARACTERTRACKER_WALLET_CP_GOLD_OTHER_MONEY_BAG = "所持金とCP: ゴールド、他の通貨、バッグの空き、チャンピオンポイント。",
+FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_NOTES_ON = "ロールと装備: 各キャラクターについての自分のメモと、装備中のセット。",
+FURYSCHARACTERTRACKER_THE_ADDON_CAN_TELL_YOU_IN = "いずれかのキャラクターで何かの準備ができたら、アドオンがチャットで知らせます。このPCの他のアカウントのキャラクターも対象です。スイッチをクリックでオン、もう一度クリックでオフ。",
+FURYSCHARACTERTRACKER_CHAT_LINES_PICK_NONE_IF_YOU = "チャット行: ボードだけで確認してチャットには何も出したくない場合は「なし」を選んでください。",
+FURYSCHARACTERTRACKER_WHEN_YOU_LOG_IN = "ログイン時",
+FURYSCHARACTERTRACKER_TWO_THINGS_THE_ADDON_CAN_DO = "ログインするたびにアドオンができることが2つあります。どちらも任意です。",
+FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT = "不在の間に完了したものをすべてチャット1行で。たくさんのキャラクターをプレイする人に便利です。",
+FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF = "ログインするたびにボードが自動で開きます。好きな人もいれば、邪魔に感じる人もいます。",
+FURYSCHARACTERTRACKER_FUN_EXTRAS_TO_TRY = "試してほしいおまけ機能",
+FURYSCHARACTERTRACKER_UNDER_THE_BOARD_ARE_A_FEW = "ボードの下にいくつかボタンがあります。おすすめはこちら。ボタンをクリックして今試してみてください。",
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS = "研究タイマー: 全キャラクターの進行中の研究を、早く終わる順に。",
+FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS = "研究タイマーを表示",
+FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO = "研究タイマーのウィンドウを開きます。\n(/fct timers や割り当てたキーでも開けます)",
+FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON = "自慢カード: 最高記録を1画面に、スクリーンショット用。友達に見せましょう。",
+FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD = "自慢カードを表示",
+FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT = "自慢カードを開きます。\n(/fct brag や割り当てたキーでも開けます)",
+FURYSCHARACTERTRACKER_COPY_FOR_DISCORD_UNDER_THE_BOARD = "Discord用にコピー (ボードの下): 表示中のタブをテキストに。選択済みの状態で開きます。Ctrl+Cを押して、どこにでも貼り付けてください。",
+FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_THE_BUTTON_AT_THE = "他のアカウント: ボード右上のボタンで、表示するアカウントとサーバーを選びます。",
+FURYSCHARACTERTRACKER_PICK_WHAT_TO_TRACK_OPTIONAL = "追跡する対象を選ぶ (任意)",
+FURYSCHARACTERTRACKER_DON_T_WANT_EVERY_TAB_OR = "すべてのタブやキャラクターは要りませんか？ 一部をオフにできます。オフにしたタブやキャラクターは一切読み取らないので、アドオンの処理もさらに減ります。",
+FURYSCHARACTERTRACKER_N1_OPEN_CHARACTER_TRACKER_SETTINGS_BUTTON = "1. Character Tracker の設定を開く (最後のステップのボタン、または /fct settings)。",
+FURYSCHARACTERTRACKER_N2_CLICK_THE_TABS_TO_TRACK = "2. 「追跡するタブ」欄をクリック。使わないタブのチェックを外します。",
+FURYSCHARACTERTRACKER_N3_CLICK_THE_CHARACTERS_TO_TRACK = "3. 「追跡するキャラクター」欄をクリック。ボードに載せたくないキャラクターのチェックを外します。",
+FURYSCHARACTERTRACKER_EVERYTHING_STARTS_ON_SO_YOU_ONLY = "最初はすべてオンなので、減らしたいときだけ必要です。",
+FURYSCHARACTERTRACKER_WINDOWS_TOOLS_OPTIONAL = "Windowsツール (任意)",
+FURYSCHARACTERTRACKER_WANT_TO_SEE_YOUR_BOARD_WITH = "ゲームを閉じたままボードを見たり、Excelに取り込んだりしたいですか？ そのためのWindowsツールです。ゲームの外で動くため、別の無料ダウンロードになっています。ボードを使うだけなら不要です。",
+FURYSCHARACTERTRACKER_N1_DOWNLOAD_THE_ZIP_AND_UNZIP = "1. zipをダウンロードして、任意のフォルダー (例: Documents\\Elder Scrolls Online) に解凍します。",
+FURYSCHARACTERTRACKER_N2_DOUBLE_CLICK_OPEN_OFFLINE_VIEWER = "2. Open Offline Viewer.cmd をダブルクリック。Webブラウザでボードが開きます。",
+FURYSCHARACTERTRACKER_N3_IN_THE_VIEWER_CLICK_SAVE = "3. ビューアーで「Save for Excel」をクリックすると、Excelで開けるファイルを作成します。",
+FURYSCHARACTERTRACKER_YOU_TURNED_NO_EXTRAS_ON_AND = "おまけ機能はどれもオンにしていませんが、それで大丈夫です: ボードはなくても動きます。やはり通知が欲しい場合は「戻る」をクリックしてください。",
+FURYSCHARACTERTRACKER_YOU_TURNED_ON_OF_NOTHING_HERE = "%d / %d をオンにしました: %s。ここではリロードは不要です。",
+FURYSCHARACTERTRACKER_NEXT_LOG_IN_ON_EACH_OF = "次は: 各キャラクターで一度ログインしてから、/fct と入力して全員を確認してください。",
+FURYSCHARACTERTRACKER_OPENS_CHARACTER_TRACKER_SETTINGS_WHERE_EVERY = "Character Tracker の設定を開きます。機能ごとに欄があり、詳細をすべて確認できます。\n(/fct settings でも開けます)",
+FURYSCHARACTERTRACKER_ONE_PAGE_ON_READING_THE_BOARD = "ボードの読み方を1ページで: 色、各タブの用途など。\n(/fct guide でも開けます)",
+FURYSCHARACTERTRACKER_WANT_THIS_GUIDE_AGAIN_LATER_CLICK = "後でこのガイドをもう一度見たいときは、ボードのタイトルバーの「ここから開始」をクリックするか、/fct start と入力してください。",
+FURYSCHARACTERTRACKER_FURY_S_CHARACTER_TRACKER_START_HERE = "Fury's Character Tracker: ここから開始",
+FURYSCHARACTERTRACKER_ACCOUNT_YOU = "%s  (あなた)",
+FURYSCHARACTERTRACKER_NONE = "(なし)",
+FURYSCHARACTERTRACKER_DETAILS_FOR_NAME = "%s の詳細",
+FURYSCHARACTERTRACKER_EDIT_THE_NOTE = "メモを編集",
+FURYSCHARACTERTRACKER_WRITE_A_NOTE = "メモを書く",
+FURYSCHARACTERTRACKER_COPY_NAME_FOR_DISCORD = "%s をDiscord用にコピー",
+FURYSCHARACTERTRACKER_MOVE_UP = "上に移動",
+FURYSCHARACTERTRACKER_MOVE_DOWN = "下に移動",
+FURYSCHARACTERTRACKER_MOVE_TO_THE_TOP = "一番上に移動",
+FURYSCHARACTERTRACKER_MOVE_TO_THE_BOTTOM = "一番下に移動",
+FURYSCHARACTERTRACKER_REMOVE_NAME_FROM_THE_BOARD = "%s をボードから外す",
+FURYSCHARACTERTRACKER_TURNED_OFF_IT_LEFT_THE_BOARD = "%s をオフにしました: ボードから外れ、ログインしても読み取られません。Character Tracker の設定 > 追跡するキャラクター でオンに戻せます。",
+FURYSCHARACTERTRACKER_ACCOUNT_2 = "アカウント: ",
+FURYSCHARACTERTRACKER_N_DAYS_SAVED_ONE_FOR_EVERY_DAY = "%d日分を保存済み (このキャラクターをプレイした日ごとに1つ)。",
+FURYSCHARACTERTRACKER_PICK_HEALER = "ヒーラー",
+FURYSCHARACTERTRACKER_PICK_DPS = "DPS",
+FURYSCHARACTERTRACKER_PICK_TANK_DPS = "タンク/DPS",
+FURYSCHARACTERTRACKER_PICK_TANK_HEALER = "タンク/ヒーラー",
+FURYSCHARACTERTRACKER_PICK_DPS_HEALER = "DPS/ヒーラー",
+FURYSCHARACTERTRACKER_PICK_TANK_HEALER_DPS = "タンク/ヒーラー/DPS",
+FURYSCHARACTERTRACKER_PICK_TRIAL_SET = "試練セット",
+FURYSCHARACTERTRACKER_PICK_CRAFTED_SET = "クラフトセット",
+FURYSCHARACTERTRACKER_PICK_OVERLAND_SET = "フィールドセット",
+FURYSCHARACTERTRACKER_PICK_MIXED = "混合",
+FURYSCHARACTERTRACKER_PICK_NONE = "なし",
+FURYSCHARACTERTRACKER_PICK_ALTMER = "アルトマー",
+FURYSCHARACTERTRACKER_PICK_ARGONIAN = "アルゴニアン",
+FURYSCHARACTERTRACKER_PICK_BOSMER = "ボズマー",
+FURYSCHARACTERTRACKER_PICK_BRETON = "ブレトン",
+FURYSCHARACTERTRACKER_PICK_DARK_ELF = "ダークエルフ",
+FURYSCHARACTERTRACKER_PICK_IMPERIAL = "インペリアル",
+FURYSCHARACTERTRACKER_PICK_KHAJIIT = "カジート",
+FURYSCHARACTERTRACKER_PICK_NORD = "ノルド",
+FURYSCHARACTERTRACKER_PICK_ORC = "オーク",
+FURYSCHARACTERTRACKER_PICK_REDGUARD = "レッドガード",
+FURYSCHARACTERTRACKER_LINE_TWO_HANDED = "両手武器",
+FURYSCHARACTERTRACKER_LINE_ONE_HAND_AND_SHIELD = "片手武器と盾",
+FURYSCHARACTERTRACKER_LINE_DUAL_WIELD = "二刀流",
+FURYSCHARACTERTRACKER_LINE_DESTRUCTION_STAFF = "破壊の杖",
+FURYSCHARACTERTRACKER_LINE_RESTORATION_STAFF = "回復の杖",
+FURYSCHARACTERTRACKER_LINE_LIGHT_ARMOR = "軽装鎧",
+FURYSCHARACTERTRACKER_LINE_MEDIUM_ARMOR = "中装鎧",
+FURYSCHARACTERTRACKER_LINE_HEAVY_ARMOR = "重装鎧",
+FURYSCHARACTERTRACKER_LINE_DARK_BROTHERHOOD = "闇の一党",
+FURYSCHARACTERTRACKER_LINE_FIGHTERS_GUILD = "戦士ギルド",
+FURYSCHARACTERTRACKER_LINE_MAGES_GUILD = "魔術師ギルド",
+FURYSCHARACTERTRACKER_LINE_PSIJIC_ORDER = "サイジック会",
+FURYSCHARACTERTRACKER_LINE_THIEVES_GUILD = "盗賊ギルド",
+FURYSCHARACTERTRACKER_LINE_UNDAUNTED = "アンドーンテッド",
+FURYSCHARACTERTRACKER_LINE_ASSAULT = "突撃",
+FURYSCHARACTERTRACKER_LINE_EXCAVATION = "発掘",
+FURYSCHARACTERTRACKER_KIND_DAILY = "デイリー",
+FURYSCHARACTERTRACKER_KIND_WEEKLY = "ウィークリー",
 -- 2026.12.19.04: ESO theme wording (the maxed tile is light grey, your pick is white)
-SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "|c%s明るい|rタイル 最大  ·  バー = 進み具合  ·  |c%s-|r なし  ·  |c%s白|r 自分の選択  ·  |c%s琥珀色|r 対応待ち  ·  名前をクリックで詳細  ·  右クリックでメニュー", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "明るいタイル = 最大。   数字の後ろのバー = 進み具合。   薄いダッシュ = 未着手。   白 = 自分で選んだもの。   琥珀色 = 対応待ち。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. 明るいタイルは最大という意味です。そこでやることはもうありません。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. 白はロールのように自分で選んだものです。", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "<<1>>キャラクターで研究完了: <<2>>", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "<<1>>キャラクターで騎乗訓練の準備完了: <<2>>", 1)
+FURYSCHARACTERTRACKER_LEGEND_ESO = "|c%s明るい|rタイル 最大  ·  バー = 進み具合  ·  |c%s-|r なし  ·  |c%s白|r 自分の選択  ·  |c%s琥珀色|r 対応待ち  ·  名前をクリックで詳細  ·  右クリックでメニュー",
+FURYSCHARACTERTRACKER_TILE_LINE_ESO = "明るいタイル = 最大。   数字の後ろのバー = 進み具合。   薄いダッシュ = 未着手。   白 = 自分で選んだもの。   琥珀色 = 対応待ち。",
+FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO = "1. 明るいタイルは最大という意味です。そこでやることはもうありません。",
+FURYSCHARACTERTRACKER_N4_WHITE_ESO = "4. 白はロールのように自分で選んだものです。",
+FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH = "<<1>>キャラクターで研究完了: <<2>>",
+FURYSCHARACTERTRACKER_RIDING_READY_BATCH = "<<1>>キャラクターで騎乗訓練の準備完了: <<2>>",
+}
+for id, text in pairs(strings) do SafeAddString(_G[id], text, 1) end

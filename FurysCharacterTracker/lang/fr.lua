@@ -1,829 +1,791 @@
--- FurysCharacterTracker: French texts. Each line replaces the English text in lang/en.lua.
+-- FurysCharacterTracker: French texts. Each line replaces the English text in lang/strings.lua.
 -- Machine translation, checked by hand where possible. Better wording is welcome.
 
-SafeAddString(SI_BINDING_NAME_FURYCT_WINDOW, "Ouvrir/fermer le tableau", 1)
-SafeAddString(SI_BINDING_NAME_FURYCT_BRAG, "Ouvrir/fermer le palmarès", 1)
-SafeAddString(SI_BINDING_NAME_FURYCT_TIMERS, "Ouvrir/fermer les minuteurs de recherche", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL, "Niveau %s %s %s  ·  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT, "Sur ce compte", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAXED_ON, "Au max sur", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTER, "personnage", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_AS_SAVED_AT_ITS_LAST_LOGOUT, "%s tel qu'enregistré à sa dernière déconnexion", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AS_SAVED, "%s tel qu'enregistré %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LOG_IN_ON_THAT_ACCOUNT_TO, "connectez-vous sur ce compte pour le mettre à jour", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_READ_YET_THIS_CHARACTER_IS, "Rien n'a encore été lu. Ce personnage est lu quelques secondes après votre connexion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION, "%d lus pour la dernière fois par une ancienne version : connectez-vous une fois sur chacun pour remplir les nouvelles colonnes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS, "%d pas encore lus (les lignes grisées)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS_LOG_IN, "%d pas encore lus (les lignes grisées) : connectez-vous une fois sur chacun", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_THIS_ACCOUNT_IS, "tous les personnages de ce compte sont ici", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_UNREAD_LISTS_THE_OUT_OF, "/fct unread liste ceux qui ne sont plus à jour", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITS_RESET_AT_YOUR_TIME, "  ·  réinitialisation des commandes à %s (votre heure)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_YET_ONE_LINE, "  ·  rien à comparer pour l'instant : une ligne est enregistrée pour chaque jour où vous jouez un personnage, et ses gains s'affichent ici dès le lendemain", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME, "%s  ·  Niveau %s %s %s  ·  %s  ·  lu dans le jeu %s (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROGRESS, "Progression", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_TURN_IT, "[ %s ]  %s : %s  Cliquez pour régler sur %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ON, "ACTIVÉ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OFF, "désactivé", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ON_2, "activé", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N4_ALERTS, "4. Alertes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ADDON_ABOUT_CLICK_FOR_ITS_ESOUI_PAGE, "%s : %s  Cliquez pour ouvrir sa page ESOUI (le jeu demande d'abord confirmation).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS, "Comment fonctionne le tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_START_HERE, "Commencer ici", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_FROM_THE, "rouvrez cette page depuis la dernière étape de Commencer ici, ou avec /fct guide", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_WITH_THE, "rouvrez cette page avec le bouton Commencer ici du tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_TO_SHOW_EVERY_CHARACTER_HERE, "Rien à afficher : chaque personnage ici connaît tous les traits, ou aucun n'a encore été lu (connectez-vous une fois sur chacun).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCHING_1_SLOT_FREE, "%d en recherche  ·  1 emplacement libre", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCHING_N_SLOTS_FREE, "%d en recherche  ·  %d emplacements libres", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_SLOT_FREE, "1 emplacement libre", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NAME_1_SLOT_CRAFTS, "%s : 1 emplacement (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AS_SAVED_AT_THAT_ACCOUNT_S, "  ·  tel qu'enregistré à la dernière déconnexion de ce compte", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE, "Terminé", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOT_FREE_START_MORE, "emplacement libre : lancez-en d'autres", 1)
-SafeAddString(FURYSCHARACTERTRACKER_IDLE, "Inactif", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_RESEARCHING, "aucune recherche en cours", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YEARS_NONSTOP, "%.1f ans, sans interruption", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAYS_NONSTOP, "%s jours, sans interruption", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOURS_PLAYED, "Heures jouées", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHAMPION_POINTS, "Points de champion", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_N_ACCOUNT_WIDE, "sur %s, pour tout le compte", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_N_TRACKED, "sur %s suivies", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_N_STICKER_BOOK, "sur %s (collection d'ensembles)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_N, "sur %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LOG_IN_TO_READ, "connectez-vous pour lire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOST_ACHIEVEMENT_POINTS, "Le plus de points de succès", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED, "Points de compétence gagnés", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACROSS_1_CHARACTER, "répartis sur 1 personnage", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACROSS_N_CHARACTERS, "répartis sur %d personnages", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_MAXED, "Lignes de compétences au max", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS_RESEARCHED, "Traits recherchés", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KNOW_EVERY_TRAIT, "%d connaissent tous les traits", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTERS, "Grands maîtres artisans", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N7_CRAFTS_AT_50_EVERY_TRAIT, "7 métiers à 50 + tous les traits", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VAMPIRE_WEREWOLF, "Vampire + Loup-garou", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BOTH_LINES_MAXED, "les deux lignes au max", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIBING_COMPLETE, "Écriture complète", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_GRIMOIRE_AND_SCRIPT, "tous les grimoires et scripts", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_COMPANIONS, "Tous les compagnons", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_ONE_UNLOCKED, "tous débloqués", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_MAXED, "Équitation au max", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY, "vitesse, vigueur, charge", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOST_RECIPES_KNOWN, "Le plus de recettes connues", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOST_FURNISHING_PLANS, "Le plus de plans d'ameublement", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOST_MOTIF_STYLES, "Le plus de styles de motifs", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SET_ITEMS_COLLECTED, "Objets d'ensemble collectés", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OUTFIT_STYLES, "Styles de tenue", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ, "%d personnages lus sur %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ_FCT_UNREAD, "%d personnages lus sur %d (/fct unread)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_CLASSES, "%s  ·  %d classes sur %d  ·  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CLASS_EVERY_ROLE, "Toutes les classes. Tous les rôles.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASSES_ROLES, "Classes et rôles", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_PRESS_CTRL_C_TO_COPY, "%s caractères. Appuyez sur Ctrl+C pour copier, puis collez dans Discord.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_MORE_THAN_THE_ONE_DISCORD, "%s caractères : plus que les %s qu'un message Discord accepte sans Nitro. Collez-le en deux parties, ou copiez un onglet moins large.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_2, "**%s**  ·  Niveau %s %s %s  ·  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLE_PICK, "Rôle : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS, "%s / %s points de compétence", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_ACHIEVEMENT_POINTS, "%s points de succès", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_HOURS, "%s heures", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINES_MAXED_LIST, "Lignes au max : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_RIDING_COMPANIONS, "Recherche %s / %s  ·  Équitation %s / %s  ·  Compagnons %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEARING_SETS, "Porte : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTE_TEXT, "Note : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN, "Appuyez sur Ctrl+C pour copier, puis collez dans Discord.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLE_2, "Rôle", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DPS_GEAR, "Équip. DPS", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TANK_HEALER_GEAR, "Équip. tank/soigneur", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PLANNED_RACE, "Race prévue", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION_2, "%d lus pour la dernière fois par une ancienne version, les nouvelles colonnes montrent donc un tiret (connectez-vous une fois sur chacun) : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_1_CHARACTER_ON_THIS_ACCOUNT_WERE_READ, "Tout est à jour : 1 personnage sur ce compte, lu au cours des %d derniers jours. Rien à faire.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_N_CHARACTERS_ON_THIS_ACCOUNT_WERE_READ, "Tout est à jour : %d personnages sur ce compte, lus au cours des %d derniers jours. Rien à faire.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEVER_READ_LOG_IN_ON_EACH, "%d jamais lus (connectez-vous quelques secondes sur chacun) : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_IN_DAYS_OLDEST_FIRST, "%d non lus depuis %d jours, les plus anciens d'abord : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_D_H, "%d j %d h", 1)
-SafeAddString(FURYSCHARACTERTRACKER_H_M, "%d h %d min", 1)
-SafeAddString(FURYSCHARACTERTRACKER_M, "%d min", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEVER, "jamais", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TODAY, "aujourd'hui", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YESTERDAY, "hier", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_DAYS_AGO, "il y a %s jours", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEAPONS, "Armes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2H, "2M", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1H_S, "1M+B", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DW, "2 armes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BOW, "Arc", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DESTRO, "Destru", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESTO, "Rétab.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ARMOR, "Armure", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LIGHT, "Légère", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MEDIUM, "Moyenne", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HEAVY, "Lourde", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GUILDS_AVA, "Guildes et AvA", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GUILDS, "Guildes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DARK_BRO, "Confrérie", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FIGHTERS, "Guerriers", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAGES, "Mages", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PSIJIC, "Psijique", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIEVES, "Voleurs", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNDAUNTED, "Indomptables", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR, "Guerre d'Alliance", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WORLD, "Monde", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ANTIQUITIES, "Antiquités", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SOUL_MAGIC, "Magie des âmes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEGERDEMAIN, "Escroquerie", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VAMPIRE, "Vampire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEREWOLF, "Loup-garou", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFTING, "Artisanat", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SMITH, "Forg.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLOTH, "Cout.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WOOD, "Bois", 1)
-SafeAddString(FURYSCHARACTERTRACKER_JEWELRY, "Joaill.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALCHEMY, "Alchimie", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ENCHANT, "Enchant.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROVIS, "Cuis.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BLACKSMITHING, "Forge", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLOTHING, "Couture", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ENCHANTING, "Enchantement", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROVISIONING, "Cuisine", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WOODWORKING, "Travail du bois", 1)
-SafeAddString(FURYSCHARACTERTRACKER_JEWELRY_CRAFTING, "Joaillerie", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VIOLET_MAXED_BAR_HOW_FAR_ALONG, "|cA08CFFViolet|r au max  ·  barre = avancement  ·  |c8A86B0-|r rien  ·  |c5CC2FFbleu|r votre choix  ·  |cFFC857ambre|r vous attend  ·  cliquez sur un nom pour les détails  ·  clic droit pour le menu", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON, "Pas encore lu. Connectez-vous une fois sur ce personnage et sa ligne se remplit.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_2, "Pas encore lu. Connectez-vous une fois sur ce personnage, quelques secondes suffisent, et l'addon lit tout ce qui le concerne.\nClic droit pour le retirer du tableau.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN, "Cliquez pour trier selon cette colonne. Cliquez encore pour inverser, une troisième fois pour votre propre ordre.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SEARCH, "Rechercher", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TYPE_PART_OF_A_NAME_OR, "Tapez une partie d'un nom, ou n'importe quoi qu'affiche une colonne de cet onglet, pour ne montrer que ces personnages.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_ACCOUNT_AND_MEGASERVER_ON_THE, "Le compte et le mégaserveur affichés sur le tableau. Chaque compte qui joue sur ce PC apparaît ici après s'être connecté une fois avec l'addon activé.\nLes autres comptes montrent ce qu'ils ont enregistré à leur dernière déconnexion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SETTINGS_ALSO_SETTINGS_ADDONS_FURY_S, "Réglages\n(aussi Réglages > Extensions > Fury's Character Tracker, ou /fct settings)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEW_HERE_A_SHORT_GUIDE_THROUGH, "Nouveau ici ? Un court guide pour la première configuration : mettre vos personnages sur le tableau, les alertes et ce qui se passe à la connexion.\n(aussi /fct start)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS, "Minuteurs de recherche", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_RESEARCH_SLOT_ON_THIS_ACCOUNT, "Chaque emplacement de recherche de ce compte : ce qui est en recherche, le temps restant et les emplacements libres.\n(aussi /fct timers)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BRAG_CARD, "Palmarès", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOUR_ROSTER_S_BEST_NUMBERS_ON, "Les meilleurs chiffres de vos personnages sur une seule carte, à la bonne taille pour une capture d'écran à partager sur Discord.\n(aussi /fct brag)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COPY_FOR_DISCORD, "Copier pour Discord", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_TAB_YOU_ARE_LOOKING_AT, "L'onglet que vous regardez sous forme de texte, prêt à coller dans Discord.\nIl s'ouvre déjà sélectionné : appuyez sur Ctrl+C, puis collez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL, "Exporter vers Excel", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_FREE, "Enregistre le tableau pour les outils Windows gratuits, qui écrivent le fichier Excel. Cela recharge l'interface, et vous demande d'abord.\nSans rechargement : la visionneuse hors ligne des outils Windows a son propre bouton Enregistrer pour Excel.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READ_THIS_CHARACTER, "Lire ce personnage", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READS_THE_CHARACTER_YOU_ARE_ON, "Lit le personnage sur lequel vous êtes en ce moment. Cela se fait aussi tout seul à la connexion et après une progression.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_SAVES_THE_BOARD_AND_RELOADS_THE_UI, "Ceci enregistre le tableau et recharge l'interface (quelques secondes, comme /reloadui).\n\nLe fichier lui-même est écrit par les outils Windows gratuits. Obtenez-les avec /fct tools, puis, au choix, ouvrez la visionneuse hors ligne et cliquez sur Enregistrer pour Excel (aucun rechargement nécessaire), ou double-cliquez une fois sur Turn On Auto Export.cmd dans le dossier des outils Windows (c'est un fichier dans ce dossier, pas un réglage en jeu) et ESO Characters.csv apparaît dans Documents\\Elder Scrolls Online après le rechargement.\n\nRecharger maintenant ?", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVED_1_CHARACTER_FOR_EXPORT, "Export enregistré : 1 personnage. Si vous avez lancé Turn On Auto Export.cmd depuis le dossier des outils Windows, ESO Characters.csv sera dans Documents\\Elder Scrolls Online dans quelques secondes. Sinon, ouvrez la visionneuse hors ligne et cliquez sur Enregistrer pour Excel.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVED_N_CHARACTERS_FOR_EXPORT, "Export enregistré : %d personnages. Si vous avez lancé Turn On Auto Export.cmd depuis le dossier des outils Windows, ESO Characters.csv sera dans Documents\\Elder Scrolls Online dans quelques secondes. Sinon, ouvrez la visionneuse hors ligne et cliquez sur Enregistrer pour Excel.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_OPEN_THE_BOARD_ALSO_ON, "/fct  ouvrir le tableau (aussi avec une touche : Commandes > Touches > Fury's Character Tracker)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_START_THE_START_HERE_GUIDE, "/fct start  le guide Commencer ici : la première configuration, étape par étape", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_GUIDE_HOW_THE_BOARD_WORKS, "/fct guide  comment fonctionne le tableau, en une page", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_OVERVIEW_CLASS_WEAPONS_ARMOR_GUILDS, "/fct overview, class, weapons, armor, guilds, world, crafting, traits, daily, weekly, collections, points, wallet, progress, sets  ouvrir un onglet", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_BRAG_THE_BRAG_CARD_YOUR, "/fct brag  le palmarès : vos meilleurs chiffres sur un seul écran, pour une capture d'écran", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_TIMERS_RESEARCH_TIMERS_WINDOW_WHAT, "/fct timers  fenêtre des minuteurs de recherche : ce que chaque personnage recherche et le temps restant", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_RESEARCH_RESEARCH_SLOTS_AND_TIMERS, "/fct research  emplacements et minuteurs de recherche dans le chat", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_SETTINGS_OPEN_THE_SETTINGS_PAGE, "/fct settings  ouvrir la page des réglages (ou l'engrenage du tableau)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_ALERTS_ON_OFF_CHAT_LINE, "/fct alerts on | off  ligne de chat quand une recherche ou une leçon d'équitation est prête sur n'importe quel personnage", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_UNREAD_CHARACTERS_NEVER_READ_OR, "/fct unread  personnages jamais lus, ou non lus depuis 7 jours (/fct unread 30 pour 30 jours)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_SCAN_READ_THIS_CHARACTER_AGAIN, "/fct scan  relire ce personnage maintenant", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_EXPORT_EXPORT_TO_EXCEL_ASKS, "/fct export  exporter vers Excel (demande d'abord, puis recharge l'interface ; les outils Windows écrivent le fichier)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FCT_TOOLS_GET_THE_WINDOWS_TOOLS, "/fct tools  obtenir les outils Windows (visionneuse hors ligne, export Excel) depuis GitHub", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_GET_YOUR_CHARACTERS_ON_THE, "1. Mettre vos personnages sur le tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LOG_IN_ON_EACH_CHARACTER_ONCE, "Connectez-vous une fois sur chaque personnage. Quelques secondes suffisent : l'addon le lit juste après la connexion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE, "Les personnages pas encore lus sont les lignes grisées en bas du tableau. /fct unread les liste dans le chat.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE_2, "Les personnages pas encore lus sont les lignes grisées en bas du tableau.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AFTER_THAT_A_CHARACTER_UPDATES_BY, "Ensuite, un personnage se met à jour tout seul chaque fois que vous le jouez. Rien à cliquer.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_GAME_SAVES_WHEN_YOU_LOG, "Le jeu enregistre quand vous vous déconnectez ou rechargez l'interface. Rouvrez ensuite la visionneuse hors ligne pour voir les nouveautés.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_READ_THE_BOARD, "2. Lire le tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VIOLET_TILE_MAXED_A_BAR_BEHIND, "Tuile violette = au max.   Barre derrière un nombre = avancement.   Tiret grisé = pas commencé.   Bleu = votre propre choix.   Ambre = vous attend.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOVER_ANY_CELL_OR_ANY_COLUMN, "Survolez n'importe quelle cellule, ou n'importe quel titre de colonne, pour savoir ce qu'il signifie. Cliquez sur un titre de colonne pour trier.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED, "Cliquez sur un personnage pour tout ce qui est enregistré à son sujet. Clic droit sur une ligne pour son menu : détails, monter ou descendre, note, copier, retirer.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED_2, "Cliquez sur un personnage pour tout ce qui est enregistré à son sujet. Clic droit sur une ligne pour la copier pour Discord. Les choix, les notes et l'ordre des lignes se modifient en jeu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BOTTOM_ROW_COUNTS_HOW_MANY, "La ligne du bas compte combien de personnages ont chaque colonne au max.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_THE_TABS, "3. Les onglets", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OVERVIEW_HOW_MANY_SKILL_LINES_OF, "Vue d'ensemble : combien de lignes de compétences de chaque type sont au max, avec les points de compétence, la recherche et l'équitation.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_ALLIANCE_THE_THREE, "Classe : niveau, race, alliance, les trois lignes de compétences de classe que chaque personnage utilise, et les autres lignes de classe qu'il a entraînées.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING, "Armes, Armure, Guildes et AvA, Monde, Artisanat : le rang de chaque ligne de compétences.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TRAITS_KNOWN_IN_EACH_CRAFT, "Recherche : traits connus dans chaque métier, emplacements de recherche utilisés, temps avant la fin de la prochaine.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL, "Quotidien : ce que chaque personnage peut encore faire aujourd'hui. Commandes d'artisanat, leçon d'équitation, emplacements de recherche libres, et le premier donjon aléatoire, champ de bataille et partie de Récits de Gloires du jour (récompense et gros bonus d'XP).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_THE_WEEKLY_LEADERBOARDS_THE_WEEKLY, "Hebdomadaire : les classements hebdomadaires (l'épreuve et l'arène de la semaine, nommées dans les titres de colonne, l'Archive infinie, les champs de bataille). Chaque ligne montre qui a fait quoi ; la ligne du bas est le meilleur score et la place du compte. Ambre = hors du top 500, là où vont les récompenses.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_FURNISHING_PLANS_MOTIFS_SCRI, "Collections : recettes, plans d'ameublement, motifs, écriture, compagnons et heures jouées.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_POINTS_STILL, "Points de compétence : où se trouvent les points restant à gagner : éclats célestes, événements de groupe des donjons publics, rang de Guerre d'Alliance.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WALLET_CP_GOLD_AND_OTHER_CURRENCIES, "Bourse et PC : or et autres monnaies, place dans le sac, points de champion. La banque est sur la ligne au-dessus.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROGRESS_WHAT_EACH_CHARACTER_GAINED_IN, "Progression : ce que chaque personnage a gagné au cours des 7 et 30 derniers jours.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_ROLE_GEAR, "Rôles et équipement : vos propres choix de rôle, d'équipement et de race, une note, et les ensembles que porte chaque personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N4_ALERTS_EVERYTHING_STARTS_TURNED_OFF, "4. Alertes : tout est désactivé au départ. Cliquez sur une ligne pour la basculer.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N5_MORE, "5. Plus", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR, "Minuteurs de recherche, Palmarès, Copier pour Discord : des boutons sous le tableau. L'engrenage en haut ouvre les Réglages.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR_2, "Minuteurs de recherche, Palmarès, Copier pour Discord et Enregistrer pour Excel : des boutons sous le tableau.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KEYS_FOR_THE_BOARD_AND_ITS, "Touches pour le tableau et ses fenêtres : Commandes > Touches > Fury's Character Tracker.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_ON_THIS_PC_THE, "Autres comptes sur ce PC : le bouton en haut à droite du tableau passe de l'un à l'autre.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OFFLINE_VIEWER_AND_EXCEL_EXPORT_THE, "Visionneuse hors ligne et export Excel : les outils Windows gratuits. Cliquez ici pour les obtenir (le jeu demande d'abord).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALERTS_ARE_SWITCHED_IN_GAME_THE, "Les alertes se règlent en jeu : la page Commencer ici, ou Réglages > Extensions > Fury's Character Tracker.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_FINISHED, "Recherche terminée", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_RESEARCH_FINISHES, "une ligne de chat quand une recherche se termine sur n'importe quel personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY, "Leçon d'équitation disponible", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_A_CHARACTER, "une ligne de chat quand un personnage peut prendre sa prochaine leçon.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUMMARY_AT_LOGIN, "Résumé à la connexion", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ONE_CHAT_LINE_NAMING_WHAT_FINISHED, "une ligne de chat qui nomme ce qui s'est terminé pendant votre absence.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD_AT_LOGIN, "Ouvrir le tableau à la connexion", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BOARD_IS_ON_SCREEN_EVERY, "le tableau s'affiche à chaque connexion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OVERVIEW, "Vue d'ensemble", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERYTHING_AT_A_GLANCE_HOW_MANY, "Tout en un coup d'œil : combien de lignes de chaque groupe sont au max.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS, "Classe", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHO_EACH_CHARACTER_IS_LEVEL_RACE, "Qui est chaque personnage : niveau, race et alliance, les trois lignes de compétences de classe qu'il utilise, s'il s'agit d'un build de classe pure ou d'une sous-classe, et les autres lignes de classe qu'il a entraînées.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_RANK_OF_EVERY_WEAPON_SKILL, "Le rang de chaque ligne de compétences d'arme. Le rang maximum est 50.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_RANK_OF_THE_THREE_ARMOR, "Le rang des trois lignes de compétences d'armure. Le rang maximum est 50.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GUILD_AND_ALLIANCE_WAR_SKILL_LINES, "Lignes de compétences de guilde et de Guerre d'Alliance. Chacune a son propre rang maximum : survolez un titre de colonne.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WORLD_SKILL_LINES_SUCH_AS_LEGERDEMAIN, "Lignes de compétences du monde comme Escroquerie, Magie des âmes et Vampire, et la écriture.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_RANK_OF_THE_SEVEN_CRAFTING, "Le rang des sept lignes de compétences d'artisanat, et les traits recherchés.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH, "Recherche", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS_KNOWN_AND_MISSING_PER_CRAFT, "Traits connus et manquants par métier, emplacements et minuteurs de recherche. Survolez un métier pour les détails.\nMinuteurs de recherche (bouton en dessous, ou /fct timers) liste chaque recherche avec son temps restant.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY, "Quotidien", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_CAN_STILL_DO, "Ce que chaque personnage peut encore faire aujourd'hui : commandes d'artisanat depuis la réinitialisation du jour, la leçon d'équitation, les emplacements de recherche libres, et le premier donjon aléatoire, champ de bataille et match de Récits de Gloires du jour (récompense et gros bonus d'XP).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY, "Hebdomadaire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ACCOUNT, "Ce compte", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_WEEKLY_LEADERBOARDS_WHICH_CHARACTERS_RAN, "Les classements hebdomadaires : quels personnages ont fait l'épreuve de la semaine, l'arène de la semaine et l'Archive infinie, et sur la ligne du bas le meilleur score et la place de ce compte dans chacun, avec les champs de bataille. En plus, le palier de récompense de Cyrodiil par personnage.\nAmbre = un score hors du top 500, là où vont les récompenses : il faut une meilleure partie.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COLLECTIONS, "Collections", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING, "Recettes, plans d'ameublement, motifs, écriture, équitation, compagnons et temps de jeu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_2, "Points de compétence", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHERE_THE_SKILL_POINTS_STILL_TO, "Où se trouvent les points de compétence restant à gagner : éclats célestes, événements de groupe des donjons publics et rang de Guerre d'Alliance.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WALLET_CP, "Bourse et PC", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TOTAL, "Total", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GOLD_TEL_VAR_ALLIANCE_POINTS_WRIT, "Or, Tel Var, points d'Alliance, bons de commande et place dans le sac par personnage, et points de champion dépensés par arbre.\nLa ligne au-dessus des colonnes montre la banque et ce que tout le compte partage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_GAINED_IN_THE, "Ce que chaque personnage a gagné au cours des 7 et 30 derniers jours : or, heures jouées, points de compétence, points de succès et traits.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLES_GEAR, "Rôles et équipement", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOUR_OWN_PICKS_AND_NOTE_PER, "Vos propres choix et une note par personnage, et les ensembles que chacun porte. Cliquez sur une cellule bleue pour la modifier.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE, "Recherche terminée : %s%s, %s %s (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2, "Leçon d'équitation disponible : %s%s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALERTS_ON_A_CHAT_LINE_WHEN_RESEARCH, "Alertes activées : une ligne de chat quand une recherche ou une leçon d'équitation est prête sur n'importe quel personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALERTS_OFF_A_CHAT_LINE_WHEN_RESEARCH, "Alertes désactivées : une ligne de chat quand une recherche ou une leçon d'équitation est prête sur n'importe quel personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_FINISHED_ON_FCT_RESEARCH_FOR, "Recherche terminée sur %s. /fct research pour les détails.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY_ON, "Leçon d'équitation disponible sur %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EXPORT_AND_RELOAD, "Exporter et recharger", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UPDATED, "Mis à jour %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_IS_TURNED_OFF_IN_CHARACTER_TRACKER, "%s est désactivé dans les réglages de Character Tracker > Personnages à suivre.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_V_COMMANDS, "Commandes de %s v%s :", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITS_OPEN_TODAY, "Commandes ouvertes aujourd'hui", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_WRITS_DONE_TODAY, "Toutes les commandes faites aujourd'hui", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_WRIT_OPEN_ON_1_CHARACTER, "1 commande ouverte sur 1 personnage", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_1_CHARACTER, "%d commandes ouvertes sur 1 personnage", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_N_CHARACTERS, "%d commandes ouvertes sur %d personnages", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS, "personnages", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_CRAFTING_WRITS_NOT_DONE_YET, "Commandes d'artisanat quotidiennes pas encore faites aujourd'hui, pour les métiers que chaque personnage a faits ces deux dernières semaines. Aucune pour l'instant.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITS_NOT_DONE_YET_TODAY, "Commandes pas encore faites aujourd'hui :", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_OPEN_THE_DAILY_TAB, "Cliquez pour ouvrir l'onglet Quotidien.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_LEFT, "Défis journaliers restants", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_NOT_READ_YET_TODAY, "Défis journaliers pas encore lus aujourd'hui", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL_DAILY_ENDEAVORS_DONE, "Les %d défis journaliers sont faits", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_DAILY_ENDEAVORS_LEFT, "%d défis journaliers sur %d restants", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_ACCOUNT_S_DAILY_ENDEAVORS_CHALLENGES, "Les défis journaliers du compte pas encore terminés aujourd'hui. Cliquez pour ouvrir l'onglet Quotidien.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RANDOM_DUNGEON, "donjon aléatoire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BATTLEGROUND, "champ de bataille", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_TRIAL, "Épreuve de la semaine", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_ARENA, "Arène de la semaine", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_SLOTS_FREE, "%d emplacements libres", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NAME_N_SLOTS_CRAFTS, "%s : %d emplacements (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_WITH_FREE_RESEARCH_SLOTS, "Personnages avec des emplacements de recherche libres", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_2, "recherche", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSONS_READY, "Leçons d'équitation disponibles", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING, "équitation", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_REWARDS_WAITING_HERE, "Récompenses quotidiennes en attente ici", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_REWARDS, "récompenses quotidiennes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_TO_SPEND, "Points de compétence à dépenser", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_SKILL_POINTS_WAITING_TO_BE_SPENT, "%d points de compétence à dépenser.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_3, "points de compétence", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_WEEKLY_ENDEAVOR_LEFT, "1 aspiration hebdomadaire restante", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_WEEKLY_ENDEAVORS_LEFT, "%d aspirations hebdomadaires restantes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_SCORE_YET, "%s : %s, pas encore de score", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NAME_NO_SCORE_YET, "%s : pas encore de score", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLIES_LEFT, "Hebdomadaires restantes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLIES, "hebdomadaires", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READY_FOR_YOU, "Prêt pour vous", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_READY_FOR_YOU, "Rien de prêt pour vous", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READY_LIST, "Prêt : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_SLOTS_RIDING_LESSONS_DAILY_REWARDS, "Emplacements de recherche, leçons d'équitation, récompenses quotidiennes, points de compétence et hebdomadaires. Rien n'attend sur ce compte pour l'instant.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AND_MORE, "   ...et %d de plus", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT_CHARACTERS_COUNT_FROM, "Sur ce compte. Les personnages comptent depuis leur dernière connexion. Cliquez pour ouvrir l'onglet Recherche, Shift+clic pour les autres.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TAB, "Onglet Recherche", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_TAB, "Onglet Quotidien", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_TAB, "Onglet Hebdomadaire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COLLECTIONS_TAB_RIDING, "Onglet Collections (équitation)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_TAB, "Onglet Points de compétence", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ITEM_TRAIT_AND_N_MORE_THIS_WEEK, "%s, %s (et %d autres cette semaine)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_NAME, "Recherche terminée : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_READY_NAME, "Leçon d'équitation disponible : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DUNGEON, "Donjon", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_FIRST_RANDOM_DUNGEON_OF_THE, "Le premier donjon aléatoire du jour, normal ou vétéran, rapporte un gros bonus d'XP en plus de la récompense.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BATTLEGROUND_2, "Champ de bataille", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_FIRST_BATTLEGROUND_OF_THE_DAY, "Le premier champ de bataille du jour rapporte un gros bonus d'XP en plus de la récompense.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIBUTE, "Gloires", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TALES_OF_TRIBUTE_MATCH, "Match de Récits de Gloires", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHALLENGES_HAVE_RESET_SINCE_THE_LAST_READ, "Défis %s réinitialisés depuis la dernière lecture", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHALLENGES_OF_DONE, "Défis %s : %d sur %d faits", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TODAY_S_REWARD_FOR_A_FROM, "Récompense du jour (%s) de la recherche de groupe.%s\nTerminé = obtenue, avec le temps avant de pouvoir l'obtenir à nouveau. Prêt = en attente d'être obtenue.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READY_2, "Prêt", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_3, "Pas encore lu : connectez-vous une fois sur ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_NAME, "La récompense quotidienne (%s) vous attend.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_WITH_XP_BONUS, "La récompense quotidienne (%s) vous attend, avec son gros bonus d'XP.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_REWARD_EARNED_THE_NEXT_ONE, "Récompense quotidienne (%s) obtenue. La prochaine est prête dans %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIALS, "Épreuves", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIALS_TRIAL_QUESTS_THIS_CHARACTER_HANDED, "Épreuves : quêtes d'épreuve que ce personnage a rendues au cours des 7 derniers jours.\nCompté depuis le jour où vous avez commencé à utiliser cette version.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_TRIAL_QUEST_HANDED_IN_DURING, "Aucune quête d'épreuve rendue au cours des 7 derniers jours.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIAL_QUESTS_HANDED_IN_LAST_7, "Quêtes d'épreuve rendues, 7 derniers jours", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD_AND_XP_BONUS, "Récompense quotidienne (%s) et bonus d'XP", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD, "Récompense quotidienne (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRIAL_QUESTS_LAST_7_DAYS, "Quêtes d'épreuve, 7 derniers jours", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTER_2, "Personnage", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOUR_CHARACTERS_CLICK_ONE_FOR_EVERYTHING, "Vos personnages. Cliquez sur l'un d'eux pour tout ce qui est enregistré à son sujet. Clic droit pour le menu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME_2, "%s\nNiveau %s %s %s\nLu dans le jeu %s (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_FOR_DETAILS_RIGHT_CLICK_FOR, "\n\nCliquez pour les détails. Clic droit pour le menu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_CLASS, "La classe du personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RACE, "Race", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_RACE, "La race du personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE, "Alliance", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CHARACTER_S_ALLIANCE, "L'alliance du personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_3, "Niveau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTER_LEVEL_50_IS_THE_TOP, "Niveau du personnage. 50 est le maximum ; ensuite viennent les points de champion, que tout le compte partage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACH_POINTS, "Pts succès", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_EARNED_ON_THIS_CHARACTER, "Points de succès gagnés sur ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_N, "Points de succès : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOURS_2, "Heures", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOURS_PLAYED_PLAYED, "Heures jouées (/played)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOURS_PLAYED_ON_THIS_CHARACTER, "Heures jouées sur ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UPDATED_2, "Mis à jour", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UPDATED_THE_LAST_DAY_THIS_CHARACTER, "Mis à jour : le dernier jour où ce personnage a été lu dans le jeu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READ_FROM_THE_GAME_AGO, "Lu dans le jeu %s.\n/fct unread liste les personnages qui ne sont plus à jour.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_3, "Points de succès", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PURE_CLASS_ALL_THREE_LINES_ARE_ITS_OWN, "Classe pure (%s) : les trois lignes sont les siennes, d'où la maîtrise de classe.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_2, "classe", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUBCLASSING_1_LINE_FROM_ANOTHER_CLASS, "Sous-classe : 1 ligne d'une autre classe, donc pas de maîtrise de classe.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUBCLASSING_N_LINES_FROM_ANOTHER_CLASS, "Sous-classe : %d lignes d'une autre classe, donc pas de maîtrise de classe.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_IN_TRAINING, "en entraînement", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_LINE_N, "Ligne de classe %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_CLASS_SKILL_LINE_THIS_CHARACTER_IS_USING, "Une ligne de compétences de classe que ce personnage utilise, et son rang (le rang maximum est %s).\nAvec une sous-classe, jusqu'à deux des trois peuvent venir d'une autre classe.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_CLASS_LINE_HERE, "Aucune ligne de classe ici.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BUILD, "Build", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BUILD_PURE_WHEN_ALL_THREE_CLASS, "Build : Pure quand les trois lignes de classe utilisées sont celles du personnage, Sous-classe quand une ou deux viennent d'une autre classe.\nUn build de classe pure a la maîtrise de classe ; la sous-classe y renonce.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PURE_2, "Pure", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUBCLASS, "Sous-classe", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAXED, "Au max", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAXED_HOW_MANY_OF_THE_THREE_AT_RANK, "Au max : combien des trois lignes de classe utilisées sont au rang %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OTHER_CLASS_LINES, "Autres lignes de classe", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OTHER_CLASS_LINES_THIS_CHARACTER_HAS, "Autres lignes de classe de ce personnage : lignes en entraînement, et lignes entraînées auparavant qui ne sont pas utilisées maintenant.\nSurvolez une cellule pour la liste complète.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_OTHER_CLASS_LINES_TRAINED, "Aucune autre ligne de classe entraînée.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_IN_USE, "non utilisée", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_LINES, "Lignes de classe", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_4, "%s (niveau %d)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COMPANIONS, "Compagnons", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COMPANIONS_THIS_CHARACTER_CAN_SUMMON_EACH, "Compagnons que ce personnage peut invoquer.\nChaque personnage doit terminer la première quête d'un compagnon avant de pouvoir l'utiliser.\nSurvolez une cellule pour leurs noms et niveaux.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_COMPANIONS_UNLOCKED, "Aucun compagnon débloqué", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNLOCKED_LIST, "Débloqués : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_N, "Niveau %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_2, "%s %s sur %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNLOCKED_2, "débloqués", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RAPPORT_LIST, "Relation : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_COMPANION_S_LEVEL_SHOWS_HERE, "Le niveau d'un compagnon s'affiche ici une fois que vous l'avez sorti avec cette version.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HEAD, "Tête", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHOULDERS, "Épaules", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHEST, "Torse", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HANDS, "Mains", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WAIST, "Taille", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEGS, "Jambes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FEET, "Pieds", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NECKLACE, "Collier", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RING, "Anneau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MAIN_HAND, "Main principale", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OFF_HAND, "Main secondaire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BACK_BAR, "Barre secondaire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BACK_BAR_OFF_HAND, "Barre secondaire, main secondaire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEARING_2, "Porté", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEARING_THE_SETS_THIS_CHARACTER_HAD, "Porté : les ensembles que ce personnage portait lors de sa dernière lecture, avec le nombre de pièces de chacun.\nSurvolez une cellule pour chaque emplacement.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_SETS, "aucun ensemble", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_EQUIPPED, "Rien d'équipé.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KNOWN_VALUE_OF_TOTAL, "%s : %s sur %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RECIPES, "Recettes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RECIPES_PROVISIONING_RECIPES_FOOD_AND_DRINK, "Recettes : recettes de cuisine (nourriture et boissons) que ce personnage connaît.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROVISIONING_RECIPES_KNOWN, "Recettes de cuisine connues", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURNISHING, "Ameublement", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURNISHING_FURNISHING_PLANS_THIS_CHARACTER_KNOWS, "Ameublement : plans d'ameublement que ce personnage connaît (plans, patrons, croquis et le reste).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURNISHING_PLANS_KNOWN, "Plans d'ameublement connus", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURNISHING_PLANS, "Plans d'ameublement", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOTIFS, "Motifs", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOTIFS_CRAFTING_STYLES_THIS_CHARACTER_KNOWS, "Motifs : styles d'artisanat que ce personnage connaît en entier.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOTIF_STYLES_KNOWN_IN_FULL, "Styles de motifs connus en entier", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_GAME_S_OWN_COUNT_IT, "\nLe décompte du jeu lui-même ; il peut différer d'un ou deux de celui des addons d'artisanat.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOTIF_STYLES, "Styles de motifs", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIBING, "Écriture", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIBING_GRIMOIRES_AND_SCRIPTS_THIS_CHARACTER, "Écriture : grimoires et scripts que ce personnage a appris.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIBING_LEARNED_OF_GRIMOIRES_SCRIPTS, "Écriture apprise : %d sur %d (grimoires + scripts)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GRIMOIRES_SCRIPTS, "\nGrimoires %d / %d\nScripts %d / %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GRIMOIRES, "Grimoires", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCRIPTS, "Scripts", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_HEADER_YOUR_OWN_PICK, "%s : votre propre choix. Cliquez sur une cellule pour choisir.\n%s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLE_YOUR_OWN_PICK_CHANGE_IT, "Rôle : votre propre choix. Modifiez-le dans l'onglet Rôles et équipement.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_ROLE_S_YOU_PLAY_THIS, "Le ou les rôles que vous jouez avec ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_DPS_GEAR_YOU_HAVE_FARMED, "L'équipement DPS que vous avez farmé pour ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_TANK_OR_HEALER_GEAR_YOU, "L'équipement tank ou soigneur que vous avez farmé pour ce personnage.\nPour un DPS/soigneur : équip. DPS = rôle DPS, celui-ci = rôle soigneur.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_RACE_CHANGE_YOU_PLAN_BLANK, "Un changement de race que vous prévoyez (vide = aucun).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTE_3, "Note", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTE_ANYTHING_YOU_WANT_TO_REMEMBER, "Note : tout ce que vous voulez retenir sur ce personnage. Cliquez sur une cellule pour en écrire une.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_NOTE_YET, "Pas encore de note.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_EDIT, "\n\nCliquez pour modifier.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOUR_PICKS, "Vos choix", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GOLD, "Or", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GOLD_CARRIED, "Or sur soi", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_PTS, "Pts comp.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACH_PTS, "Pts succ.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS, "Traits", 1)
-SafeAddString(FURYSCHARACTERTRACKER_D, "%s %dj", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CHANGE_OVER_THE_LAST_DAYS, "%s : l'évolution sur les %d derniers jours.\nUn personnage suivi depuis moins longtemps montre l'évolution depuis son premier jour.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_WITH_YET_A, "Rien à comparer pour l'instant.\nUne ligne est enregistrée pour chaque jour où vous jouez ce personnage, à partir de cette version.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SINCE_NOW, "%s : %s depuis %s\nMaintenant : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRACKED_SINCE, "Suivi depuis", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRACKED_SINCE_THE_FIRST_DAY_THIS, "Suivi depuis : le premier jour où la progression de ce personnage a été enregistrée.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRACKING_STARTS_THE_NEXT_TIME_YOU, "Le suivi commence la prochaine fois que vous vous connectez sur ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_DAY_SAVED_ONE_FOR_EVERY_DAY, "1 jour enregistré, un pour chaque jour où vous avez joué ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAYS, "%s, %d jours", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PROGRESS_OVER_TIME, "Progression dans le temps", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAIT_N, "trait %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ITEM_N, "objet %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_4, "\nPas encore lu : connectez-vous sur ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_TRAITS, "%s : %d traits sur %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED, "Tous les traits recherchés.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCHING_OF_SLOTS, "\nEn recherche : %d emplacements sur %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DURATION_LEFT, "%s restant", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE_LOG_IN_TO_UPDATE, "terminé (connectez-vous pour mettre à jour)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MISSING, "\nManquants", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_TRAITS_2, "%d traits sur %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_BUSY_N, "%s : %d/%d emplacements occupés", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN, "%s : %d/%d emplacements occupés, prochaine fin dans %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_BUSY_IDLE, "%s : %d/%d emplacements occupés. Inactif : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN_IDLE, "%s : %d/%d emplacements occupés, prochaine fin dans %s. Inactif : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_HAS_EVERY_TRAIT_RESEARCHED, "Chaque personnage a recherché tous les traits.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS_RESEARCHED_SMITHING_CLOTHING_WOODWORKING, "Traits recherchés (forge, couture, travail du bois, joaillerie)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TRAITS_RESEARCHED_OUT_OF_N, "Recherche : traits recherchés, sur %s.\n9 traits sur chacun des 36 objets, en forge, couture, travail du bois et joaillerie.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT_TRAITS_RESEARCHED_IN_THIS_CRAFT, "%s : traits recherchés dans ce métier.\nSurvolez une cellule pour la recherche en cours et chaque trait encore manquant.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALL, "tous", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED_2, "\nTous les traits recherchés.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_2, "Empl.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SLOTS_RESEARCH_SLOTS_IN_USE_OUT, "Empl. : emplacements de recherche utilisés, sur ceux que ce personnage possède.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_SLOTS_BUSY_RIGHT_NOW_ACROSS, "Emplacements de recherche occupés en ce moment, dans les métiers qui ont encore des traits à apprendre.\nViolet = chaque emplacement travaille. Décompte en direct, même pour les personnages sur lesquels vous n'êtes pas.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FREE_SLOTS, "Empl. libres", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FREE_SLOTS_RESEARCH_SLOTS_WITH_NOTHING, "Empl. libres : emplacements de recherche vides, ou dont la recherche est terminée.\nAmbre = un emplacement vous attend. Un tiret = chaque emplacement travaille, ou il ne reste rien à rechercher.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_FREE_RESEARCH_SLOT, "Aucun emplacement de recherche libre.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FREE_RESEARCH_SLOTS, "Emplacements de recherche libres", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_DONE, "Prochaine fin", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_DONE_TIME_UNTIL_THIS_CHARACTER, "Prochaine fin : temps avant que la prochaine recherche de ce personnage se termine.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_RESEARCH_FINISHES_IN_TIME, "La prochaine recherche se termine dans %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_RESEARCHING_2, "Aucune recherche en cours", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FINISHED_SINCE_THIS_CHARACTER_WAS_LAST, "\n%d terminée(s) depuis la dernière lecture de ce personnage", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DETAILS_NOT_READ_YET_LOG, "Détails de recherche pas encore lus : connectez-vous une fois sur ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_TRAITS_COMPLETE, "%s : %d traits sur %d  ·  complet", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_TRAITS_RESEARCH_SLOTS, "%s : %d traits sur %d  ·  %d emplacements de recherche", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE_2, "terminée", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCHING, "    En recherche %s : %s  ·  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_2, "Équitation", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY_CAPACITY, "Vitesse + vigueur + capacité de charge", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_SPEED_STAMINA_CARRY_CAPACITY_OUT_OF_N, "Équitation : vitesse + vigueur + capacité de charge, sur %s (60 chacune).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON, "Leçon d'équitation", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_LESSON_TIME_UNTIL_THIS_CHARACTER, "Leçon d'équitation : temps avant que ce personnage puisse acheter sa prochaine leçon dans une écurie.\nPrêt = il peut en acheter une maintenant. Au max = plus rien à apprendre.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_MAXED_N_OF_N, "Équitation au max (%s / %s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_RIDING_LESSON_IS_READY_VISIT, "Une leçon d'équitation est disponible : allez voir un maître d'écurie.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_RIDING_LESSON_AT_TIME, "Prochaine leçon d'équitation : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AT_TIME, "à %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AND_MORE_2, "  et %d de plus", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS, "Éclats célestes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_COLLECTED_OUT_OF_EVERY_SKYSHARD, "Éclats célestes collectés, sur tous les éclats célestes du jeu. Trois éclats célestes donnent un point de compétence.\nSurvolez une cellule pour les zones qui en ont encore.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_SKYSHARD_COLLECTED, "Tous les éclats célestes collectés.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_1_SKILL_POINT, "Éclats célestes : %d sur %d\n%d restants, soit 1 point de compétence.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_N_SKILL_POINTS, "Éclats célestes : %d sur %d\n%d restants, soit %d points de compétence.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_SKILL_POINT_WAITING_TO_BE_SPENT, "1 point de compétence à dépenser.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ZONES_WITH_SKYSHARDS_LEFT, "\nZones avec des éclats célestes restants", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHARD_PTS_LEFT, "Pts éclats rest.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_THIS_CHARACTER_CAN_STILL, "Points de compétence que ce personnage peut encore gagner grâce aux éclats célestes.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN_FROM, "Points de compétence restant à gagner grâce aux éclats célestes. La colonne Éclats célestes liste les zones.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS, "Donjons publics", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS_WHERE_THIS_CHARACTER_HAS, "Donjons publics où ce personnage a fait l'événement de groupe. Chaque événement de groupe donne un point de compétence.\nSurvolez une cellule pour ceux qui restent à faire.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_PUBLIC_DUNGEON_GROUP_EVENT_DONE, "Tous les événements de groupe des donjons publics faits.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_1_SKILL_POINT, "Événements de groupe des donjons publics faits : %d sur %d\n1 point de compétence encore à gagner ici.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_N_SKILL_POINTS, "Événements de groupe des donjons publics faits : %d sur %d\n%d points de compétence encore à gagner ici.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_STILL_TO_DO, "\nEncore à faire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AVA_RANK, "Rang AvA", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OUT_OF_N, "Rang de Guerre d'Alliance, sur %s. Chaque rang donne un point de compétence.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_1_SKILL_POINT_TO_EARN, "Rang de Guerre d'Alliance %d sur %d\n1 point de compétence encore à gagner ici.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_N_SKILL_POINTS_TO_EARN, "Rang de Guerre d'Alliance %d sur %d\n%d points de compétence encore à gagner ici.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN, "Points de compétence restant à gagner", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK, "Rang de Guerre d'Alliance", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_LEFT_IN_ZONES, "Éclats célestes restants dans : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GROUP_EVENTS_LEFT_LIST, "Événements de groupe restants : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_WAR_ASSAULT_SUPPORT_RANKS_WITH, "Guerre d'Alliance : Assaut (Soutien progresse avec)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ANTIQUITIES_EXCAVATION_SCRYING_RANKS_WITH_IT, "Antiquités : Excavation (Divination progresse avec)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_GAME_HIDES_THIS_LINE_WHEN, "\nLe jeu cache cette ligne quand vous êtes guéri ; ceci montre le meilleur rang jamais vu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINE_RANK_THE_TOP_RANK, "%s\nRang de la ligne de compétences. Le rang maximum est %d.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOW_MANY_OF_THE_SKILL_LINES, "%s : combien des %d lignes de compétences (%s) sont à leur rang maximum.\nSurvolez une cellule pour chaque ligne, ou ouvrez l'onglet %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTER_ALL_7_LINES_MAXED, "Grand maître artisan : les 7 lignes au max et tous les traits recherchés", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_THE_MOST_A_CHARACTER_CAN, "Points de compétence gagnés : ceux dépensés plus ceux pas encore attribués.\nLe maximum qu'un personnage peut gagner est %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_OF_NOT_ASSIGNED, "Points de compétence gagnés : %d sur %d\nPas encore attribués : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNASSIGNED, "Non attribués", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNASSIGNED_SKILL_POINTS_THIS_CHARACTER_HAS, "Non attribués : points de compétence que ce personnage a gagnés et pas encore dépensés.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_SKILL_POINT_IS_SPENT, "Tous les points de compétence sont dépensés.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_ASSIGNED, "Pas attribués", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFTING_LINES_AT_50, "Lignes d'artisanat à 50", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OF_MAXED, "%s (%d sur %d au max)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_NOT_READ_YET_LOG_IN, "Banque : pas encore lue. Connectez-vous sur n'importe quel personnage de ce compte.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_GOLD_TEL_VAR_AP_VOUCHERS, "Banque : %s or  ·  %s Tel Var  ·  %s PA  ·  %s bons  ·  place %d/%d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_IN_THE_BANK, "À la banque", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_GOLD_N, "  Or  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_TEL_VAR_N, "  Tel Var  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_ALLIANCE_POINTS_N, "  Points d'Alliance  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_WRIT_VOUCHERS_N, "  Bons de commande  %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BANK_SPACE, "  Place en banque  %d / %d", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHARED_BY_THE_WHOLE_ACCOUNT, "\nPartagé par tout le compte", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_CURRENCIES, "  ·  Compte : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VALUE_BY_THIS_CHARACTER_THE_BOTTOM_ROW, "%s de ce personnage. La ligne du bas est le total.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CP_TREE_N, "PC %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHAMPION_POINTS_SPENT_IN_THIS_TREE, "Points de champion dépensés dans cet arbre, sur les points que ce personnage a pour lui.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOT_READ_YET, "Pas encore lu", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SPENT_NOT_SPENT_VIOLET_EVERY_POINT, "%s : %d dépensés, %d non dépensés\nViolet = chaque point de cet arbre dépensé", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TEL_VAR_2, "Tel Var", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TEL_VAR_STONES_CARRIED, "Pierres de Tel Var sur soi", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AP, "PA", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_POINTS_HELD, "Points d'Alliance détenus", 1)
-SafeAddString(FURYSCHARACTERTRACKER_VOUCHERS, "Bons", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRIT_VOUCHERS_HELD, "Bons de commande détenus", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BAG, "Sac", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BAG_BACKPACK_SLOTS_USED_OUT_OF, "Sac : emplacements du sac utilisés, sur ceux que ce personnage possède.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BACKPACK_USED_FREE, "Sac : %d utilisés, %d libres", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALLIANCE_POINTS_2, "Points d'Alliance", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRIT_VOUCHERS_2, "Bons de commande", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_WEEKLY_TRIAL_A_TRIAL_OR, "l'épreuve de la semaine (une épreuve, ou certaines semaines une arène de groupe)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_WEEKLY_ARENA_CHALLENGE, "le défi d'arène de la semaine", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ARCHIVE_SOLO, "Archive solo", 1)
-SafeAddString(FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_SOLO, "Archive infinie, solo", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ARCHIVE_DUO, "Archive duo", 1)
-SafeAddString(FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_DUO, "Archive infinie, duo", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BATTLEGROUNDS, "Champs de bataille", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BATTLEGROUND_LEADERBOARD, "le classement des champs de bataille", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SCORE_NO_PLACE, "%s  pas de place", 1)
-SafeAddString(FURYSCHARACTERTRACKER_STARTED, "Commencé", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_YET_LOG, "Ce personnage : pas encore lu. Connectez-vous une fois sur lui.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_SINCE_THE, "Ce personnage : pas lu depuis le début de la nouvelle semaine.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_COMPLETED_IT_THIS_WEEK, "Ce personnage : l'a terminé cette semaine.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_STARTED_IT_THIS_WEEK_NOT, "Ce personnage : l'a commencé cette semaine, pas terminé.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_RUN_THIS_WEEK, "Ce personnage : pas fait cette semaine.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ACCOUNT_NO_SCORE_THIS_WEEK, "Ce compte : pas de score cette semaine.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_PLACE, "Ce compte : meilleur score %s, place %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_NO_PLACE, "Ce compte : meilleur score %s, pas de place au classement.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_LEADERBOARD_REWARDS_GO_TO_THE, "Les récompenses du classement vont aux %d meilleurs comptes : il faut donc une meilleure partie.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_INSIDE_THE_TOP_WHERE_THE_LEADERBOARD, "Dans le top %d, là où vont les récompenses du classement. La place peut changer pendant que d'autres jouent.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_WEEK_ENDS_IN_TIME, "La semaine se termine dans %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_LEADERBOARD_KEEPS_ONE_ENTRY_PER, "Un classement garde une entrée par compte : son meilleur score. Elle est sur la ligne du bas.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_WEEK_EACH_ROW_WHETHER_THAT, "%s, cette semaine.\nChaque ligne : si ce personnage l'a fait (Terminé ou Commencé).\nLigne du bas : le meilleur score et la place de ce compte. Un classement garde une entrée par compte, et ses récompenses vont aux %d premiers.\nAmbre = un score hors du top %d, ou sans place : il faut une meilleure partie.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_READ_FOR_THIS_WEEK_YET, "Rien de lu pour cette semaine : connectez-vous sur un personnage de ce compte", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SUMMARY_THE_WEEK_ENDS_IN_TIME, "la semaine se termine dans %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BOTTOM_ROW_THIS_ACCOUNT_S_BEST, "ligne du bas = meilleur score et place de ce compte", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEEDS_A_BETTER_RUN_FOR_THE_REWARDS, "il faut une meilleure partie pour les récompenses : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CYRODIIL, "Cyrodiil", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CYRODIIL_THE_REWARD_TIER_THIS_CHARACTER, "Cyrodiil : le palier de récompense que ce personnage a atteint dans sa campagne d'origine.\nLes récompenses sont envoyées par courrier à la fin de la campagne. Une campagne dure 7 ou 30 jours : survolez une cellule pour savoir laquelle et quand elle se termine.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TIER_N, "Palier %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_HOME_CAMPAIGN_OR_NOT_READ, "Pas de campagne d'origine, ou pas encore lu : connectez-vous une fois sur ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CAMPAIGN_HAS_ENDED_SINCE_THIS, "La campagne s'est terminée depuis la dernière lecture de ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOME_CAMPAIGN_NAME, "Campagne d'origine : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_REWARD_TIER_EARNED_N, "Palier de récompense atteint : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NO_REWARD_TIER_EARNED_YET, "Aucun palier de récompense atteint pour l'instant.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_TIER_OF_ALLIANCE_POINTS, "Palier suivant : %s sur %s points d'Alliance", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_CAMPAIGN_ENDS_IN_TIME, "La campagne se termine dans %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CYRODIIL_CAMPAIGN, "Cyrodiil : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_WEEK, "Cette semaine", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DELIVER, "Livrer", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT_WRIT_TODAY_NOT_TAKEN_STARTED_DELIVER, "Commande du jour (%s) : - non prise, Commencé, Livrer (prête à rendre) ou Terminé.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT_WRIT_NOT_TAKEN_TODAY, "%s : commande non prise aujourd'hui", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRIT_2, "%s, commande : %s (%s)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_STARTED_2, "commencée", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READY_TO_DELIVER, "prête à livrer", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE_TODAY, "faite aujourd'hui", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME, "\nLes commandes se réinitialisent chaque jour à %s (votre heure).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DONE_CRAFTING_WRITS_TURNED_IN_SINCE, "Terminé : commandes d'artisanat rendues depuis la réinitialisation du jour, sur 7.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFTING_WRITS_TURNED_IN_SINCE_TODAY, "Commandes d'artisanat rendues depuis la réinitialisation du jour", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT_WRIT, "%s (commande)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WINDOWS_MOVED_BACK_TO_THE_MIDDLE, "Fenêtres replacées au milieu de l'écran.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURNED_ON_ABOUT, "Activé : %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_OF_ITS_OWN_A_COLUMN, "Rien de propre : une colonne s'affiche tant que l'onglet dont elle vient est activé.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_SKILL_LINES_IN_USE_SUBCLASSING, "Lignes de compétences de classe utilisées, sous-classe.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_ONE_READER_SERVES_WEAPONS, "Lignes de compétences. Une seule lecture sert Armes, Armure, Guildes et AvA, Monde, Artisanat et Points de compétence : elle tourne tant que l'un d'eux est activé.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_GUILDS, "Lignes de compétences (partagées avec Armes, Guildes et AvA, Monde, Artisanat et Points de compétence).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_ARMOR, "Lignes de compétences (partagées avec Armes, Armure, Monde, Artisanat et Points de compétence).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_AND_SCRIBING, "Lignes de compétences (partagées) et écriture.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_THE_RESEARCH_COLUMN, "Lignes de compétences (partagées). La colonne Recherche a besoin de l'onglet Recherche activé.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TRAITS_RESEARCH_SLOTS_AND_TIMERS_THE, "Traits, emplacements et minuteurs de recherche. Les alertes de recherche en ont besoin aussi.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_WRITS_THE_RIDING_LESSON_AND, "Commandes quotidiennes, la leçon d'équitation, et le premier donjon aléatoire, champ de bataille et match de Récits de Gloires du jour. Les emplacements de recherche libres ont besoin de l'onglet Recherche activé.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_LEADERBOARDS_AND_THE_CYRODIIL_REWARD, "Classements hebdomadaires et palier de récompense de Cyrodiil.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING_2, "Recettes, plans d'ameublement, motifs, écriture, équitation, compagnons, objets d'ensemble et styles de tenue.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKYSHARDS_PUBLIC_DUNGEONS_ALLIANCE_WAR_RANK, "Éclats célestes, donjons publics, rang de Guerre d'Alliance et points de compétence (lignes de compétences, partagées).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GOLD_CURRENCIES_WRIT_VOUCHERS_BAG_SPACE, "Or, monnaies, bons de commande, place dans le sac et points de champion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GAINS_OVER_7_AND_30_DAYS, "Gains sur 7 et 30 jours, pour les parties encore lues.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_SETS_EACH_CHARACTER_IS_WEARING, "Les ensembles que porte chaque personnage. Vos choix et notes restent toujours.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TABS_TO_TRACK, "Onglets à suivre", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_THE_TABS_YOU_USE_A, "Choisissez les onglets que vous utilisez. Un onglet désactivé quitte le tableau, et ce que lui seul lit n'est plus lu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EACH_TAB_READS_ITS_OWN_PART_OF_YOUR, "Chaque onglet lit sa propre partie de vos personnages. Un onglet que vous désactivez quitte le tableau tout de suite. Après un rechargement, l'addon arrête de lire cette partie : aucun événement du jeu, aucun minuteur. Ce qu'il a lu avant est gardé, donc un onglet que vous réactivez reprend là où il s'était arrêté. Chaque onglet est activé au départ.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURN_ALL_ON, "Tout activer", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_TAB_ON_THE_BOARD_AND, "Chaque onglet sur le tableau, et tout est lu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURN_ALL_OFF, "Tout désactiver", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_TAB_OFF_SO_YOU_CAN, "Chaque onglet désactivé, pour n'activer que les quelques-uns que vous voulez.\nAvec tous les onglets désactivés, le tableau garde Vue d'ensemble.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_READS_TURNED_OFF_THE_TAB_LEAVES_THE_BOARD, "Lit : %s\nDésactivé : l'onglet quitte le tableau, et après un rechargement ce que lui seul lit n'est plus lu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHARACTERS_TO_TRACK, "Personnages à suivre", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_THE_CHARACTERS_ON_THE_BOARD, "Choisissez les personnages du tableau, sur chaque compte de ce PC. Un personnage désactivé n'est pas lu quand vous vous y connectez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_THAT_PLAYS, "Chaque personnage de chaque compte qui joue sur ce PC, sous son compte. Un personnage que vous désactivez quitte le tableau, et l'addon ne lit rien quand vous vous y connectez (à partir du prochain rechargement si vous êtes dessus maintenant). Ce qu'il a lu avant est gardé. Clic droit > Retirer sur le tableau désactive aussi un personnage. Chaque personnage est activé au départ.\nLa liste d'un autre compte est celle qu'il a enregistrée à sa dernière déconnexion ; votre choix pour lui est enregistré quand vous vous déconnectez ou rechargez ici, et compte quand ce compte se connecte.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_ON, "Chaque personnage de chaque compte sur le tableau et lu à la connexion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_OFF, "Chaque personnage de chaque compte désactivé, pour n'activer que les quelques-uns que vous voulez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_THIS_ACCOUNT, "%s  (ce compte)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_ARE_ON_THIS_CHARACTER_NOW, "\nVous êtes sur ce personnage en ce moment.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LEVEL_6, "Niveau %d %s.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURNED_OFF_NOT_ON_THE_BOARD, "\nDésactivé : pas sur le tableau, et pas lu quand vous vous y connectez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RELOAD_NOW, "Recharger maintenant ?", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BOARD_ALREADY_SHOWS_ONLY_THE, "Le tableau ne montre déjà que les onglets et personnages que vous avez choisis.\n\nUn rechargement arrête de lire ce que vous avez désactivé et commence à lire ce que vous avez activé. Vous pouvez aussi attendre votre prochaine connexion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RELOAD_NOW_2, "Recharger maintenant", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_ONE_BOARD_FCT_OPENS_IT, "Tous vos personnages sur un seul tableau. /fct l'ouvre. Nouveau ici ? Commencer ici vous guide dans la première configuration, une étape à la fois. Tout ce qui suit est désactivé au départ sur une nouvelle installation. Chaque fonction a sa propre case : cliquez sur une case pour l'ouvrir.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_A_SHORT_GUIDE_THROUGH_THE_FIRST, "Un court guide pour la première configuration : les alertes, ce qui se passe à la connexion et les outils Windows.\n(aussi /fct start)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_THE_BOARD, "Ouvrir le tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT, "Ouvre le tableau des personnages.\n(aussi /fct, ou une touche que vous définissez)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ALERTS_WHILE_YOU_PLAY, "Alertes pendant le jeu", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHAT_LINES_WHEN_RESEARCH_FINISHES_OR, "Lignes de chat quand une recherche se termine ou qu'une leçon d'équitation est disponible, et le résumé à la connexion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE, "Les lignes de recherche et d'équitation, pendant le jeu et à la connexion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BOARD, "Tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENING_THE_BOARD_AT_LOGIN_AND, "Ouverture du tableau à la connexion et positions des fenêtres.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESET_WINDOW_POSITIONS, "Réinitialiser les fenêtres", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVES_EVERY_WINDOW_OF_THE_ADDON, "Replace chaque fenêtre de l'addon au milieu de l'écran.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KEY_BINDINGS_FOR_THE_BOARD_THE, "Raccourcis pour le tableau, le palmarès et les minuteurs de recherche : Commandes > Fury's Addons > Fury's Character Tracker.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WINDOWS_TOOLS, "Outils Windows", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT, "La visionneuse hors ligne et l'export vers Excel, un téléchargement gratuit à part.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXCEL_EXPORT_RUN, "La visionneuse hors ligne et l'export Excel fonctionnent hors du jeu, les règles d'ESOUI les excluent donc du téléchargement de l'addon. Ils forment un zip gratuit à part : décompressez-le dans n'importe quel dossier, par exemple Documents\\Elder Scrolls Online.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_GET_THE_WINDOWS_TOOLS, "Obtenir les outils Windows", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB, "Ouvre la page de téléchargement sur GitHub dans votre navigateur. Le jeu demande avant de l'ouvrir.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_WINDOWS, "Exporter vers Excel (Windows)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEEDS_THE_WINDOWS_TOOLS_THE_EASY_WAY, "Nécessite les outils Windows (bouton ci-dessus). Le plus simple : ouvrez la visionneuse hors ligne et cliquez sur Enregistrer pour Excel. Rien à configurer, aucun rechargement. L'autre façon : double-cliquez une fois sur Turn On Auto Export.cmd dans le dossier des outils Windows (un fichier là-bas, pas un réglage ici). Cela lance un petit assistant, et ensuite Exporter vers Excel ici ou sur le tableau enregistre ESO Characters.csv dans Documents\\Elder Scrolls Online quelques secondes après le rechargement de l'interface.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_NOW, "Exporter vers Excel maintenant", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_WINDOWS, "Enregistre le tableau pour les outils Windows et recharge l'interface. Cela demande d'abord, et vous pouvez annuler.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OFFLINE_VIEWER_WINDOWS, "Visionneuse hors ligne (Windows)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_OFFLINE_VIEWER_CMD_SHOWS_EVERYTHING_SAVED, "Open Offline Viewer.cmd dans les outils Windows montre tout ce qui est enregistré, pour chaque compte et mégaserveur de ce PC, dans votre navigateur, sans que le jeu tourne. Elle a sa propre page Commencer ici et un bouton Enregistrer pour Excel. Le jeu enregistre quand vous vous déconnectez ou faites /reloadui ; relancez-la pour voir les nouvelles données.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COMMAND_CENTER_TILES, "Tuiles du Command Center", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE, "Les tuiles de cet addon sur le Command Center.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2, "Les tuiles de cet addon sur la barre du Command Center montrent ce qui attend sur vos personnages. Activez ou désactivez chacune dans les réglages du Command Center (/fury settings), dans la case Fury's Character Tracker sous Tuiles.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SELECT_ALL, "Tout sélectionner", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SELECTS_ALL_THE_TEXT_THEN_PRESS, "Sélectionne tout le texte. Appuyez ensuite sur Ctrl+C pour le copier.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVE_NOTE, "Enregistrer la note", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SAVES_THE_NOTE_AND_CLOSES_THIS, "Enregistre la note et ferme cette fenêtre.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLEAR_NOTE, "Effacer la note", 1)
-SafeAddString(FURYSCHARACTERTRACKER_REMOVES_THIS_CHARACTER_S_NOTE, "Supprime la note de ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN_2, "Appuyez sur Ctrl+C pour copier, puis collez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTE_FOR_NAME, "Note pour %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ANYTHING_YOU_WANT_TO_REMEMBER_ABOUT, "Tout ce que vous voulez retenir sur ce personnage, jusqu'à %d lettres. Elle s'affiche dans l'onglet Rôles et équipement et quand vous survolez le nom.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CRAFT, "Métier", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ITEM_2, "Objet", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TIME_LEFT, "Temps restant", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FINISHES, "Fin", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2, "Cliquez pour trier selon cette colonne. Cliquez encore pour inverser l'ordre ; un troisième clic revient à ce qui vous attend en premier.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TYPE_PART_OF_A_CHARACTER_CRAFT, "Tapez une partie d'un personnage, métier, objet ou trait pour ne montrer que ces lignes.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_AMBER_NEEDS_YOU_DONE_OR_IDLE, "|cFFC857Ambre|r vous attend (terminé ou inactif)  ·  blanc en recherche  ·  mis à jour toutes les 30 secondes  ·  /fct timers", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NOTHING_FITS_THE_SEARCH, "Rien ne correspond à la recherche.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_GUIDE_TAKES_ABOUT_TWO_MINUTES, "Ce guide prend environ deux minutes. Vous pouvez faire Retour, Suivant ou Passer à tout moment. Chaque interrupteur ici est le vrai, et chacun se trouve aussi dans les réglages de Character Tracker.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HALFWAY_THERE_EVERYTHING_FROM_HERE_ON, "À mi-chemin. Tout ce qui suit est en bonus : le tableau marche déjà.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THAT_S_THE_WHOLE_TOUR_EVERYTHING, "C'est tout pour la visite. Tout ce que vous avez vu se trouve aussi dans les réglages de Character Tracker, chaque fonction dans sa propre case.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER, "Bienvenue dans Fury's Character Tracker", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THIS_ADDON_PUTS_EVERY_CHARACTER_YOU, "Cet addon met tous vos personnages sur un grand tableau. Vous voyez qui a encore des commandes à faire, quelle recherche est terminée, qui est riche, et bien plus, sans vous connecter sur chacun.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HERE_IS_THE_WHOLE_IDEA_IN, "Voici toute l'idée en trois étapes :", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_LOG_IN_ON_EACH_OF, "1. Connectez-vous une fois sur chacun de vos personnages. Quelques secondes suffisent. L'addon le lit tout seul.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_TYPE_FCT_IN_CHAT_AND, "2. Tapez /fct dans le chat et appuyez sur Entrée. Le tableau s'ouvre.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_LOOK_AT_THE_BOARD_ANY, "3. Regardez le tableau chaque fois que vous voulez savoir où en sont vos personnages.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THAT_S_IT_YOU_NEVER_HAVE, "C'est tout. Vous n'avez jamais rien à saisir. L'addon tient le tableau à jour pendant que vous jouez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOW_TO_OPEN_THE_BOARD, "Comment ouvrir le tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THERE_ARE_THREE_WAYS_TO_OPEN, "Il y a trois façons d'ouvrir le tableau. Choisissez celle que vous préférez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND, "1. Tapez /fct dans le chat et appuyez sur Entrée.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_SET_A_KEY_PRESS_ESC, "2. Définissez une touche : appuyez sur Échap, cliquez sur Commandes, puis sur Fury's Addons. Sous Fury's Character Tracker, cliquez sur la case vide à côté du tableau et appuyez sur la touche voulue.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_CLICK_THE_BUTTON_BELOW_TRY, "3. Cliquez sur le bouton ci-dessous. Essayez maintenant. Le tableau s'ouvre à côté de ce guide. Fermez-le avec le X dans son coin pour revenir ici.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO, "Ouvre le tableau des personnages à côté de ce guide.\n(aussi /fct)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_HOW_TO_READ_THE_BOARD, "Comment lire le tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EACH_ROW_IS_ONE_CHARACTER_EACH, "Chaque ligne est un personnage. Chaque onglet en haut est un sujet différent, comme Artisanat ou Bourse. Voici ce que signifient les couleurs.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_A_VIOLET_TILE_MEANS_IT, "1. Une tuile violette signifie que c'est au max. Plus rien à faire là.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_A_BAR_BEHIND_A_NUMBER, "2. Une barre derrière un nombre montre l'avancement. Une longue barre signifie presque fini.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_A_DIM_DASH_MEANS_NOT, "3. Un tiret grisé signifie pas encore commencé.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N4_BLUE_MEANS_SOMETHING_YOU_PICKED, "4. Bleu signifie quelque chose que vous avez choisi vous-même, comme un rôle.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N5_AMBER_MEANS_SOMETHING_IS_WAITING, "5. Ambre signifie que quelque chose vous attend, comme une recherche terminée.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_STUCK_ON_WHAT_SOMETHING_MEANS_REST, "Vous ne savez pas ce que signifie quelque chose ? Posez la souris dessus. Une petite fenêtre apparaît et l'explique.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLICK_A_COLUMN_TITLE_TO_SORT, "Cliquez sur un titre de colonne pour trier. Cliquez sur le nom d'un personnage pour voir tout ce qui est enregistré à son sujet. Clic droit sur une ligne pour plus d'options.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DIM_ROWS_AT_THE_BOTTOM_ARE, "Les lignes grisées en bas sont des personnages que l'addon n'a pas encore lus. Connectez-vous une fois sur eux et elles s'allument.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHAT_EACH_TAB_SHOWS, "Ce que montre chaque onglet", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_DON_T_NEED_TO_LEARN, "Pas besoin de tous les apprendre aujourd'hui. Voici une ligne sur chacun, pour savoir où regarder.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OVERVIEW_THE_QUICK_LOOK_HOW_MANY, "Vue d'ensemble : le coup d'œil rapide. Combien de lignes de compétences chaque personnage a au max.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_AND_THE_CLASS, "Classe : niveau, race, et les lignes de compétences de classe que chaque personnage utilise.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING_2, "Armes, Armure, Guildes et AvA, Monde, Artisanat : l'avancement de chaque ligne de compétences.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_CRAFTING_TRAITS_KNOWN_AND_HOW, "Recherche : traits d'artisanat connus, et temps avant la fin des recherches.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL_2, "Quotidien : ce que chaque personnage peut encore faire aujourd'hui, comme les commandes et la leçon d'équitation.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WEEKLY_WHO_RAN_THIS_WEEK_S, "Hebdomadaire : qui a fait l'épreuve et l'arène de la semaine, et vos scores.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_MOTIFS_COMPANIONS_AND_TIME, "Collections : recettes, motifs, compagnons et temps de jeu.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_SKILL_POINTS, "Points de compétence : où se cachent les points de compétence que vous n'avez pas encore gagnés.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WALLET_CP_GOLD_OTHER_MONEY_BAG, "Bourse et PC : or, autres monnaies, place dans le sac et points de champion.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_NOTES_ON, "Rôles et équipement : vos propres notes sur chaque personnage, et les ensembles qu'il porte.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_ADDON_CAN_TELL_YOU_IN, "L'addon peut vous prévenir dans le chat quand quelque chose est prêt sur l'un de vos personnages, même sur vos autres comptes de ce PC. Cliquez sur un interrupteur pour l'activer. Cliquez encore pour le désactiver.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_CHAT_LINES_PICK_NONE_IF_YOU, "Lignes de chat : choisissez Aucun si vous voulez seulement voir les choses sur le tableau et rien dans le chat.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WHEN_YOU_LOG_IN, "À la connexion", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TWO_THINGS_THE_ADDON_CAN_DO, "Deux choses que l'addon peut faire à chaque connexion. Les deux sont à votre choix.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT, "Une ligne de chat avec tout ce qui s'est terminé pendant votre absence. Pratique quand vous jouez beaucoup de personnages.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF, "Le tableau s'ouvre tout seul à chaque connexion. Certains adorent, d'autres le trouvent gênant.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FUN_EXTRAS_TO_TRY, "Bonus amusants à essayer", 1)
-SafeAddString(FURYSCHARACTERTRACKER_UNDER_THE_BOARD_ARE_A_FEW, "Sous le tableau se trouvent quelques boutons. Voici les meilleurs. Cliquez sur un bouton pour l'essayer maintenant.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS, "Minuteurs de recherche : chaque recherche en cours sur chaque personnage, la plus proche d'abord.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS, "Afficher les minuteurs de recherche", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO, "Ouvre la fenêtre des minuteurs de recherche.\n(aussi /fct timers, ou une touche que vous définissez)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON, "Palmarès : vos meilleurs chiffres sur un seul écran, fait pour une capture d'écran. Montrez-le à vos amis.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD, "Afficher le palmarès", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT, "Ouvre le palmarès.\n(aussi /fct brag, ou une touche que vous définissez)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COPY_FOR_DISCORD_UNDER_THE_BOARD, "Copier pour Discord (sous le tableau) : l'onglet que vous regardez, sous forme de texte. Il s'ouvre déjà sélectionné. Appuyez sur Ctrl+C, puis collez-le où vous voulez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_THE_BUTTON_AT_THE, "Autres comptes : le bouton en haut à droite du tableau choisit le compte et le serveur que vous regardez.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_WHAT_TO_TRACK_OPTIONAL, "Choisir quoi suivre (facultatif)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DON_T_WANT_EVERY_TAB_OR, "Vous ne voulez pas tous les onglets, ou tous les personnages ? Vous pouvez en désactiver. Un onglet ou un personnage désactivé n'est pas lu du tout, l'addon travaille donc encore moins.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_OPEN_CHARACTER_TRACKER_SETTINGS_BUTTON, "1. Ouvrez les réglages de Character Tracker (bouton à la dernière étape, ou /fct settings).", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_CLICK_THE_TABS_TO_TRACK, "2. Cliquez sur la case Onglets à suivre. Décochez les onglets que vous n'utilisez pas.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_CLICK_THE_CHARACTERS_TO_TRACK, "3. Cliquez sur la case Personnages à suivre. Décochez les personnages que vous ne voulez pas sur le tableau.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EVERYTHING_STARTS_ON_SO_YOU_ONLY, "Tout est activé au départ : vous n'en avez besoin que si vous voulez moins.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WINDOWS_TOOLS_OPTIONAL, "Outils Windows (facultatif)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WANT_TO_SEE_YOUR_BOARD_WITH, "Vous voulez voir votre tableau jeu fermé, ou le mettre dans Excel ? C'est à cela que servent les outils Windows. Ils fonctionnent hors du jeu, ce sont donc un téléchargement gratuit à part. Vous n'en avez pas besoin pour utiliser le tableau.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_DOWNLOAD_THE_ZIP_AND_UNZIP, "1. Téléchargez le zip et décompressez-le dans n'importe quel dossier, par exemple Documents\\Elder Scrolls Online.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N2_DOUBLE_CLICK_OPEN_OFFLINE_VIEWER, "2. Double-cliquez sur Open Offline Viewer.cmd. Votre tableau s'ouvre dans votre navigateur web.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N3_IN_THE_VIEWER_CLICK_SAVE, "3. Dans la visionneuse, cliquez sur Enregistrer pour Excel pour créer un fichier qu'Excel peut ouvrir.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_TURNED_NO_EXTRAS_ON_AND, "Vous n'avez activé aucun bonus, et c'est très bien : le tableau marche sans. Cliquez sur Retour si vous voulez finalement une alerte.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_TURNED_ON_OF_NOTHING_HERE, "Vous avez activé %d sur %d : %s. Rien ici ne nécessite de rechargement.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_YOU_RE_ALL_SET, "Tout est prêt", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NEXT_LOG_IN_ON_EACH_OF, "Ensuite : connectez-vous une fois sur chacun de vos personnages, puis tapez /fct pour les voir tous.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPEN_SETTINGS, "Ouvrir les réglages", 1)
-SafeAddString(FURYSCHARACTERTRACKER_OPENS_CHARACTER_TRACKER_SETTINGS_WHERE_EVERY, "Ouvre les réglages de Character Tracker, où chaque fonction a sa propre case avec tous ses détails.\n(aussi /fct settings)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ONE_PAGE_ON_READING_THE_BOARD, "Une page sur la lecture du tableau : les couleurs, à quoi sert chaque onglet, et plus.\n(aussi /fct guide)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WANT_THIS_GUIDE_AGAIN_LATER_CLICK, "Vous voulez revoir ce guide plus tard ? Cliquez sur Commencer ici dans la barre de titre du tableau, ou tapez /fct start.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_FURY_S_CHARACTER_TRACKER_START_HERE, "Fury's Character Tracker : Commencer ici", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_YOU, "%s  (vous)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_NONE, "(aucun)", 1)
-SafeAddString(FURYSCHARACTERTRACKER_DETAILS_FOR_NAME, "Détails de %s", 1)
-SafeAddString(FURYSCHARACTERTRACKER_EDIT_THE_NOTE, "Modifier la note", 1)
-SafeAddString(FURYSCHARACTERTRACKER_WRITE_A_NOTE, "Écrire une note", 1)
-SafeAddString(FURYSCHARACTERTRACKER_COPY_NAME_FOR_DISCORD, "Copier %s pour Discord", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVE_UP, "Monter", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVE_DOWN, "Descendre", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVE_TO_THE_TOP, "Mettre en haut", 1)
-SafeAddString(FURYSCHARACTERTRACKER_MOVE_TO_THE_BOTTOM, "Mettre en bas", 1)
-SafeAddString(FURYSCHARACTERTRACKER_REMOVE_NAME_FROM_THE_BOARD, "Retirer %s du tableau", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TURNED_OFF_IT_LEFT_THE_BOARD, "%s désactivé : il a quitté le tableau et n'est pas lu quand vous vous y connectez. Réglages de Character Tracker > Personnages à suivre le réactive.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_ACCOUNT_2, "Compte : ", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N_DAYS_SAVED_ONE_FOR_EVERY_DAY, "%d jours enregistrés, un pour chaque jour où vous avez joué ce personnage.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TANK, "Tank", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_HEALER, "Soigneur", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_DPS, "DPS", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TANK_DPS, "Tank/DPS", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TANK_HEALER, "Tank/Soigneur", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_DPS_HEALER, "DPS/Soigneur", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TANK_HEALER_DPS, "Tank/Soigneur/DPS", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_TRIAL_SET, "Ensemble d'épreuve", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_CRAFTED_SET, "Ensemble fabriqué", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_OVERLAND_SET, "Ensemble de zone", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_MIXED, "Mixte", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_NONE, "Aucun", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_ALTMER, "Altmer", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_ARGONIAN, "Argonien", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_BOSMER, "Bosmer", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_BRETON, "Bréton", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_DARK_ELF, "Elfe noir", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_IMPERIAL, "Impérial", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_KHAJIIT, "Khajiit", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_NORD, "Nordique", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_ORC, "Orque", 1)
-SafeAddString(FURYSCHARACTERTRACKER_PICK_REDGUARD, "Rougegarde", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_TWO_HANDED, "Arme à deux mains", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_ONE_HAND_AND_SHIELD, "Une main et bouclier", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_DUAL_WIELD, "Deux armes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_BOW, "Arc", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_DESTRUCTION_STAFF, "Bâton de destruction", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_RESTORATION_STAFF, "Bâton de rétablissement", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_LIGHT_ARMOR, "Armure légère", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_MEDIUM_ARMOR, "Armure moyenne", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_HEAVY_ARMOR, "Armure lourde", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_DARK_BROTHERHOOD, "Confrérie noire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_FIGHTERS_GUILD, "Guilde des guerriers", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_MAGES_GUILD, "Guilde des mages", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_PSIJIC_ORDER, "Ordre psijique", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_THIEVES_GUILD, "Guilde des voleurs", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_UNDAUNTED, "Indomptables", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_ASSAULT, "Assaut", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_EXCAVATION, "Excavation", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_SOUL_MAGIC, "Magie des âmes", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_LEGERDEMAIN, "Escroquerie", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_VAMPIRE, "Vampire", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_WEREWOLF, "Loup-garou", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_BLACKSMITHING, "Forge", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_CLOTHING, "Couture", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_WOODWORKING, "Travail du bois", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_JEWELRY_CRAFTING, "Joaillerie", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_ALCHEMY, "Alchimie", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_ENCHANTING, "Enchantement", 1)
-SafeAddString(FURYSCHARACTERTRACKER_LINE_PROVISIONING, "Cuisine", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KIND_DAILY, "quotidiens", 1)
-SafeAddString(FURYSCHARACTERTRACKER_KIND_WEEKLY, "hebdomadaires", 1)
-
+local strings = {
+SI_BINDING_NAME_FURYCT_WINDOW = "Ouvrir/fermer le tableau",
+SI_BINDING_NAME_FURYCT_BRAG = "Ouvrir/fermer le palmarès",
+SI_BINDING_NAME_FURYCT_TIMERS = "Ouvrir/fermer les minuteurs de recherche",
+FURYSCHARACTERTRACKER_LEVEL = "Niveau %s %s %s  ·  %s",
+FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT = "Sur ce compte",
+FURYSCHARACTERTRACKER_MAXED_ON = "Au max sur",
+FURYSCHARACTERTRACKER_CHARACTER = "personnage",
+FURYSCHARACTERTRACKER_ACCOUNT_AS_SAVED_AT_ITS_LAST_LOGOUT = "%s tel qu'enregistré à sa dernière déconnexion",
+FURYSCHARACTERTRACKER_AS_SAVED = "%s tel qu'enregistré %s",
+FURYSCHARACTERTRACKER_LOG_IN_ON_THAT_ACCOUNT_TO = "connectez-vous sur ce compte pour le mettre à jour",
+FURYSCHARACTERTRACKER_NOTHING_READ_YET_THIS_CHARACTER_IS = "Rien n'a encore été lu. Ce personnage est lu quelques secondes après votre connexion.",
+FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION = "%d lus pour la dernière fois par une ancienne version : connectez-vous une fois sur chacun pour remplir les nouvelles colonnes",
+FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS = "%d pas encore lus (les lignes grisées)",
+FURYSCHARACTERTRACKER_N_NOT_READ_YET_THE_DIM_ROWS_LOG_IN = "%d pas encore lus (les lignes grisées) : connectez-vous une fois sur chacun",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_THIS_ACCOUNT_IS = "tous les personnages de ce compte sont ici",
+FURYSCHARACTERTRACKER_FCT_UNREAD_LISTS_THE_OUT_OF = "/fct unread liste ceux qui ne sont plus à jour",
+FURYSCHARACTERTRACKER_WRITS_RESET_AT_YOUR_TIME = "  ·  réinitialisation des commandes à %s (votre heure)",
+FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_YET_ONE_LINE = "  ·  rien à comparer pour l'instant : une ligne est enregistrée pour chaque jour où vous jouez un personnage, et ses gains s'affichent ici dès le lendemain",
+FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME = "%s  ·  Niveau %s %s %s  ·  %s  ·  lu dans le jeu %s (%s)",
+FURYSCHARACTERTRACKER_PROGRESS = "Progression",
+FURYSCHARACTERTRACKER_CLICK_TO_TURN_IT = "[ %s ]  %s : %s  Cliquez pour régler sur %s.",
+FURYSCHARACTERTRACKER_ON = "ACTIVÉ",
+FURYSCHARACTERTRACKER_OFF = "désactivé",
+FURYSCHARACTERTRACKER_ON_2 = "activé",
+FURYSCHARACTERTRACKER_N4_ALERTS = "4. Alertes",
+FURYSCHARACTERTRACKER_ADDON_ABOUT_CLICK_FOR_ITS_ESOUI_PAGE = "%s : %s  Cliquez pour ouvrir sa page ESOUI (le jeu demande d'abord confirmation).",
+FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS = "Comment fonctionne le tableau",
+FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_FROM_THE = "rouvrez cette page depuis la dernière étape de Commencer ici, ou avec /fct guide",
+FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_WITH_THE = "rouvrez cette page avec le bouton Commencer ici du tableau",
+FURYSCHARACTERTRACKER_NOTHING_TO_SHOW_EVERY_CHARACTER_HERE = "Rien à afficher : chaque personnage ici connaît tous les traits, ou aucun n'a encore été lu (connectez-vous une fois sur chacun).",
+FURYSCHARACTERTRACKER_RESEARCHING_1_SLOT_FREE = "%d en recherche  ·  1 emplacement libre",
+FURYSCHARACTERTRACKER_RESEARCHING_N_SLOTS_FREE = "%d en recherche  ·  %d emplacements libres",
+FURYSCHARACTERTRACKER_N1_SLOT_FREE = "1 emplacement libre",
+FURYSCHARACTERTRACKER_NAME_1_SLOT_CRAFTS = "%s : 1 emplacement (%s)",
+FURYSCHARACTERTRACKER_AS_SAVED_AT_THAT_ACCOUNT_S = "  ·  tel qu'enregistré à la dernière déconnexion de ce compte",
+FURYSCHARACTERTRACKER_DONE = "Terminé",
+FURYSCHARACTERTRACKER_SLOT_FREE_START_MORE = "emplacement libre : lancez-en d'autres",
+FURYSCHARACTERTRACKER_IDLE = "Inactif",
+FURYSCHARACTERTRACKER_NOTHING_RESEARCHING = "aucune recherche en cours",
+FURYSCHARACTERTRACKER_YEARS_NONSTOP = "%.1f ans, sans interruption",
+FURYSCHARACTERTRACKER_DAYS_NONSTOP = "%s jours, sans interruption",
+FURYSCHARACTERTRACKER_HOURS_PLAYED = "Heures jouées",
+FURYSCHARACTERTRACKER_CHAMPION_POINTS = "Points de champion",
+FURYSCHARACTERTRACKER_OF_N_ACCOUNT_WIDE = "sur %s, pour tout le compte",
+FURYSCHARACTERTRACKER_OF_N_TRACKED = "sur %s suivies",
+FURYSCHARACTERTRACKER_OF_N_STICKER_BOOK = "sur %s (collection d'ensembles)",
+FURYSCHARACTERTRACKER_OF_N = "sur %s",
+FURYSCHARACTERTRACKER_LOG_IN_TO_READ = "connectez-vous pour lire",
+FURYSCHARACTERTRACKER_MOST_ACHIEVEMENT_POINTS = "Le plus de points de succès",
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED = "Points de compétence gagnés",
+FURYSCHARACTERTRACKER_ACROSS_1_CHARACTER = "répartis sur 1 personnage",
+FURYSCHARACTERTRACKER_ACROSS_N_CHARACTERS = "répartis sur %d personnages",
+FURYSCHARACTERTRACKER_SKILL_LINES_MAXED = "Lignes de compétences au max",
+FURYSCHARACTERTRACKER_TRAITS_RESEARCHED = "Traits recherchés",
+FURYSCHARACTERTRACKER_KNOW_EVERY_TRAIT = "%d connaissent tous les traits",
+FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTERS = "Grands maîtres artisans",
+FURYSCHARACTERTRACKER_N7_CRAFTS_AT_50_EVERY_TRAIT = "7 métiers à 50 + tous les traits",
+FURYSCHARACTERTRACKER_VAMPIRE_WEREWOLF = "Vampire + Loup-garou",
+FURYSCHARACTERTRACKER_BOTH_LINES_MAXED = "les deux lignes au max",
+FURYSCHARACTERTRACKER_SCRIBING_COMPLETE = "Écriture complète",
+FURYSCHARACTERTRACKER_EVERY_GRIMOIRE_AND_SCRIPT = "tous les grimoires et scripts",
+FURYSCHARACTERTRACKER_ALL_COMPANIONS = "Tous les compagnons",
+FURYSCHARACTERTRACKER_EVERY_ONE_UNLOCKED = "tous débloqués",
+FURYSCHARACTERTRACKER_RIDING_MAXED = "Équitation au max",
+FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY = "vitesse, vigueur, charge",
+FURYSCHARACTERTRACKER_MOST_RECIPES_KNOWN = "Le plus de recettes connues",
+FURYSCHARACTERTRACKER_MOST_FURNISHING_PLANS = "Le plus de plans d'ameublement",
+FURYSCHARACTERTRACKER_MOST_MOTIF_STYLES = "Le plus de styles de motifs",
+FURYSCHARACTERTRACKER_SET_ITEMS_COLLECTED = "Objets d'ensemble collectés",
+FURYSCHARACTERTRACKER_OUTFIT_STYLES = "Styles de tenue",
+FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ = "%d personnages lus sur %d",
+FURYSCHARACTERTRACKER_N_OF_N_CHARACTERS_READ_FCT_UNREAD = "%d personnages lus sur %d (/fct unread)",
+FURYSCHARACTERTRACKER_OF_CLASSES = "%s  ·  %d classes sur %d  ·  %s",
+FURYSCHARACTERTRACKER_EVERY_CLASS_EVERY_ROLE = "Toutes les classes. Tous les rôles.",
+FURYSCHARACTERTRACKER_CLASSES_ROLES = "Classes et rôles",
+FURYSCHARACTERTRACKER_CHARACTERS_PRESS_CTRL_C_TO_COPY = "%s caractères. Appuyez sur Ctrl+C pour copier, puis collez dans Discord.",
+FURYSCHARACTERTRACKER_CHARACTERS_MORE_THAN_THE_ONE_DISCORD = "%s caractères : plus que les %s qu'un message Discord accepte sans Nitro. Collez-le en deux parties, ou copiez un onglet moins large.",
+FURYSCHARACTERTRACKER_LEVEL_2 = "**%s**  ·  Niveau %s %s %s  ·  %s",
+FURYSCHARACTERTRACKER_ROLE_PICK = "Rôle : %s",
+FURYSCHARACTERTRACKER_SKILL_POINTS = "%s / %s points de compétence",
+FURYSCHARACTERTRACKER_N_ACHIEVEMENT_POINTS = "%s points de succès",
+FURYSCHARACTERTRACKER_N_HOURS = "%s heures",
+FURYSCHARACTERTRACKER_LINES_MAXED_LIST = "Lignes au max : %s",
+FURYSCHARACTERTRACKER_RESEARCH_RIDING_COMPANIONS = "Recherche %s / %s  ·  Équitation %s / %s  ·  Compagnons %s",
+FURYSCHARACTERTRACKER_WEARING_SETS = "Porte : %s",
+FURYSCHARACTERTRACKER_NOTE_TEXT = "Note : %s",
+FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN = "Appuyez sur Ctrl+C pour copier, puis collez dans Discord.",
+FURYSCHARACTERTRACKER_ROLE_2 = "Rôle",
+FURYSCHARACTERTRACKER_DPS_GEAR = "Équip. DPS",
+FURYSCHARACTERTRACKER_TANK_HEALER_GEAR = "Équip. tank/soigneur",
+FURYSCHARACTERTRACKER_PLANNED_RACE = "Race prévue",
+FURYSCHARACTERTRACKER_LAST_READ_BY_AN_OLDER_VERSION_2 = "%d lus pour la dernière fois par une ancienne version, les nouvelles colonnes montrent donc un tiret (connectez-vous une fois sur chacun) : %s",
+FURYSCHARACTERTRACKER_ALL_1_CHARACTER_ON_THIS_ACCOUNT_WERE_READ = "Tout est à jour : 1 personnage sur ce compte, lu au cours des %d derniers jours. Rien à faire.",
+FURYSCHARACTERTRACKER_ALL_N_CHARACTERS_ON_THIS_ACCOUNT_WERE_READ = "Tout est à jour : %d personnages sur ce compte, lus au cours des %d derniers jours. Rien à faire.",
+FURYSCHARACTERTRACKER_NEVER_READ_LOG_IN_ON_EACH = "%d jamais lus (connectez-vous quelques secondes sur chacun) : %s",
+FURYSCHARACTERTRACKER_NOT_READ_IN_DAYS_OLDEST_FIRST = "%d non lus depuis %d jours, les plus anciens d'abord : %s",
+FURYSCHARACTERTRACKER_D_H = "%d j %d h",
+FURYSCHARACTERTRACKER_H_M = "%d h %d min",
+FURYSCHARACTERTRACKER_M = "%d min",
+FURYSCHARACTERTRACKER_NEVER = "jamais",
+FURYSCHARACTERTRACKER_TODAY = "aujourd'hui",
+FURYSCHARACTERTRACKER_YESTERDAY = "hier",
+FURYSCHARACTERTRACKER_N_DAYS_AGO = "il y a %s jours",
+FURYSCHARACTERTRACKER_WEAPONS = "Armes",
+FURYSCHARACTERTRACKER_N2H = "2M",
+FURYSCHARACTERTRACKER_N1H_S = "1M+B",
+FURYSCHARACTERTRACKER_DW = "2 armes",
+FURYSCHARACTERTRACKER_BOW = "Arc",
+FURYSCHARACTERTRACKER_DESTRO = "Destru",
+FURYSCHARACTERTRACKER_RESTO = "Rétab.",
+FURYSCHARACTERTRACKER_MEDIUM = "Moyenne",
+FURYSCHARACTERTRACKER_GUILDS_AVA = "Guildes et AvA",
+FURYSCHARACTERTRACKER_GUILDS = "Guildes",
+FURYSCHARACTERTRACKER_DARK_BRO = "Confrérie",
+FURYSCHARACTERTRACKER_FIGHTERS = "Guerriers",
+FURYSCHARACTERTRACKER_MAGES = "Mages",
+FURYSCHARACTERTRACKER_PSIJIC = "Psijique",
+FURYSCHARACTERTRACKER_THIEVES = "Voleurs",
+FURYSCHARACTERTRACKER_UNDAUNTED = "Indomptables",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR = "Guerre d'Alliance",
+FURYSCHARACTERTRACKER_WORLD = "Monde",
+FURYSCHARACTERTRACKER_ANTIQUITIES = "Antiquités",
+FURYSCHARACTERTRACKER_SOUL_MAGIC = "Magie des âmes",
+FURYSCHARACTERTRACKER_LEGERDEMAIN = "Escroquerie",
+FURYSCHARACTERTRACKER_WEREWOLF = "Loup-garou",
+FURYSCHARACTERTRACKER_CRAFTING = "Artisanat",
+FURYSCHARACTERTRACKER_SMITH = "Forg.",
+FURYSCHARACTERTRACKER_CLOTH = "Cout.",
+FURYSCHARACTERTRACKER_WOOD = "Bois",
+FURYSCHARACTERTRACKER_JEWELRY = "Joaill.",
+FURYSCHARACTERTRACKER_ALCHEMY = "Alchimie",
+FURYSCHARACTERTRACKER_ENCHANT = "Enchant.",
+FURYSCHARACTERTRACKER_PROVIS = "Cuis.",
+FURYSCHARACTERTRACKER_BLACKSMITHING = "Forge",
+FURYSCHARACTERTRACKER_CLOTHING = "Couture",
+FURYSCHARACTERTRACKER_ENCHANTING = "Enchantement",
+FURYSCHARACTERTRACKER_PROVISIONING = "Cuisine",
+FURYSCHARACTERTRACKER_WOODWORKING = "Travail du bois",
+FURYSCHARACTERTRACKER_JEWELRY_CRAFTING = "Joaillerie",
+FURYSCHARACTERTRACKER_VIOLET_MAXED_BAR_HOW_FAR_ALONG = "|cA08CFFViolet|r au max  ·  barre = avancement  ·  |c8A86B0-|r rien  ·  |c5CC2FFbleu|r votre choix  ·  |cFFC857ambre|r vous attend  ·  cliquez sur un nom pour les détails  ·  clic droit pour le menu",
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON = "Pas encore lu. Connectez-vous une fois sur ce personnage et sa ligne se remplit.",
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_2 = "Pas encore lu. Connectez-vous une fois sur ce personnage, quelques secondes suffisent, et l'addon lit tout ce qui le concerne.\nClic droit pour le retirer du tableau.",
+FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN = "Cliquez pour trier selon cette colonne. Cliquez encore pour inverser, une troisième fois pour votre propre ordre.",
+FURYSCHARACTERTRACKER_TYPE_PART_OF_A_NAME_OR = "Tapez une partie d'un nom, ou n'importe quoi qu'affiche une colonne de cet onglet, pour ne montrer que ces personnages.",
+FURYSCHARACTERTRACKER_THE_ACCOUNT_AND_MEGASERVER_ON_THE = "Le compte et le mégaserveur affichés sur le tableau. Chaque compte qui joue sur ce PC apparaît ici après s'être connecté une fois avec l'addon activé.\nLes autres comptes montrent ce qu'ils ont enregistré à leur dernière déconnexion.",
+FURYSCHARACTERTRACKER_SETTINGS_ALSO_SETTINGS_ADDONS_FURY_S = "Réglages\n(aussi Réglages > Extensions > Fury's Character Tracker, ou /fct settings)",
+FURYSCHARACTERTRACKER_NEW_HERE_A_SHORT_GUIDE_THROUGH = "Nouveau ici ? Un court guide pour la première configuration : mettre vos personnages sur le tableau, les alertes et ce qui se passe à la connexion.\n(aussi /fct start)",
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS = "Minuteurs de recherche",
+FURYSCHARACTERTRACKER_EVERY_RESEARCH_SLOT_ON_THIS_ACCOUNT = "Chaque emplacement de recherche de ce compte : ce qui est en recherche, le temps restant et les emplacements libres.\n(aussi /fct timers)",
+FURYSCHARACTERTRACKER_BRAG_CARD = "Palmarès",
+FURYSCHARACTERTRACKER_YOUR_ROSTER_S_BEST_NUMBERS_ON = "Les meilleurs chiffres de vos personnages sur une seule carte, à la bonne taille pour une capture d'écran à partager sur Discord.\n(aussi /fct brag)",
+FURYSCHARACTERTRACKER_THE_TAB_YOU_ARE_LOOKING_AT = "L'onglet que vous regardez sous forme de texte, prêt à coller dans Discord.\nIl s'ouvre déjà sélectionné : appuyez sur Ctrl+C, puis collez.",
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL = "Exporter vers Excel",
+FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_FREE = "Enregistre le tableau pour les outils Windows gratuits, qui écrivent le fichier Excel. Cela recharge l'interface, et vous demande d'abord.\nSans rechargement : la visionneuse hors ligne des outils Windows a son propre bouton Enregistrer pour Excel.",
+FURYSCHARACTERTRACKER_READ_THIS_CHARACTER = "Lire ce personnage",
+FURYSCHARACTERTRACKER_READS_THE_CHARACTER_YOU_ARE_ON = "Lit le personnage sur lequel vous êtes en ce moment. Cela se fait aussi tout seul à la connexion et après une progression.",
+FURYSCHARACTERTRACKER_THIS_SAVES_THE_BOARD_AND_RELOADS_THE_UI = "Ceci enregistre le tableau et recharge l'interface (quelques secondes, comme /reloadui).\n\nLe fichier lui-même est écrit par les outils Windows gratuits. Obtenez-les avec /fct tools, puis, au choix, ouvrez la visionneuse hors ligne et cliquez sur Enregistrer pour Excel (aucun rechargement nécessaire), ou double-cliquez une fois sur Turn On Auto Export.cmd dans le dossier des outils Windows (c'est un fichier dans ce dossier, pas un réglage en jeu) et ESO Characters.csv apparaît dans Documents\\Elder Scrolls Online après le rechargement.\n\nRecharger maintenant ?",
+FURYSCHARACTERTRACKER_SAVED_1_CHARACTER_FOR_EXPORT = "Export enregistré : 1 personnage. Si vous avez lancé Turn On Auto Export.cmd depuis le dossier des outils Windows, ESO Characters.csv sera dans Documents\\Elder Scrolls Online dans quelques secondes. Sinon, ouvrez la visionneuse hors ligne et cliquez sur Enregistrer pour Excel.",
+FURYSCHARACTERTRACKER_SAVED_N_CHARACTERS_FOR_EXPORT = "Export enregistré : %d personnages. Si vous avez lancé Turn On Auto Export.cmd depuis le dossier des outils Windows, ESO Characters.csv sera dans Documents\\Elder Scrolls Online dans quelques secondes. Sinon, ouvrez la visionneuse hors ligne et cliquez sur Enregistrer pour Excel.",
+FURYSCHARACTERTRACKER_FCT_OPEN_THE_BOARD_ALSO_ON = "/fct  ouvrir le tableau (aussi avec une touche : Commandes > Touches > Fury's Character Tracker)",
+FURYSCHARACTERTRACKER_FCT_START_THE_START_HERE_GUIDE = "/fct start  le guide Commencer ici : la première configuration, étape par étape",
+FURYSCHARACTERTRACKER_FCT_GUIDE_HOW_THE_BOARD_WORKS = "/fct guide  comment fonctionne le tableau, en une page",
+FURYSCHARACTERTRACKER_FCT_OVERVIEW_CLASS_WEAPONS_ARMOR_GUILDS = "/fct overview, class, weapons, armor, guilds, world, crafting, traits, daily, weekly, collections, points, wallet, progress, sets  ouvrir un onglet",
+FURYSCHARACTERTRACKER_FCT_BRAG_THE_BRAG_CARD_YOUR = "/fct brag  le palmarès : vos meilleurs chiffres sur un seul écran, pour une capture d'écran",
+FURYSCHARACTERTRACKER_FCT_TIMERS_RESEARCH_TIMERS_WINDOW_WHAT = "/fct timers  fenêtre des minuteurs de recherche : ce que chaque personnage recherche et le temps restant",
+FURYSCHARACTERTRACKER_FCT_RESEARCH_RESEARCH_SLOTS_AND_TIMERS = "/fct research  emplacements et minuteurs de recherche dans le chat",
+FURYSCHARACTERTRACKER_FCT_SETTINGS_OPEN_THE_SETTINGS_PAGE = "/fct settings  ouvrir la page des réglages (ou l'engrenage du tableau)",
+FURYSCHARACTERTRACKER_FCT_ALERTS_ON_OFF_CHAT_LINE = "/fct alerts on | off  ligne de chat quand une recherche ou une leçon d'équitation est prête sur n'importe quel personnage",
+FURYSCHARACTERTRACKER_FCT_UNREAD_CHARACTERS_NEVER_READ_OR = "/fct unread  personnages jamais lus, ou non lus depuis 7 jours (/fct unread 30 pour 30 jours)",
+FURYSCHARACTERTRACKER_FCT_SCAN_READ_THIS_CHARACTER_AGAIN = "/fct scan  relire ce personnage maintenant",
+FURYSCHARACTERTRACKER_FCT_EXPORT_EXPORT_TO_EXCEL_ASKS = "/fct export  exporter vers Excel (demande d'abord, puis recharge l'interface ; les outils Windows écrivent le fichier)",
+FURYSCHARACTERTRACKER_FCT_TOOLS_GET_THE_WINDOWS_TOOLS = "/fct tools  obtenir les outils Windows (visionneuse hors ligne, export Excel) depuis GitHub",
+FURYSCHARACTERTRACKER_N1_GET_YOUR_CHARACTERS_ON_THE = "1. Mettre vos personnages sur le tableau",
+FURYSCHARACTERTRACKER_LOG_IN_ON_EACH_CHARACTER_ONCE = "Connectez-vous une fois sur chaque personnage. Quelques secondes suffisent : l'addon le lit juste après la connexion.",
+FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE = "Les personnages pas encore lus sont les lignes grisées en bas du tableau. /fct unread les liste dans le chat.",
+FURYSCHARACTERTRACKER_CHARACTERS_NOT_READ_YET_ARE_THE_2 = "Les personnages pas encore lus sont les lignes grisées en bas du tableau.",
+FURYSCHARACTERTRACKER_AFTER_THAT_A_CHARACTER_UPDATES_BY = "Ensuite, un personnage se met à jour tout seul chaque fois que vous le jouez. Rien à cliquer.",
+FURYSCHARACTERTRACKER_THE_GAME_SAVES_WHEN_YOU_LOG = "Le jeu enregistre quand vous vous déconnectez ou rechargez l'interface. Rouvrez ensuite la visionneuse hors ligne pour voir les nouveautés.",
+FURYSCHARACTERTRACKER_N2_READ_THE_BOARD = "2. Lire le tableau",
+FURYSCHARACTERTRACKER_VIOLET_TILE_MAXED_A_BAR_BEHIND = "Tuile violette = au max.   Barre derrière un nombre = avancement.   Tiret grisé = pas commencé.   Bleu = votre propre choix.   Ambre = vous attend.",
+FURYSCHARACTERTRACKER_HOVER_ANY_CELL_OR_ANY_COLUMN = "Survolez n'importe quelle cellule, ou n'importe quel titre de colonne, pour savoir ce qu'il signifie. Cliquez sur un titre de colonne pour trier.",
+FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED = "Cliquez sur un personnage pour tout ce qui est enregistré à son sujet. Clic droit sur une ligne pour son menu : détails, monter ou descendre, note, copier, retirer.",
+FURYSCHARACTERTRACKER_CLICK_A_CHARACTER_FOR_EVERYTHING_SAVED_2 = "Cliquez sur un personnage pour tout ce qui est enregistré à son sujet. Clic droit sur une ligne pour la copier pour Discord. Les choix, les notes et l'ordre des lignes se modifient en jeu.",
+FURYSCHARACTERTRACKER_THE_BOTTOM_ROW_COUNTS_HOW_MANY = "La ligne du bas compte combien de personnages ont chaque colonne au max.",
+FURYSCHARACTERTRACKER_N3_THE_TABS = "3. Les onglets",
+FURYSCHARACTERTRACKER_OVERVIEW_HOW_MANY_SKILL_LINES_OF = "Vue d'ensemble : combien de lignes de compétences de chaque type sont au max, avec les points de compétence, la recherche et l'équitation.",
+FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_ALLIANCE_THE_THREE = "Classe : niveau, race, alliance, les trois lignes de compétences de classe que chaque personnage utilise, et les autres lignes de classe qu'il a entraînées.",
+FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING = "Armes, Armure, Guildes et AvA, Monde, Artisanat : le rang de chaque ligne de compétences.",
+FURYSCHARACTERTRACKER_RESEARCH_TRAITS_KNOWN_IN_EACH_CRAFT = "Recherche : traits connus dans chaque métier, emplacements de recherche utilisés, temps avant la fin de la prochaine.",
+FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL = "Quotidien : ce que chaque personnage peut encore faire aujourd'hui. Commandes d'artisanat, leçon d'équitation, emplacements de recherche libres, et le premier donjon aléatoire, champ de bataille et partie de Récits de Gloires du jour (récompense et gros bonus d'XP).",
+FURYSCHARACTERTRACKER_WEEKLY_THE_WEEKLY_LEADERBOARDS_THE_WEEKLY = "Hebdomadaire : les classements hebdomadaires (l'épreuve et l'arène de la semaine, nommées dans les titres de colonne, l'Archive infinie, les champs de bataille). Chaque ligne montre qui a fait quoi ; la ligne du bas est le meilleur score et la place du compte. Ambre = hors du top 500, là où vont les récompenses.",
+FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_FURNISHING_PLANS_MOTIFS_SCRI = "Collections : recettes, plans d'ameublement, motifs, écriture, compagnons et heures jouées.",
+FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_POINTS_STILL = "Points de compétence : où se trouvent les points restant à gagner : éclats célestes, événements de groupe des donjons publics, rang de Guerre d'Alliance.",
+FURYSCHARACTERTRACKER_WALLET_CP_GOLD_AND_OTHER_CURRENCIES = "Bourse et PC : or et autres monnaies, place dans le sac, points de champion. La banque est sur la ligne au-dessus.",
+FURYSCHARACTERTRACKER_PROGRESS_WHAT_EACH_CHARACTER_GAINED_IN = "Progression : ce que chaque personnage a gagné au cours des 7 et 30 derniers jours.",
+FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_ROLE_GEAR = "Rôles et équipement : vos propres choix de rôle, d'équipement et de race, une note, et les ensembles que porte chaque personnage.",
+FURYSCHARACTERTRACKER_N4_ALERTS_EVERYTHING_STARTS_TURNED_OFF = "4. Alertes : tout est désactivé au départ. Cliquez sur une ligne pour la basculer.",
+FURYSCHARACTERTRACKER_N5_MORE = "5. Plus",
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR = "Minuteurs de recherche, Palmarès, Copier pour Discord : des boutons sous le tableau. L'engrenage en haut ouvre les Réglages.",
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_BRAG_CARD_COPY_FOR_2 = "Minuteurs de recherche, Palmarès, Copier pour Discord et Enregistrer pour Excel : des boutons sous le tableau.",
+FURYSCHARACTERTRACKER_KEYS_FOR_THE_BOARD_AND_ITS = "Touches pour le tableau et ses fenêtres : Commandes > Touches > Fury's Character Tracker.",
+FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_ON_THIS_PC_THE = "Autres comptes sur ce PC : le bouton en haut à droite du tableau passe de l'un à l'autre.",
+FURYSCHARACTERTRACKER_OFFLINE_VIEWER_AND_EXCEL_EXPORT_THE = "Visionneuse hors ligne et export Excel : les outils Windows gratuits. Cliquez ici pour les obtenir (le jeu demande d'abord).",
+FURYSCHARACTERTRACKER_ALERTS_ARE_SWITCHED_IN_GAME_THE = "Les alertes se règlent en jeu : la page Commencer ici, ou Réglages > Extensions > Fury's Character Tracker.",
+FURYSCHARACTERTRACKER_RESEARCH_FINISHED = "Recherche terminée",
+FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_RESEARCH_FINISHES = "une ligne de chat quand une recherche se termine sur n'importe quel personnage.",
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY = "Leçon d'équitation disponible",
+FURYSCHARACTERTRACKER_A_CHAT_LINE_WHEN_A_CHARACTER = "une ligne de chat quand un personnage peut prendre sa prochaine leçon.",
+FURYSCHARACTERTRACKER_SUMMARY_AT_LOGIN = "Résumé à la connexion",
+FURYSCHARACTERTRACKER_ONE_CHAT_LINE_NAMING_WHAT_FINISHED = "une ligne de chat qui nomme ce qui s'est terminé pendant votre absence.",
+FURYSCHARACTERTRACKER_OPEN_THE_BOARD_AT_LOGIN = "Ouvrir le tableau à la connexion",
+FURYSCHARACTERTRACKER_THE_BOARD_IS_ON_SCREEN_EVERY = "le tableau s'affiche à chaque connexion.",
+FURYSCHARACTERTRACKER_OVERVIEW = "Vue d'ensemble",
+FURYSCHARACTERTRACKER_EVERYTHING_AT_A_GLANCE_HOW_MANY = "Tout en un coup d'œil : combien de lignes de chaque groupe sont au max.",
+FURYSCHARACTERTRACKER_WHO_EACH_CHARACTER_IS_LEVEL_RACE = "Qui est chaque personnage : niveau, race et alliance, les trois lignes de compétences de classe qu'il utilise, s'il s'agit d'un build de classe pure ou d'une sous-classe, et les autres lignes de classe qu'il a entraînées.",
+FURYSCHARACTERTRACKER_THE_RANK_OF_EVERY_WEAPON_SKILL = "Le rang de chaque ligne de compétences d'arme. Le rang maximum est 50.",
+FURYSCHARACTERTRACKER_THE_RANK_OF_THE_THREE_ARMOR = "Le rang des trois lignes de compétences d'armure. Le rang maximum est 50.",
+FURYSCHARACTERTRACKER_GUILD_AND_ALLIANCE_WAR_SKILL_LINES = "Lignes de compétences de guilde et de Guerre d'Alliance. Chacune a son propre rang maximum : survolez un titre de colonne.",
+FURYSCHARACTERTRACKER_WORLD_SKILL_LINES_SUCH_AS_LEGERDEMAIN = "Lignes de compétences du monde comme Escroquerie, Magie des âmes et Vampire, et la écriture.",
+FURYSCHARACTERTRACKER_THE_RANK_OF_THE_SEVEN_CRAFTING = "Le rang des sept lignes de compétences d'artisanat, et les traits recherchés.",
+FURYSCHARACTERTRACKER_RESEARCH = "Recherche",
+FURYSCHARACTERTRACKER_TRAITS_KNOWN_AND_MISSING_PER_CRAFT = "Traits connus et manquants par métier, emplacements et minuteurs de recherche. Survolez un métier pour les détails.\nMinuteurs de recherche (bouton en dessous, ou /fct timers) liste chaque recherche avec son temps restant.",
+FURYSCHARACTERTRACKER_DAILY = "Quotidien",
+FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_CAN_STILL_DO = "Ce que chaque personnage peut encore faire aujourd'hui : commandes d'artisanat depuis la réinitialisation du jour, la leçon d'équitation, les emplacements de recherche libres, et le premier donjon aléatoire, champ de bataille et match de Récits de Gloires du jour (récompense et gros bonus d'XP).",
+FURYSCHARACTERTRACKER_WEEKLY = "Hebdomadaire",
+FURYSCHARACTERTRACKER_THE_WEEKLY_LEADERBOARDS_WHICH_CHARACTERS_RAN = "Les classements hebdomadaires : quels personnages ont fait l'épreuve de la semaine, l'arène de la semaine et l'Archive infinie, et sur la ligne du bas le meilleur score et la place de ce compte dans chacun, avec les champs de bataille. En plus, le palier de récompense de Cyrodiil par personnage.\nAmbre = un score hors du top 500, là où vont les récompenses : il faut une meilleure partie.",
+FURYSCHARACTERTRACKER_COLLECTIONS = "Collections",
+FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING = "Recettes, plans d'ameublement, motifs, écriture, équitation, compagnons et temps de jeu.",
+FURYSCHARACTERTRACKER_WHERE_THE_SKILL_POINTS_STILL_TO = "Où se trouvent les points de compétence restant à gagner : éclats célestes, événements de groupe des donjons publics et rang de Guerre d'Alliance.",
+FURYSCHARACTERTRACKER_WALLET_CP = "Bourse et PC",
+FURYSCHARACTERTRACKER_TOTAL = "Total",
+FURYSCHARACTERTRACKER_GOLD_TEL_VAR_ALLIANCE_POINTS_WRIT = "Or, Tel Var, points d'Alliance, bons de commande et place dans le sac par personnage, et points de champion dépensés par arbre.\nLa ligne au-dessus des colonnes montre la banque et ce que tout le compte partage.",
+FURYSCHARACTERTRACKER_WHAT_EACH_CHARACTER_GAINED_IN_THE = "Ce que chaque personnage a gagné au cours des 7 et 30 derniers jours : or, heures jouées, points de compétence, points de succès et traits.",
+FURYSCHARACTERTRACKER_ROLES_GEAR = "Rôles et équipement",
+FURYSCHARACTERTRACKER_YOUR_OWN_PICKS_AND_NOTE_PER = "Vos propres choix et une note par personnage, et les ensembles que chacun porte. Cliquez sur une cellule bleue pour la modifier.",
+FURYSCHARACTERTRACKER_RESEARCH_DONE = "Recherche terminée : %s%s, %s %s (%s)",
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2 = "Leçon d'équitation disponible : %s%s",
+FURYSCHARACTERTRACKER_ALERTS_ON_A_CHAT_LINE_WHEN_RESEARCH = "Alertes activées : une ligne de chat quand une recherche ou une leçon d'équitation est prête sur n'importe quel personnage.",
+FURYSCHARACTERTRACKER_ALERTS_OFF_A_CHAT_LINE_WHEN_RESEARCH = "Alertes désactivées : une ligne de chat quand une recherche ou une leçon d'équitation est prête sur n'importe quel personnage.",
+FURYSCHARACTERTRACKER_RESEARCH_FINISHED_ON_FCT_RESEARCH_FOR = "Recherche terminée sur %s. /fct research pour les détails.",
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_ON = "Leçon d'équitation disponible sur %s.",
+FURYSCHARACTERTRACKER_EXPORT_AND_RELOAD = "Exporter et recharger",
+FURYSCHARACTERTRACKER_UPDATED = "Mis à jour %s.",
+FURYSCHARACTERTRACKER_IS_TURNED_OFF_IN_CHARACTER_TRACKER = "%s est désactivé dans les réglages de Character Tracker > Personnages à suivre.",
+FURYSCHARACTERTRACKER_WRITS_OPEN_TODAY = "Commandes ouvertes aujourd'hui",
+FURYSCHARACTERTRACKER_ALL_WRITS_DONE_TODAY = "Toutes les commandes faites aujourd'hui",
+FURYSCHARACTERTRACKER_N1_WRIT_OPEN_ON_1_CHARACTER = "1 commande ouverte sur 1 personnage",
+FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_1_CHARACTER = "%d commandes ouvertes sur 1 personnage",
+FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_N_CHARACTERS = "%d commandes ouvertes sur %d personnages",
+FURYSCHARACTERTRACKER_CHARACTERS = "personnages",
+FURYSCHARACTERTRACKER_DAILY_CRAFTING_WRITS_NOT_DONE_YET = "Commandes d'artisanat quotidiennes pas encore faites aujourd'hui, pour les métiers que chaque personnage a faits ces deux dernières semaines. Aucune pour l'instant.",
+FURYSCHARACTERTRACKER_WRITS_NOT_DONE_YET_TODAY = "Commandes pas encore faites aujourd'hui :",
+FURYSCHARACTERTRACKER_CLICK_TO_OPEN_THE_DAILY_TAB = "Cliquez pour ouvrir l'onglet Quotidien.",
+FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_LEFT = "Défis journaliers restants",
+FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_NOT_READ_YET_TODAY = "Défis journaliers pas encore lus aujourd'hui",
+FURYSCHARACTERTRACKER_ALL_DAILY_ENDEAVORS_DONE = "Les %d défis journaliers sont faits",
+FURYSCHARACTERTRACKER_OF_DAILY_ENDEAVORS_LEFT = "%d défis journaliers sur %d restants",
+FURYSCHARACTERTRACKER_THE_ACCOUNT_S_DAILY_ENDEAVORS_CHALLENGES = "Les défis journaliers du compte pas encore terminés aujourd'hui. Cliquez pour ouvrir l'onglet Quotidien.",
+FURYSCHARACTERTRACKER_RANDOM_DUNGEON = "donjon aléatoire",
+FURYSCHARACTERTRACKER_BATTLEGROUND = "champ de bataille",
+FURYSCHARACTERTRACKER_WEEKLY_TRIAL = "Épreuve de la semaine",
+FURYSCHARACTERTRACKER_WEEKLY_ARENA = "Arène de la semaine",
+FURYSCHARACTERTRACKER_N_SLOTS_FREE = "%d emplacements libres",
+FURYSCHARACTERTRACKER_NAME_N_SLOTS_CRAFTS = "%s : %d emplacements (%s)",
+FURYSCHARACTERTRACKER_CHARACTERS_WITH_FREE_RESEARCH_SLOTS = "Personnages avec des emplacements de recherche libres",
+FURYSCHARACTERTRACKER_RESEARCH_2 = "recherche",
+FURYSCHARACTERTRACKER_RIDING_LESSONS_READY = "Leçons d'équitation disponibles",
+FURYSCHARACTERTRACKER_RIDING = "équitation",
+FURYSCHARACTERTRACKER_DAILY_REWARDS_WAITING_HERE = "Récompenses quotidiennes en attente ici",
+FURYSCHARACTERTRACKER_DAILY_REWARDS = "récompenses quotidiennes",
+FURYSCHARACTERTRACKER_SKILL_POINTS_TO_SPEND = "Points de compétence à dépenser",
+FURYSCHARACTERTRACKER_N_SKILL_POINTS_WAITING_TO_BE_SPENT = "%d points de compétence à dépenser.",
+FURYSCHARACTERTRACKER_SKILL_POINTS_3 = "points de compétence",
+FURYSCHARACTERTRACKER_N1_WEEKLY_ENDEAVOR_LEFT = "1 aspiration hebdomadaire restante",
+FURYSCHARACTERTRACKER_N_WEEKLY_ENDEAVORS_LEFT = "%d aspirations hebdomadaires restantes",
+FURYSCHARACTERTRACKER_NO_SCORE_YET = "%s : %s, pas encore de score",
+FURYSCHARACTERTRACKER_NAME_NO_SCORE_YET = "%s : pas encore de score",
+FURYSCHARACTERTRACKER_WEEKLIES_LEFT = "Hebdomadaires restantes",
+FURYSCHARACTERTRACKER_WEEKLIES = "hebdomadaires",
+FURYSCHARACTERTRACKER_READY_FOR_YOU = "Prêt pour vous",
+FURYSCHARACTERTRACKER_NOTHING_READY_FOR_YOU = "Rien de prêt pour vous",
+FURYSCHARACTERTRACKER_READY_LIST = "Prêt : %s",
+FURYSCHARACTERTRACKER_RESEARCH_SLOTS_RIDING_LESSONS_DAILY_REWARDS = "Emplacements de recherche, leçons d'équitation, récompenses quotidiennes, points de compétence et hebdomadaires. Rien n'attend sur ce compte pour l'instant.",
+FURYSCHARACTERTRACKER_AND_MORE = "   ...et %d de plus",
+FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT_CHARACTERS_COUNT_FROM = "Sur ce compte. Les personnages comptent depuis leur dernière connexion. Cliquez pour ouvrir l'onglet Recherche, Shift+clic pour les autres.",
+FURYSCHARACTERTRACKER_RESEARCH_TAB = "Onglet Recherche",
+FURYSCHARACTERTRACKER_DAILY_TAB = "Onglet Quotidien",
+FURYSCHARACTERTRACKER_WEEKLY_TAB = "Onglet Hebdomadaire",
+FURYSCHARACTERTRACKER_COLLECTIONS_TAB_RIDING = "Onglet Collections (équitation)",
+FURYSCHARACTERTRACKER_SKILL_POINTS_TAB = "Onglet Points de compétence",
+FURYSCHARACTERTRACKER_ITEM_TRAIT_AND_N_MORE_THIS_WEEK = "%s, %s (et %d autres cette semaine)",
+FURYSCHARACTERTRACKER_RESEARCH_DONE_NAME = "Recherche terminée : %s",
+FURYSCHARACTERTRACKER_RIDING_LESSON_READY_NAME = "Leçon d'équitation disponible : %s",
+FURYSCHARACTERTRACKER_DUNGEON = "Donjon",
+FURYSCHARACTERTRACKER_THE_FIRST_RANDOM_DUNGEON_OF_THE = "Le premier donjon aléatoire du jour, normal ou vétéran, rapporte un gros bonus d'XP en plus de la récompense.",
+FURYSCHARACTERTRACKER_BATTLEGROUND_2 = "Champ de bataille",
+FURYSCHARACTERTRACKER_THE_FIRST_BATTLEGROUND_OF_THE_DAY = "Le premier champ de bataille du jour rapporte un gros bonus d'XP en plus de la récompense.",
+FURYSCHARACTERTRACKER_TRIBUTE = "Gloires",
+FURYSCHARACTERTRACKER_TALES_OF_TRIBUTE_MATCH = "Match de Récits de Gloires",
+FURYSCHARACTERTRACKER_CHALLENGES_HAVE_RESET_SINCE_THE_LAST_READ = "Défis %s réinitialisés depuis la dernière lecture",
+FURYSCHARACTERTRACKER_CHALLENGES_OF_DONE = "Défis %s : %d sur %d faits",
+FURYSCHARACTERTRACKER_TODAY_S_REWARD_FOR_A_FROM = "Récompense du jour (%s) de la recherche de groupe.%s\nTerminé = obtenue, avec le temps avant de pouvoir l'obtenir à nouveau. Prêt = en attente d'être obtenue.",
+FURYSCHARACTERTRACKER_READY_2 = "Prêt",
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_3 = "Pas encore lu : connectez-vous une fois sur ce personnage.",
+FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_NAME = "La récompense quotidienne (%s) vous attend.",
+FURYSCHARACTERTRACKER_THE_DAILY_REWARD_IS_WAITING_WITH_XP_BONUS = "La récompense quotidienne (%s) vous attend, avec son gros bonus d'XP.",
+FURYSCHARACTERTRACKER_DAILY_REWARD_EARNED_THE_NEXT_ONE = "Récompense quotidienne (%s) obtenue. La prochaine est prête dans %s.",
+FURYSCHARACTERTRACKER_TRIALS_TRIAL_QUESTS_THIS_CHARACTER_HANDED = "Épreuves : quêtes d'épreuve que ce personnage a rendues au cours des 7 derniers jours.\nCompté depuis le jour où vous avez commencé à utiliser cette version.",
+FURYSCHARACTERTRACKER_NO_TRIAL_QUEST_HANDED_IN_DURING = "Aucune quête d'épreuve rendue au cours des 7 derniers jours.",
+FURYSCHARACTERTRACKER_TRIAL_QUESTS_HANDED_IN_LAST_7 = "Quêtes d'épreuve rendues, 7 derniers jours",
+FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD_AND_XP_BONUS = "Récompense quotidienne (%s) et bonus d'XP",
+FURYSCHARACTERTRACKER_DAILY_ACTIVITY_REWARD = "Récompense quotidienne (%s)",
+FURYSCHARACTERTRACKER_TRIAL_QUESTS_LAST_7_DAYS = "Quêtes d'épreuve, 7 derniers jours",
+FURYSCHARACTERTRACKER_CHARACTER_2 = "Personnage",
+FURYSCHARACTERTRACKER_YOUR_CHARACTERS_CLICK_ONE_FOR_EVERYTHING = "Vos personnages. Cliquez sur l'un d'eux pour tout ce qui est enregistré à son sujet. Clic droit pour le menu.",
+FURYSCHARACTERTRACKER_LEVEL_READ_FROM_THE_GAME_2 = "%s\nNiveau %s %s %s\nLu dans le jeu %s (%s)",
+FURYSCHARACTERTRACKER_CLICK_FOR_DETAILS_RIGHT_CLICK_FOR = "\n\nCliquez pour les détails. Clic droit pour le menu.",
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_CLASS = "La classe du personnage.",
+FURYSCHARACTERTRACKER_RACE = "Race",
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_RACE = "La race du personnage.",
+FURYSCHARACTERTRACKER_THE_CHARACTER_S_ALLIANCE = "L'alliance du personnage.",
+FURYSCHARACTERTRACKER_LEVEL_3 = "Niveau",
+FURYSCHARACTERTRACKER_CHARACTER_LEVEL_50_IS_THE_TOP = "Niveau du personnage. 50 est le maximum ; ensuite viennent les points de champion, que tout le compte partage.",
+FURYSCHARACTERTRACKER_ACH_POINTS = "Pts succès",
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_EARNED_ON_THIS_CHARACTER = "Points de succès gagnés sur ce personnage.",
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_N = "Points de succès : %s",
+FURYSCHARACTERTRACKER_HOURS_2 = "Heures",
+FURYSCHARACTERTRACKER_HOURS_PLAYED_PLAYED = "Heures jouées (/played)",
+FURYSCHARACTERTRACKER_HOURS_PLAYED_ON_THIS_CHARACTER = "Heures jouées sur ce personnage.",
+FURYSCHARACTERTRACKER_UPDATED_2 = "Mis à jour",
+FURYSCHARACTERTRACKER_UPDATED_THE_LAST_DAY_THIS_CHARACTER = "Mis à jour : le dernier jour où ce personnage a été lu dans le jeu.",
+FURYSCHARACTERTRACKER_READ_FROM_THE_GAME_AGO = "Lu dans le jeu %s.\n/fct unread liste les personnages qui ne sont plus à jour.",
+FURYSCHARACTERTRACKER_ACHIEVEMENT_POINTS_3 = "Points de succès",
+FURYSCHARACTERTRACKER_PURE_CLASS_ALL_THREE_LINES_ARE_ITS_OWN = "Classe pure (%s) : les trois lignes sont les siennes, d'où la maîtrise de classe.",
+FURYSCHARACTERTRACKER_CLASS_2 = "classe",
+FURYSCHARACTERTRACKER_SUBCLASSING_1_LINE_FROM_ANOTHER_CLASS = "Sous-classe : 1 ligne d'une autre classe, donc pas de maîtrise de classe.",
+FURYSCHARACTERTRACKER_SUBCLASSING_N_LINES_FROM_ANOTHER_CLASS = "Sous-classe : %d lignes d'une autre classe, donc pas de maîtrise de classe.",
+FURYSCHARACTERTRACKER_IN_TRAINING = "en entraînement",
+FURYSCHARACTERTRACKER_CLASS_LINE_N = "Ligne de classe %s",
+FURYSCHARACTERTRACKER_A_CLASS_SKILL_LINE_THIS_CHARACTER_IS_USING = "Une ligne de compétences de classe que ce personnage utilise, et son rang (le rang maximum est %s).\nAvec une sous-classe, jusqu'à deux des trois peuvent venir d'une autre classe.",
+FURYSCHARACTERTRACKER_NO_CLASS_LINE_HERE = "Aucune ligne de classe ici.",
+FURYSCHARACTERTRACKER_BUILD = "Build",
+FURYSCHARACTERTRACKER_BUILD_PURE_WHEN_ALL_THREE_CLASS = "Build : Pure quand les trois lignes de classe utilisées sont celles du personnage, Sous-classe quand une ou deux viennent d'une autre classe.\nUn build de classe pure a la maîtrise de classe ; la sous-classe y renonce.",
+FURYSCHARACTERTRACKER_PURE_2 = "Pure",
+FURYSCHARACTERTRACKER_SUBCLASS = "Sous-classe",
+FURYSCHARACTERTRACKER_MAXED = "Au max",
+FURYSCHARACTERTRACKER_MAXED_HOW_MANY_OF_THE_THREE_AT_RANK = "Au max : combien des trois lignes de classe utilisées sont au rang %s.",
+FURYSCHARACTERTRACKER_OTHER_CLASS_LINES = "Autres lignes de classe",
+FURYSCHARACTERTRACKER_OTHER_CLASS_LINES_THIS_CHARACTER_HAS = "Autres lignes de classe de ce personnage : lignes en entraînement, et lignes entraînées auparavant qui ne sont pas utilisées maintenant.\nSurvolez une cellule pour la liste complète.",
+FURYSCHARACTERTRACKER_NO_OTHER_CLASS_LINES_TRAINED = "Aucune autre ligne de classe entraînée.",
+FURYSCHARACTERTRACKER_NOT_IN_USE = "non utilisée",
+FURYSCHARACTERTRACKER_CLASS_LINES = "Lignes de classe",
+FURYSCHARACTERTRACKER_LEVEL_4 = "%s (niveau %d)",
+FURYSCHARACTERTRACKER_COMPANIONS = "Compagnons",
+FURYSCHARACTERTRACKER_COMPANIONS_THIS_CHARACTER_CAN_SUMMON_EACH = "Compagnons que ce personnage peut invoquer.\nChaque personnage doit terminer la première quête d'un compagnon avant de pouvoir l'utiliser.\nSurvolez une cellule pour leurs noms et niveaux.",
+FURYSCHARACTERTRACKER_NO_COMPANIONS_UNLOCKED = "Aucun compagnon débloqué",
+FURYSCHARACTERTRACKER_UNLOCKED_LIST = "Débloqués : %s",
+FURYSCHARACTERTRACKER_LEVEL_N = "Niveau %s",
+FURYSCHARACTERTRACKER_OF_2 = "%s %s sur %s",
+FURYSCHARACTERTRACKER_UNLOCKED_2 = "débloqués",
+FURYSCHARACTERTRACKER_RAPPORT_LIST = "Relation : %s",
+FURYSCHARACTERTRACKER_A_COMPANION_S_LEVEL_SHOWS_HERE = "Le niveau d'un compagnon s'affiche ici une fois que vous l'avez sorti avec cette version.",
+FURYSCHARACTERTRACKER_HEAD = "Tête",
+FURYSCHARACTERTRACKER_SHOULDERS = "Épaules",
+FURYSCHARACTERTRACKER_CHEST = "Torse",
+FURYSCHARACTERTRACKER_HANDS = "Mains",
+FURYSCHARACTERTRACKER_WAIST = "Taille",
+FURYSCHARACTERTRACKER_LEGS = "Jambes",
+FURYSCHARACTERTRACKER_FEET = "Pieds",
+FURYSCHARACTERTRACKER_NECKLACE = "Collier",
+FURYSCHARACTERTRACKER_RING = "Anneau",
+FURYSCHARACTERTRACKER_MAIN_HAND = "Main principale",
+FURYSCHARACTERTRACKER_OFF_HAND = "Main secondaire",
+FURYSCHARACTERTRACKER_BACK_BAR_OFF_HAND = "Barre secondaire, main secondaire",
+FURYSCHARACTERTRACKER_WEARING_2 = "Porté",
+FURYSCHARACTERTRACKER_WEARING_THE_SETS_THIS_CHARACTER_HAD = "Porté : les ensembles que ce personnage portait lors de sa dernière lecture, avec le nombre de pièces de chacun.\nSurvolez une cellule pour chaque emplacement.",
+FURYSCHARACTERTRACKER_NO_SETS = "aucun ensemble",
+FURYSCHARACTERTRACKER_NOTHING_EQUIPPED = "Rien d'équipé.",
+FURYSCHARACTERTRACKER_KNOWN_VALUE_OF_TOTAL = "%s : %s sur %s",
+FURYSCHARACTERTRACKER_RECIPES = "Recettes",
+FURYSCHARACTERTRACKER_RECIPES_PROVISIONING_RECIPES_FOOD_AND_DRINK = "Recettes : recettes de cuisine (nourriture et boissons) que ce personnage connaît.",
+FURYSCHARACTERTRACKER_PROVISIONING_RECIPES_KNOWN = "Recettes de cuisine connues",
+FURYSCHARACTERTRACKER_FURNISHING = "Ameublement",
+FURYSCHARACTERTRACKER_FURNISHING_FURNISHING_PLANS_THIS_CHARACTER_KNOWS = "Ameublement : plans d'ameublement que ce personnage connaît (plans, patrons, croquis et le reste).",
+FURYSCHARACTERTRACKER_FURNISHING_PLANS_KNOWN = "Plans d'ameublement connus",
+FURYSCHARACTERTRACKER_FURNISHING_PLANS = "Plans d'ameublement",
+FURYSCHARACTERTRACKER_MOTIFS = "Motifs",
+FURYSCHARACTERTRACKER_MOTIFS_CRAFTING_STYLES_THIS_CHARACTER_KNOWS = "Motifs : styles d'artisanat que ce personnage connaît en entier.",
+FURYSCHARACTERTRACKER_MOTIF_STYLES_KNOWN_IN_FULL = "Styles de motifs connus en entier",
+FURYSCHARACTERTRACKER_THE_GAME_S_OWN_COUNT_IT = "\nLe décompte du jeu lui-même ; il peut différer d'un ou deux de celui des addons d'artisanat.",
+FURYSCHARACTERTRACKER_MOTIF_STYLES = "Styles de motifs",
+FURYSCHARACTERTRACKER_SCRIBING = "Écriture",
+FURYSCHARACTERTRACKER_SCRIBING_GRIMOIRES_AND_SCRIPTS_THIS_CHARACTER = "Écriture : grimoires et scripts que ce personnage a appris.",
+FURYSCHARACTERTRACKER_SCRIBING_LEARNED_OF_GRIMOIRES_SCRIPTS = "Écriture apprise : %d sur %d (grimoires + scripts)",
+FURYSCHARACTERTRACKER_GRIMOIRES_SCRIPTS = "\nGrimoires %d / %d\nScripts %d / %d",
+FURYSCHARACTERTRACKER_GRIMOIRES = "Grimoires",
+FURYSCHARACTERTRACKER_SCRIPTS = "Scripts",
+FURYSCHARACTERTRACKER_PICK_HEADER_YOUR_OWN_PICK = "%s : votre propre choix. Cliquez sur une cellule pour choisir.\n%s",
+FURYSCHARACTERTRACKER_ROLE_YOUR_OWN_PICK_CHANGE_IT = "Rôle : votre propre choix. Modifiez-le dans l'onglet Rôles et équipement.",
+FURYSCHARACTERTRACKER_THE_ROLE_S_YOU_PLAY_THIS = "Le ou les rôles que vous jouez avec ce personnage.",
+FURYSCHARACTERTRACKER_THE_DPS_GEAR_YOU_HAVE_FARMED = "L'équipement DPS que vous avez farmé pour ce personnage.",
+FURYSCHARACTERTRACKER_THE_TANK_OR_HEALER_GEAR_YOU = "L'équipement tank ou soigneur que vous avez farmé pour ce personnage.\nPour un DPS/soigneur : équip. DPS = rôle DPS, celui-ci = rôle soigneur.",
+FURYSCHARACTERTRACKER_A_RACE_CHANGE_YOU_PLAN_BLANK = "Un changement de race que vous prévoyez (vide = aucun).",
+FURYSCHARACTERTRACKER_NOTE_3 = "Note",
+FURYSCHARACTERTRACKER_NOTE_ANYTHING_YOU_WANT_TO_REMEMBER = "Note : tout ce que vous voulez retenir sur ce personnage. Cliquez sur une cellule pour en écrire une.",
+FURYSCHARACTERTRACKER_NO_NOTE_YET = "Pas encore de note.",
+FURYSCHARACTERTRACKER_CLICK_TO_EDIT = "\n\nCliquez pour modifier.",
+FURYSCHARACTERTRACKER_YOUR_PICKS = "Vos choix",
+FURYSCHARACTERTRACKER_GOLD_CARRIED = "Or sur soi",
+FURYSCHARACTERTRACKER_SKILL_PTS = "Pts comp.",
+FURYSCHARACTERTRACKER_ACH_PTS = "Pts succ.",
+FURYSCHARACTERTRACKER_TRAITS = "Traits",
+FURYSCHARACTERTRACKER_D = "%s %dj",
+FURYSCHARACTERTRACKER_THE_CHANGE_OVER_THE_LAST_DAYS = "%s : l'évolution sur les %d derniers jours.\nUn personnage suivi depuis moins longtemps montre l'évolution depuis son premier jour.",
+FURYSCHARACTERTRACKER_NOTHING_TO_COMPARE_WITH_YET_A = "Rien à comparer pour l'instant.\nUne ligne est enregistrée pour chaque jour où vous jouez ce personnage, à partir de cette version.",
+FURYSCHARACTERTRACKER_SINCE_NOW = "%s : %s depuis %s\nMaintenant : %s",
+FURYSCHARACTERTRACKER_TRACKED_SINCE = "Suivi depuis",
+FURYSCHARACTERTRACKER_TRACKED_SINCE_THE_FIRST_DAY_THIS = "Suivi depuis : le premier jour où la progression de ce personnage a été enregistrée.",
+FURYSCHARACTERTRACKER_TRACKING_STARTS_THE_NEXT_TIME_YOU = "Le suivi commence la prochaine fois que vous vous connectez sur ce personnage.",
+FURYSCHARACTERTRACKER_N1_DAY_SAVED_ONE_FOR_EVERY_DAY = "1 jour enregistré, un pour chaque jour où vous avez joué ce personnage.",
+FURYSCHARACTERTRACKER_DAYS = "%s, %d jours",
+FURYSCHARACTERTRACKER_PROGRESS_OVER_TIME = "Progression dans le temps",
+FURYSCHARACTERTRACKER_TRAIT_N = "trait %s",
+FURYSCHARACTERTRACKER_ITEM_N = "objet %s",
+FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_4 = "\nPas encore lu : connectez-vous sur ce personnage.",
+FURYSCHARACTERTRACKER_OF_TRAITS = "%s : %d traits sur %d",
+FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED = "Tous les traits recherchés.",
+FURYSCHARACTERTRACKER_RESEARCHING_OF_SLOTS = "\nEn recherche : %d emplacements sur %d",
+FURYSCHARACTERTRACKER_DURATION_LEFT = "%s restant",
+FURYSCHARACTERTRACKER_DONE_LOG_IN_TO_UPDATE = "terminé (connectez-vous pour mettre à jour)",
+FURYSCHARACTERTRACKER_MISSING = "\nManquants",
+FURYSCHARACTERTRACKER_OF_TRAITS_2 = "%d traits sur %d",
+FURYSCHARACTERTRACKER_SLOTS_BUSY_N = "%s : %d/%d emplacements occupés",
+FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN = "%s : %d/%d emplacements occupés, prochaine fin dans %s",
+FURYSCHARACTERTRACKER_SLOTS_BUSY_IDLE = "%s : %d/%d emplacements occupés. Inactif : %s",
+FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN_IDLE = "%s : %d/%d emplacements occupés, prochaine fin dans %s. Inactif : %s",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_HAS_EVERY_TRAIT_RESEARCHED = "Chaque personnage a recherché tous les traits.",
+FURYSCHARACTERTRACKER_TRAITS_RESEARCHED_SMITHING_CLOTHING_WOODWORKING = "Traits recherchés (forge, couture, travail du bois, joaillerie)",
+FURYSCHARACTERTRACKER_RESEARCH_TRAITS_RESEARCHED_OUT_OF_N = "Recherche : traits recherchés, sur %s.\n9 traits sur chacun des 36 objets, en forge, couture, travail du bois et joaillerie.",
+FURYSCHARACTERTRACKER_CRAFT_TRAITS_RESEARCHED_IN_THIS_CRAFT = "%s : traits recherchés dans ce métier.\nSurvolez une cellule pour la recherche en cours et chaque trait encore manquant.",
+FURYSCHARACTERTRACKER_ALL = "tous",
+FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED_2 = "\nTous les traits recherchés.",
+FURYSCHARACTERTRACKER_SLOTS_2 = "Empl.",
+FURYSCHARACTERTRACKER_SLOTS_RESEARCH_SLOTS_IN_USE_OUT = "Empl. : emplacements de recherche utilisés, sur ceux que ce personnage possède.",
+FURYSCHARACTERTRACKER_RESEARCH_SLOTS_BUSY_RIGHT_NOW_ACROSS = "Emplacements de recherche occupés en ce moment, dans les métiers qui ont encore des traits à apprendre.\nViolet = chaque emplacement travaille. Décompte en direct, même pour les personnages sur lesquels vous n'êtes pas.",
+FURYSCHARACTERTRACKER_FREE_SLOTS = "Empl. libres",
+FURYSCHARACTERTRACKER_FREE_SLOTS_RESEARCH_SLOTS_WITH_NOTHING = "Empl. libres : emplacements de recherche vides, ou dont la recherche est terminée.\nAmbre = un emplacement vous attend. Un tiret = chaque emplacement travaille, ou il ne reste rien à rechercher.",
+FURYSCHARACTERTRACKER_NO_FREE_RESEARCH_SLOT = "Aucun emplacement de recherche libre.",
+FURYSCHARACTERTRACKER_FREE_RESEARCH_SLOTS = "Emplacements de recherche libres",
+FURYSCHARACTERTRACKER_NEXT_DONE = "Prochaine fin",
+FURYSCHARACTERTRACKER_NEXT_DONE_TIME_UNTIL_THIS_CHARACTER = "Prochaine fin : temps avant que la prochaine recherche de ce personnage se termine.",
+FURYSCHARACTERTRACKER_NEXT_RESEARCH_FINISHES_IN_TIME = "La prochaine recherche se termine dans %s",
+FURYSCHARACTERTRACKER_NOTHING_RESEARCHING_2 = "Aucune recherche en cours",
+FURYSCHARACTERTRACKER_FINISHED_SINCE_THIS_CHARACTER_WAS_LAST = "\n%d terminée(s) depuis la dernière lecture de ce personnage",
+FURYSCHARACTERTRACKER_RESEARCH_DETAILS_NOT_READ_YET_LOG = "Détails de recherche pas encore lus : connectez-vous une fois sur ce personnage.",
+FURYSCHARACTERTRACKER_OF_TRAITS_COMPLETE = "%s : %d traits sur %d  ·  complet",
+FURYSCHARACTERTRACKER_OF_TRAITS_RESEARCH_SLOTS = "%s : %d traits sur %d  ·  %d emplacements de recherche",
+FURYSCHARACTERTRACKER_DONE_2 = "terminée",
+FURYSCHARACTERTRACKER_RESEARCHING = "    En recherche %s : %s  ·  %s",
+FURYSCHARACTERTRACKER_RIDING_2 = "Équitation",
+FURYSCHARACTERTRACKER_SPEED_STAMINA_CARRY_CAPACITY = "Vitesse + vigueur + capacité de charge",
+FURYSCHARACTERTRACKER_RIDING_SPEED_STAMINA_CARRY_CAPACITY_OUT_OF_N = "Équitation : vitesse + vigueur + capacité de charge, sur %s (60 chacune).",
+FURYSCHARACTERTRACKER_RIDING_LESSON = "Leçon d'équitation",
+FURYSCHARACTERTRACKER_RIDING_LESSON_TIME_UNTIL_THIS_CHARACTER = "Leçon d'équitation : temps avant que ce personnage puisse acheter sa prochaine leçon dans une écurie.\nPrêt = il peut en acheter une maintenant. Au max = plus rien à apprendre.",
+FURYSCHARACTERTRACKER_RIDING_MAXED_N_OF_N = "Équitation au max (%s / %s)",
+FURYSCHARACTERTRACKER_A_RIDING_LESSON_IS_READY_VISIT = "Une leçon d'équitation est disponible : allez voir un maître d'écurie.",
+FURYSCHARACTERTRACKER_NEXT_RIDING_LESSON_AT_TIME = "Prochaine leçon d'équitation : %s",
+FURYSCHARACTERTRACKER_AT_TIME = "à %s",
+FURYSCHARACTERTRACKER_AND_MORE_2 = "  et %d de plus",
+FURYSCHARACTERTRACKER_SKYSHARDS = "Éclats célestes",
+FURYSCHARACTERTRACKER_SKYSHARDS_COLLECTED_OUT_OF_EVERY_SKYSHARD = "Éclats célestes collectés, sur tous les éclats célestes du jeu. Trois éclats célestes donnent un point de compétence.\nSurvolez une cellule pour les zones qui en ont encore.",
+FURYSCHARACTERTRACKER_EVERY_SKYSHARD_COLLECTED = "Tous les éclats célestes collectés.",
+FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_1_SKILL_POINT = "Éclats célestes : %d sur %d\n%d restants, soit 1 point de compétence.",
+FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_N_SKILL_POINTS = "Éclats célestes : %d sur %d\n%d restants, soit %d points de compétence.",
+FURYSCHARACTERTRACKER_N1_SKILL_POINT_WAITING_TO_BE_SPENT = "1 point de compétence à dépenser.",
+FURYSCHARACTERTRACKER_ZONES_WITH_SKYSHARDS_LEFT = "\nZones avec des éclats célestes restants",
+FURYSCHARACTERTRACKER_SHARD_PTS_LEFT = "Pts éclats rest.",
+FURYSCHARACTERTRACKER_SKILL_POINTS_THIS_CHARACTER_CAN_STILL = "Points de compétence que ce personnage peut encore gagner grâce aux éclats célestes.",
+FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN_FROM = "Points de compétence restant à gagner grâce aux éclats célestes. La colonne Éclats célestes liste les zones.",
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS = "Donjons publics",
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEONS_WHERE_THIS_CHARACTER_HAS = "Donjons publics où ce personnage a fait l'événement de groupe. Chaque événement de groupe donne un point de compétence.\nSurvolez une cellule pour ceux qui restent à faire.",
+FURYSCHARACTERTRACKER_EVERY_PUBLIC_DUNGEON_GROUP_EVENT_DONE = "Tous les événements de groupe des donjons publics faits.",
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_1_SKILL_POINT = "Événements de groupe des donjons publics faits : %d sur %d\n1 point de compétence encore à gagner ici.",
+FURYSCHARACTERTRACKER_PUBLIC_DUNGEON_GROUP_EVENTS_DONE_N_SKILL_POINTS = "Événements de groupe des donjons publics faits : %d sur %d\n%d points de compétence encore à gagner ici.",
+FURYSCHARACTERTRACKER_STILL_TO_DO = "\nEncore à faire",
+FURYSCHARACTERTRACKER_AVA_RANK = "Rang AvA",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OUT_OF_N = "Rang de Guerre d'Alliance, sur %s. Chaque rang donne un point de compétence.",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_1_SKILL_POINT_TO_EARN = "Rang de Guerre d'Alliance %d sur %d\n1 point de compétence encore à gagner ici.",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK_OF_N_SKILL_POINTS_TO_EARN = "Rang de Guerre d'Alliance %d sur %d\n%d points de compétence encore à gagner ici.",
+FURYSCHARACTERTRACKER_SKILL_POINTS_STILL_TO_EARN = "Points de compétence restant à gagner",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_RANK = "Rang de Guerre d'Alliance",
+FURYSCHARACTERTRACKER_SKYSHARDS_LEFT_IN_ZONES = "Éclats célestes restants dans : %s",
+FURYSCHARACTERTRACKER_GROUP_EVENTS_LEFT_LIST = "Événements de groupe restants : %s",
+FURYSCHARACTERTRACKER_ALLIANCE_WAR_ASSAULT_SUPPORT_RANKS_WITH = "Guerre d'Alliance : Assaut (Soutien progresse avec)",
+FURYSCHARACTERTRACKER_ANTIQUITIES_EXCAVATION_SCRYING_RANKS_WITH_IT = "Antiquités : Excavation (Divination progresse avec)",
+FURYSCHARACTERTRACKER_THE_GAME_HIDES_THIS_LINE_WHEN = "\nLe jeu cache cette ligne quand vous êtes guéri ; ceci montre le meilleur rang jamais vu.",
+FURYSCHARACTERTRACKER_SKILL_LINE_RANK_THE_TOP_RANK = "%s\nRang de la ligne de compétences. Le rang maximum est %d.",
+FURYSCHARACTERTRACKER_HOW_MANY_OF_THE_SKILL_LINES = "%s : combien des %d lignes de compétences (%s) sont à leur rang maximum.\nSurvolez une cellule pour chaque ligne, ou ouvrez l'onglet %s.",
+FURYSCHARACTERTRACKER_GRANDMASTER_CRAFTER_ALL_7_LINES_MAXED = "Grand maître artisan : les 7 lignes au max et tous les traits recherchés",
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_THE_MOST_A_CHARACTER_CAN = "Points de compétence gagnés : ceux dépensés plus ceux pas encore attribués.\nLe maximum qu'un personnage peut gagner est %s.",
+FURYSCHARACTERTRACKER_SKILL_POINTS_EARNED_OF_NOT_ASSIGNED = "Points de compétence gagnés : %d sur %d\nPas encore attribués : %s",
+FURYSCHARACTERTRACKER_UNASSIGNED = "Non attribués",
+FURYSCHARACTERTRACKER_UNASSIGNED_SKILL_POINTS_THIS_CHARACTER_HAS = "Non attribués : points de compétence que ce personnage a gagnés et pas encore dépensés.",
+FURYSCHARACTERTRACKER_EVERY_SKILL_POINT_IS_SPENT = "Tous les points de compétence sont dépensés.",
+FURYSCHARACTERTRACKER_NOT_ASSIGNED = "Pas attribués",
+FURYSCHARACTERTRACKER_CRAFTING_LINES_AT_50 = "Lignes d'artisanat à 50",
+FURYSCHARACTERTRACKER_OF_MAXED = "%s (%d sur %d au max)",
+FURYSCHARACTERTRACKER_BANK_NOT_READ_YET_LOG_IN = "Banque : pas encore lue. Connectez-vous sur n'importe quel personnage de ce compte.",
+FURYSCHARACTERTRACKER_BANK_GOLD_TEL_VAR_AP_VOUCHERS = "Banque : %s or  ·  %s Tel Var  ·  %s PA  ·  %s bons  ·  place %d/%d",
+FURYSCHARACTERTRACKER_IN_THE_BANK = "À la banque",
+FURYSCHARACTERTRACKER_BANK_GOLD_N = "  Or  %s",
+FURYSCHARACTERTRACKER_BANK_TEL_VAR_N = "  Tel Var  %s",
+FURYSCHARACTERTRACKER_BANK_ALLIANCE_POINTS_N = "  Points d'Alliance  %s",
+FURYSCHARACTERTRACKER_BANK_WRIT_VOUCHERS_N = "  Bons de commande  %s",
+FURYSCHARACTERTRACKER_BANK_SPACE = "  Place en banque  %d / %d",
+FURYSCHARACTERTRACKER_SHARED_BY_THE_WHOLE_ACCOUNT = "\nPartagé par tout le compte",
+FURYSCHARACTERTRACKER_ACCOUNT_CURRENCIES = "  ·  Compte : %s",
+FURYSCHARACTERTRACKER_VALUE_BY_THIS_CHARACTER_THE_BOTTOM_ROW = "%s de ce personnage. La ligne du bas est le total.",
+FURYSCHARACTERTRACKER_CHAMPION_POINTS_SPENT_IN_THIS_TREE = "Points de champion dépensés dans cet arbre, sur les points que ce personnage a pour lui.",
+FURYSCHARACTERTRACKER_NOT_READ_YET = "Pas encore lu",
+FURYSCHARACTERTRACKER_SPENT_NOT_SPENT_VIOLET_EVERY_POINT = "%s : %d dépensés, %d non dépensés\nViolet = chaque point de cet arbre dépensé",
+FURYSCHARACTERTRACKER_TEL_VAR_2 = "Tel Var",
+FURYSCHARACTERTRACKER_TEL_VAR_STONES_CARRIED = "Pierres de Tel Var sur soi",
+FURYSCHARACTERTRACKER_AP = "PA",
+FURYSCHARACTERTRACKER_ALLIANCE_POINTS_HELD = "Points d'Alliance détenus",
+FURYSCHARACTERTRACKER_VOUCHERS = "Bons",
+FURYSCHARACTERTRACKER_WRIT_VOUCHERS_HELD = "Bons de commande détenus",
+FURYSCHARACTERTRACKER_BAG = "Sac",
+FURYSCHARACTERTRACKER_BAG_BACKPACK_SLOTS_USED_OUT_OF = "Sac : emplacements du sac utilisés, sur ceux que ce personnage possède.",
+FURYSCHARACTERTRACKER_BACKPACK_USED_FREE = "Sac : %d utilisés, %d libres",
+FURYSCHARACTERTRACKER_ALLIANCE_POINTS_2 = "Points d'Alliance",
+FURYSCHARACTERTRACKER_WRIT_VOUCHERS_2 = "Bons de commande",
+FURYSCHARACTERTRACKER_THE_WEEKLY_TRIAL_A_TRIAL_OR = "l'épreuve de la semaine (une épreuve, ou certaines semaines une arène de groupe)",
+FURYSCHARACTERTRACKER_THE_WEEKLY_ARENA_CHALLENGE = "le défi d'arène de la semaine",
+FURYSCHARACTERTRACKER_ARCHIVE_SOLO = "Archive solo",
+FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_SOLO = "Archive infinie, solo",
+FURYSCHARACTERTRACKER_ARCHIVE_DUO = "Archive duo",
+FURYSCHARACTERTRACKER_INFINITE_ARCHIVE_DUO = "Archive infinie, duo",
+FURYSCHARACTERTRACKER_BATTLEGROUNDS = "Champs de bataille",
+FURYSCHARACTERTRACKER_THE_BATTLEGROUND_LEADERBOARD = "le classement des champs de bataille",
+FURYSCHARACTERTRACKER_SCORE_NO_PLACE = "%s  pas de place",
+FURYSCHARACTERTRACKER_STARTED = "Commencé",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_YET_LOG = "Ce personnage : pas encore lu. Connectez-vous une fois sur lui.",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_READ_SINCE_THE = "Ce personnage : pas lu depuis le début de la nouvelle semaine.",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_COMPLETED_IT_THIS_WEEK = "Ce personnage : l'a terminé cette semaine.",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_STARTED_IT_THIS_WEEK_NOT = "Ce personnage : l'a commencé cette semaine, pas terminé.",
+FURYSCHARACTERTRACKER_THIS_CHARACTER_NOT_RUN_THIS_WEEK = "Ce personnage : pas fait cette semaine.",
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_NO_SCORE_THIS_WEEK = "Ce compte : pas de score cette semaine.",
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_PLACE = "Ce compte : meilleur score %s, place %s.",
+FURYSCHARACTERTRACKER_THIS_ACCOUNT_BEST_SCORE_NO_PLACE = "Ce compte : meilleur score %s, pas de place au classement.",
+FURYSCHARACTERTRACKER_THE_LEADERBOARD_REWARDS_GO_TO_THE = "Les récompenses du classement vont aux %d meilleurs comptes : il faut donc une meilleure partie.",
+FURYSCHARACTERTRACKER_INSIDE_THE_TOP_WHERE_THE_LEADERBOARD = "Dans le top %d, là où vont les récompenses du classement. La place peut changer pendant que d'autres jouent.",
+FURYSCHARACTERTRACKER_THE_WEEK_ENDS_IN_TIME = "La semaine se termine dans %s.",
+FURYSCHARACTERTRACKER_A_LEADERBOARD_KEEPS_ONE_ENTRY_PER = "Un classement garde une entrée par compte : son meilleur score. Elle est sur la ligne du bas.",
+FURYSCHARACTERTRACKER_THIS_WEEK_EACH_ROW_WHETHER_THAT = "%s, cette semaine.\nChaque ligne : si ce personnage l'a fait (Terminé ou Commencé).\nLigne du bas : le meilleur score et la place de ce compte. Un classement garde une entrée par compte, et ses récompenses vont aux %d premiers.\nAmbre = un score hors du top %d, ou sans place : il faut une meilleure partie.",
+FURYSCHARACTERTRACKER_NOTHING_READ_FOR_THIS_WEEK_YET = "Rien de lu pour cette semaine : connectez-vous sur un personnage de ce compte",
+FURYSCHARACTERTRACKER_SUMMARY_THE_WEEK_ENDS_IN_TIME = "la semaine se termine dans %s",
+FURYSCHARACTERTRACKER_BOTTOM_ROW_THIS_ACCOUNT_S_BEST = "ligne du bas = meilleur score et place de ce compte",
+FURYSCHARACTERTRACKER_NEEDS_A_BETTER_RUN_FOR_THE_REWARDS = "il faut une meilleure partie pour les récompenses : %s",
+FURYSCHARACTERTRACKER_CYRODIIL = "Cyrodiil",
+FURYSCHARACTERTRACKER_CYRODIIL_THE_REWARD_TIER_THIS_CHARACTER = "Cyrodiil : le palier de récompense que ce personnage a atteint dans sa campagne d'origine.\nLes récompenses sont envoyées par courrier à la fin de la campagne. Une campagne dure 7 ou 30 jours : survolez une cellule pour savoir laquelle et quand elle se termine.",
+FURYSCHARACTERTRACKER_TIER_N = "Palier %s",
+FURYSCHARACTERTRACKER_NO_HOME_CAMPAIGN_OR_NOT_READ = "Pas de campagne d'origine, ou pas encore lu : connectez-vous une fois sur ce personnage.",
+FURYSCHARACTERTRACKER_THE_CAMPAIGN_HAS_ENDED_SINCE_THIS = "La campagne s'est terminée depuis la dernière lecture de ce personnage.",
+FURYSCHARACTERTRACKER_HOME_CAMPAIGN_NAME = "Campagne d'origine : %s",
+FURYSCHARACTERTRACKER_REWARD_TIER_EARNED_N = "Palier de récompense atteint : %s",
+FURYSCHARACTERTRACKER_NO_REWARD_TIER_EARNED_YET = "Aucun palier de récompense atteint pour l'instant.",
+FURYSCHARACTERTRACKER_NEXT_TIER_OF_ALLIANCE_POINTS = "Palier suivant : %s sur %s points d'Alliance",
+FURYSCHARACTERTRACKER_THE_CAMPAIGN_ENDS_IN_TIME = "La campagne se termine dans %s.",
+FURYSCHARACTERTRACKER_CYRODIIL_CAMPAIGN = "Cyrodiil : %s",
+FURYSCHARACTERTRACKER_DELIVER = "Livrer",
+FURYSCHARACTERTRACKER_CRAFT_WRIT_TODAY_NOT_TAKEN_STARTED_DELIVER = "Commande du jour (%s) : - non prise, Commencé, Livrer (prête à rendre) ou Terminé.",
+FURYSCHARACTERTRACKER_CRAFT_WRIT_NOT_TAKEN_TODAY = "%s : commande non prise aujourd'hui",
+FURYSCHARACTERTRACKER_WRIT_2 = "%s, commande : %s (%s)",
+FURYSCHARACTERTRACKER_STARTED_2 = "commencée",
+FURYSCHARACTERTRACKER_READY_TO_DELIVER = "prête à livrer",
+FURYSCHARACTERTRACKER_DONE_TODAY = "faite aujourd'hui",
+FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME = "\nLes commandes se réinitialisent chaque jour à %s (votre heure).",
+FURYSCHARACTERTRACKER_DONE_CRAFTING_WRITS_TURNED_IN_SINCE = "Terminé : commandes d'artisanat rendues depuis la réinitialisation du jour, sur 7.",
+FURYSCHARACTERTRACKER_CRAFTING_WRITS_TURNED_IN_SINCE_TODAY = "Commandes d'artisanat rendues depuis la réinitialisation du jour",
+FURYSCHARACTERTRACKER_CRAFT_WRIT = "%s (commande)",
+FURYSCHARACTERTRACKER_WINDOWS_MOVED_BACK_TO_THE_MIDDLE = "Fenêtres replacées au milieu de l'écran.",
+FURYSCHARACTERTRACKER_TURNED_ON_ABOUT = "Activé : %s",
+FURYSCHARACTERTRACKER_NOTHING_OF_ITS_OWN_A_COLUMN = "Rien de propre : une colonne s'affiche tant que l'onglet dont elle vient est activé.",
+FURYSCHARACTERTRACKER_CLASS_SKILL_LINES_IN_USE_SUBCLASSING = "Lignes de compétences de classe utilisées, sous-classe.",
+FURYSCHARACTERTRACKER_SKILL_LINES_ONE_READER_SERVES_WEAPONS = "Lignes de compétences. Une seule lecture sert Armes, Armure, Guildes et AvA, Monde, Artisanat et Points de compétence : elle tourne tant que l'un d'eux est activé.",
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_GUILDS = "Lignes de compétences (partagées avec Armes, Guildes et AvA, Monde, Artisanat et Points de compétence).",
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_WITH_WEAPONS_ARMOR = "Lignes de compétences (partagées avec Armes, Armure, Monde, Artisanat et Points de compétence).",
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_AND_SCRIBING = "Lignes de compétences (partagées) et écriture.",
+FURYSCHARACTERTRACKER_SKILL_LINES_SHARED_THE_RESEARCH_COLUMN = "Lignes de compétences (partagées). La colonne Recherche a besoin de l'onglet Recherche activé.",
+FURYSCHARACTERTRACKER_TRAITS_RESEARCH_SLOTS_AND_TIMERS_THE = "Traits, emplacements et minuteurs de recherche. Les alertes de recherche en ont besoin aussi.",
+FURYSCHARACTERTRACKER_DAILY_WRITS_THE_RIDING_LESSON_AND = "Commandes quotidiennes, la leçon d'équitation, et le premier donjon aléatoire, champ de bataille et match de Récits de Gloires du jour. Les emplacements de recherche libres ont besoin de l'onglet Recherche activé.",
+FURYSCHARACTERTRACKER_WEEKLY_LEADERBOARDS_AND_THE_CYRODIIL_REWARD = "Classements hebdomadaires et palier de récompense de Cyrodiil.",
+FURYSCHARACTERTRACKER_RECIPES_FURNISHING_PLANS_MOTIFS_SCRIBING_RIDING_2 = "Recettes, plans d'ameublement, motifs, écriture, équitation, compagnons, objets d'ensemble et styles de tenue.",
+FURYSCHARACTERTRACKER_SKYSHARDS_PUBLIC_DUNGEONS_ALLIANCE_WAR_RANK = "Éclats célestes, donjons publics, rang de Guerre d'Alliance et points de compétence (lignes de compétences, partagées).",
+FURYSCHARACTERTRACKER_GOLD_CURRENCIES_WRIT_VOUCHERS_BAG_SPACE = "Or, monnaies, bons de commande, place dans le sac et points de champion.",
+FURYSCHARACTERTRACKER_GAINS_OVER_7_AND_30_DAYS = "Gains sur 7 et 30 jours, pour les parties encore lues.",
+FURYSCHARACTERTRACKER_THE_SETS_EACH_CHARACTER_IS_WEARING = "Les ensembles que porte chaque personnage. Vos choix et notes restent toujours.",
+FURYSCHARACTERTRACKER_TABS_TO_TRACK = "Onglets à suivre",
+FURYSCHARACTERTRACKER_PICK_THE_TABS_YOU_USE_A = "Choisissez les onglets que vous utilisez. Un onglet désactivé quitte le tableau, et ce que lui seul lit n'est plus lu.",
+FURYSCHARACTERTRACKER_EACH_TAB_READS_ITS_OWN_PART_OF_YOUR = "Chaque onglet lit sa propre partie de vos personnages. Un onglet que vous désactivez quitte le tableau tout de suite. Après un rechargement, l'addon arrête de lire cette partie : aucun événement du jeu, aucun minuteur. Ce qu'il a lu avant est gardé, donc un onglet que vous réactivez reprend là où il s'était arrêté. Chaque onglet est activé au départ.",
+FURYSCHARACTERTRACKER_TURN_ALL_ON = "Tout activer",
+FURYSCHARACTERTRACKER_EVERY_TAB_ON_THE_BOARD_AND = "Chaque onglet sur le tableau, et tout est lu.",
+FURYSCHARACTERTRACKER_TURN_ALL_OFF = "Tout désactiver",
+FURYSCHARACTERTRACKER_EVERY_TAB_OFF_SO_YOU_CAN = "Chaque onglet désactivé, pour n'activer que les quelques-uns que vous voulez.\nAvec tous les onglets désactivés, le tableau garde Vue d'ensemble.",
+FURYSCHARACTERTRACKER_READS_TURNED_OFF_THE_TAB_LEAVES_THE_BOARD = "Lit : %s\nDésactivé : l'onglet quitte le tableau, et après un rechargement ce que lui seul lit n'est plus lu.",
+FURYSCHARACTERTRACKER_CHARACTERS_TO_TRACK = "Personnages à suivre",
+FURYSCHARACTERTRACKER_PICK_THE_CHARACTERS_ON_THE_BOARD = "Choisissez les personnages du tableau, sur chaque compte de ce PC. Un personnage désactivé n'est pas lu quand vous vous y connectez.",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_THAT_PLAYS = "Chaque personnage de chaque compte qui joue sur ce PC, sous son compte. Un personnage que vous désactivez quitte le tableau, et l'addon ne lit rien quand vous vous y connectez (à partir du prochain rechargement si vous êtes dessus maintenant). Ce qu'il a lu avant est gardé. Clic droit > Retirer sur le tableau désactive aussi un personnage. Chaque personnage est activé au départ.\nLa liste d'un autre compte est celle qu'il a enregistrée à sa dernière déconnexion ; votre choix pour lui est enregistré quand vous vous déconnectez ou rechargez ici, et compte quand ce compte se connecte.",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_ON = "Chaque personnage de chaque compte sur le tableau et lu à la connexion.",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_EVERY_ACCOUNT_OFF = "Chaque personnage de chaque compte désactivé, pour n'activer que les quelques-uns que vous voulez.",
+FURYSCHARACTERTRACKER_ACCOUNT_THIS_ACCOUNT = "%s  (ce compte)",
+FURYSCHARACTERTRACKER_YOU_ARE_ON_THIS_CHARACTER_NOW = "\nVous êtes sur ce personnage en ce moment.",
+FURYSCHARACTERTRACKER_LEVEL_6 = "Niveau %d %s.",
+FURYSCHARACTERTRACKER_TURNED_OFF_NOT_ON_THE_BOARD = "\nDésactivé : pas sur le tableau, et pas lu quand vous vous y connectez.",
+FURYSCHARACTERTRACKER_RELOAD_NOW = "Recharger maintenant ?",
+FURYSCHARACTERTRACKER_THE_BOARD_ALREADY_SHOWS_ONLY_THE = "Le tableau ne montre déjà que les onglets et personnages que vous avez choisis.\n\nUn rechargement arrête de lire ce que vous avez désactivé et commence à lire ce que vous avez activé. Vous pouvez aussi attendre votre prochaine connexion.",
+FURYSCHARACTERTRACKER_EVERY_CHARACTER_ON_ONE_BOARD_FCT_OPENS_IT = "Tous vos personnages sur un seul tableau. /fct l'ouvre. Nouveau ici ? Commencer ici vous guide dans la première configuration, une étape à la fois. Tout ce qui suit est désactivé au départ sur une nouvelle installation. Chaque fonction a sa propre case : cliquez sur une case pour l'ouvrir.",
+FURYSCHARACTERTRACKER_A_SHORT_GUIDE_THROUGH_THE_FIRST = "Un court guide pour la première configuration : les alertes, ce qui se passe à la connexion et les outils Windows.\n(aussi /fct start)",
+FURYSCHARACTERTRACKER_OPEN_THE_BOARD = "Ouvrir le tableau",
+FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT = "Ouvre le tableau des personnages.\n(aussi /fct, ou une touche que vous définissez)",
+FURYSCHARACTERTRACKER_ALERTS_WHILE_YOU_PLAY = "Alertes pendant le jeu",
+FURYSCHARACTERTRACKER_CHAT_LINES_WHEN_RESEARCH_FINISHES_OR = "Lignes de chat quand une recherche se termine ou qu'une leçon d'équitation est disponible, et le résumé à la connexion.",
+FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE = "Les lignes de recherche et d'équitation, pendant le jeu et à la connexion.",
+FURYSCHARACTERTRACKER_BOARD = "Tableau",
+FURYSCHARACTERTRACKER_OPENING_THE_BOARD_AT_LOGIN_AND = "Ouverture du tableau à la connexion et positions des fenêtres.",
+FURYSCHARACTERTRACKER_RESET_WINDOW_POSITIONS = "Réinitialiser les fenêtres",
+FURYSCHARACTERTRACKER_MOVES_EVERY_WINDOW_OF_THE_ADDON = "Replace chaque fenêtre de l'addon au milieu de l'écran.",
+FURYSCHARACTERTRACKER_KEY_BINDINGS_FOR_THE_BOARD_THE = "Raccourcis pour le tableau, le palmarès et les minuteurs de recherche : Commandes > Fury's Addons > Fury's Character Tracker.",
+FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT = "La visionneuse hors ligne et l'export vers Excel, un téléchargement gratuit à part.",
+FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXCEL_EXPORT_RUN = "La visionneuse hors ligne et l'export Excel fonctionnent hors du jeu, les règles d'ESOUI les excluent donc du téléchargement de l'addon. Ils forment un zip gratuit à part : décompressez-le dans n'importe quel dossier, par exemple Documents\\Elder Scrolls Online.",
+FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB = "Ouvre la page de téléchargement sur GitHub dans votre navigateur. Le jeu demande avant de l'ouvrir.",
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_WINDOWS = "Exporter vers Excel (Windows)",
+FURYSCHARACTERTRACKER_NEEDS_THE_WINDOWS_TOOLS_THE_EASY_WAY = "Nécessite les outils Windows (bouton ci-dessus). Le plus simple : ouvrez la visionneuse hors ligne et cliquez sur Enregistrer pour Excel. Rien à configurer, aucun rechargement. L'autre façon : double-cliquez une fois sur Turn On Auto Export.cmd dans le dossier des outils Windows (un fichier là-bas, pas un réglage ici). Cela lance un petit assistant, et ensuite Exporter vers Excel ici ou sur le tableau enregistre ESO Characters.csv dans Documents\\Elder Scrolls Online quelques secondes après le rechargement de l'interface.",
+FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_NOW = "Exporter vers Excel maintenant",
+FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_WINDOWS = "Enregistre le tableau pour les outils Windows et recharge l'interface. Cela demande d'abord, et vous pouvez annuler.",
+FURYSCHARACTERTRACKER_OFFLINE_VIEWER_WINDOWS = "Visionneuse hors ligne (Windows)",
+FURYSCHARACTERTRACKER_OPEN_OFFLINE_VIEWER_CMD_SHOWS_EVERYTHING_SAVED = "Open Offline Viewer.cmd dans les outils Windows montre tout ce qui est enregistré, pour chaque compte et mégaserveur de ce PC, dans votre navigateur, sans que le jeu tourne. Elle a sa propre page Commencer ici et un bouton Enregistrer pour Excel. Le jeu enregistre quand vous vous déconnectez ou faites /reloadui ; relancez-la pour voir les nouvelles données.",
+FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE = "Les tuiles de cet addon sur le Command Center.",
+FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2 = "Les tuiles de cet addon sur la barre du Command Center montrent ce qui attend sur vos personnages. Activez ou désactivez chacune dans les réglages du Command Center (/fury settings), dans la case Fury's Character Tracker sous Tuiles.",
+FURYSCHARACTERTRACKER_SAVE_NOTE = "Enregistrer la note",
+FURYSCHARACTERTRACKER_SAVES_THE_NOTE_AND_CLOSES_THIS = "Enregistre la note et ferme cette fenêtre.",
+FURYSCHARACTERTRACKER_CLEAR_NOTE = "Effacer la note",
+FURYSCHARACTERTRACKER_REMOVES_THIS_CHARACTER_S_NOTE = "Supprime la note de ce personnage.",
+FURYSCHARACTERTRACKER_PRESS_CTRL_C_TO_COPY_THEN_2 = "Appuyez sur Ctrl+C pour copier, puis collez.",
+FURYSCHARACTERTRACKER_NOTE_FOR_NAME = "Note pour %s",
+FURYSCHARACTERTRACKER_ANYTHING_YOU_WANT_TO_REMEMBER_ABOUT = "Tout ce que vous voulez retenir sur ce personnage, jusqu'à %d lettres. Elle s'affiche dans l'onglet Rôles et équipement et quand vous survolez le nom.",
+FURYSCHARACTERTRACKER_CRAFT = "Métier",
+FURYSCHARACTERTRACKER_TIME_LEFT = "Temps restant",
+FURYSCHARACTERTRACKER_FINISHES = "Fin",
+FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2 = "Cliquez pour trier selon cette colonne. Cliquez encore pour inverser l'ordre ; un troisième clic revient à ce qui vous attend en premier.",
+FURYSCHARACTERTRACKER_TYPE_PART_OF_A_CHARACTER_CRAFT = "Tapez une partie d'un personnage, métier, objet ou trait pour ne montrer que ces lignes.",
+FURYSCHARACTERTRACKER_AMBER_NEEDS_YOU_DONE_OR_IDLE = "|cFFC857Ambre|r vous attend (terminé ou inactif)  ·  blanc en recherche  ·  mis à jour toutes les 30 secondes  ·  /fct timers",
+FURYSCHARACTERTRACKER_NOTHING_FITS_THE_SEARCH = "Rien ne correspond à la recherche.",
+FURYSCHARACTERTRACKER_THIS_GUIDE_TAKES_ABOUT_TWO_MINUTES = "Ce guide prend environ deux minutes. Vous pouvez faire Retour, Suivant ou Passer à tout moment. Chaque interrupteur ici est le vrai, et chacun se trouve aussi dans les réglages de Character Tracker.",
+FURYSCHARACTERTRACKER_HALFWAY_THERE_EVERYTHING_FROM_HERE_ON = "À mi-chemin. Tout ce qui suit est en bonus : le tableau marche déjà.",
+FURYSCHARACTERTRACKER_THAT_S_THE_WHOLE_TOUR_EVERYTHING = "C'est tout pour la visite. Tout ce que vous avez vu se trouve aussi dans les réglages de Character Tracker, chaque fonction dans sa propre case.",
+FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER = "Bienvenue dans Fury's Character Tracker",
+FURYSCHARACTERTRACKER_THIS_ADDON_PUTS_EVERY_CHARACTER_YOU = "Cet addon met tous vos personnages sur un grand tableau. Vous voyez qui a encore des commandes à faire, quelle recherche est terminée, qui est riche, et bien plus, sans vous connecter sur chacun.",
+FURYSCHARACTERTRACKER_N1_LOG_IN_ON_EACH_OF = "1. Connectez-vous une fois sur chacun de vos personnages. Quelques secondes suffisent. L'addon le lit tout seul.",
+FURYSCHARACTERTRACKER_N2_TYPE_FCT_IN_CHAT_AND = "2. Tapez /fct dans le chat et appuyez sur Entrée. Le tableau s'ouvre.",
+FURYSCHARACTERTRACKER_N3_LOOK_AT_THE_BOARD_ANY = "3. Regardez le tableau chaque fois que vous voulez savoir où en sont vos personnages.",
+FURYSCHARACTERTRACKER_THAT_S_IT_YOU_NEVER_HAVE = "C'est tout. Vous n'avez jamais rien à saisir. L'addon tient le tableau à jour pendant que vous jouez.",
+FURYSCHARACTERTRACKER_HOW_TO_OPEN_THE_BOARD = "Comment ouvrir le tableau",
+FURYSCHARACTERTRACKER_THERE_ARE_THREE_WAYS_TO_OPEN = "Il y a trois façons d'ouvrir le tableau. Choisissez celle que vous préférez.",
+FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND = "1. Tapez /fct dans le chat et appuyez sur Entrée.",
+FURYSCHARACTERTRACKER_N2_SET_A_KEY_PRESS_ESC = "2. Définissez une touche : appuyez sur Échap, cliquez sur Commandes, puis sur Fury's Addons. Sous Fury's Character Tracker, cliquez sur la case vide à côté du tableau et appuyez sur la touche voulue.",
+FURYSCHARACTERTRACKER_N3_CLICK_THE_BUTTON_BELOW_TRY = "3. Cliquez sur le bouton ci-dessous. Essayez maintenant. Le tableau s'ouvre à côté de ce guide. Fermez-le avec le X dans son coin pour revenir ici.",
+FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO = "Ouvre le tableau des personnages à côté de ce guide.\n(aussi /fct)",
+FURYSCHARACTERTRACKER_HOW_TO_READ_THE_BOARD = "Comment lire le tableau",
+FURYSCHARACTERTRACKER_EACH_ROW_IS_ONE_CHARACTER_EACH = "Chaque ligne est un personnage. Chaque onglet en haut est un sujet différent, comme Artisanat ou Bourse. Voici ce que signifient les couleurs.",
+FURYSCHARACTERTRACKER_N1_A_VIOLET_TILE_MEANS_IT = "1. Une tuile violette signifie que c'est au max. Plus rien à faire là.",
+FURYSCHARACTERTRACKER_N2_A_BAR_BEHIND_A_NUMBER = "2. Une barre derrière un nombre montre l'avancement. Une longue barre signifie presque fini.",
+FURYSCHARACTERTRACKER_N3_A_DIM_DASH_MEANS_NOT = "3. Un tiret grisé signifie pas encore commencé.",
+FURYSCHARACTERTRACKER_N4_BLUE_MEANS_SOMETHING_YOU_PICKED = "4. Bleu signifie quelque chose que vous avez choisi vous-même, comme un rôle.",
+FURYSCHARACTERTRACKER_N5_AMBER_MEANS_SOMETHING_IS_WAITING = "5. Ambre signifie que quelque chose vous attend, comme une recherche terminée.",
+FURYSCHARACTERTRACKER_STUCK_ON_WHAT_SOMETHING_MEANS_REST = "Vous ne savez pas ce que signifie quelque chose ? Posez la souris dessus. Une petite fenêtre apparaît et l'explique.",
+FURYSCHARACTERTRACKER_CLICK_A_COLUMN_TITLE_TO_SORT = "Cliquez sur un titre de colonne pour trier. Cliquez sur le nom d'un personnage pour voir tout ce qui est enregistré à son sujet. Clic droit sur une ligne pour plus d'options.",
+FURYSCHARACTERTRACKER_DIM_ROWS_AT_THE_BOTTOM_ARE = "Les lignes grisées en bas sont des personnages que l'addon n'a pas encore lus. Connectez-vous une fois sur eux et elles s'allument.",
+FURYSCHARACTERTRACKER_WHAT_EACH_TAB_SHOWS = "Ce que montre chaque onglet",
+FURYSCHARACTERTRACKER_YOU_DON_T_NEED_TO_LEARN = "Pas besoin de tous les apprendre aujourd'hui. Voici une ligne sur chacun, pour savoir où regarder.",
+FURYSCHARACTERTRACKER_OVERVIEW_THE_QUICK_LOOK_HOW_MANY = "Vue d'ensemble : le coup d'œil rapide. Combien de lignes de compétences chaque personnage a au max.",
+FURYSCHARACTERTRACKER_CLASS_LEVEL_RACE_AND_THE_CLASS = "Classe : niveau, race, et les lignes de compétences de classe que chaque personnage utilise.",
+FURYSCHARACTERTRACKER_WEAPONS_ARMOR_GUILDS_AVA_WORLD_CRAFTING_2 = "Armes, Armure, Guildes et AvA, Monde, Artisanat : l'avancement de chaque ligne de compétences.",
+FURYSCHARACTERTRACKER_RESEARCH_CRAFTING_TRAITS_KNOWN_AND_HOW = "Recherche : traits d'artisanat connus, et temps avant la fin des recherches.",
+FURYSCHARACTERTRACKER_DAILY_WHAT_EACH_CHARACTER_CAN_STILL_2 = "Quotidien : ce que chaque personnage peut encore faire aujourd'hui, comme les commandes et la leçon d'équitation.",
+FURYSCHARACTERTRACKER_WEEKLY_WHO_RAN_THIS_WEEK_S = "Hebdomadaire : qui a fait l'épreuve et l'arène de la semaine, et vos scores.",
+FURYSCHARACTERTRACKER_COLLECTIONS_RECIPES_MOTIFS_COMPANIONS_AND_TIME = "Collections : recettes, motifs, compagnons et temps de jeu.",
+FURYSCHARACTERTRACKER_SKILL_POINTS_WHERE_THE_SKILL_POINTS = "Points de compétence : où se cachent les points de compétence que vous n'avez pas encore gagnés.",
+FURYSCHARACTERTRACKER_WALLET_CP_GOLD_OTHER_MONEY_BAG = "Bourse et PC : or, autres monnaies, place dans le sac et points de champion.",
+FURYSCHARACTERTRACKER_ROLES_GEAR_YOUR_OWN_NOTES_ON = "Rôles et équipement : vos propres notes sur chaque personnage, et les ensembles qu'il porte.",
+FURYSCHARACTERTRACKER_THE_ADDON_CAN_TELL_YOU_IN = "L'addon peut vous prévenir dans le chat quand quelque chose est prêt sur l'un de vos personnages, même sur vos autres comptes de ce PC. Cliquez sur un interrupteur pour l'activer. Cliquez encore pour le désactiver.",
+FURYSCHARACTERTRACKER_CHAT_LINES_PICK_NONE_IF_YOU = "Lignes de chat : choisissez Aucun si vous voulez seulement voir les choses sur le tableau et rien dans le chat.",
+FURYSCHARACTERTRACKER_WHEN_YOU_LOG_IN = "À la connexion",
+FURYSCHARACTERTRACKER_TWO_THINGS_THE_ADDON_CAN_DO = "Deux choses que l'addon peut faire à chaque connexion. Les deux sont à votre choix.",
+FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT = "Une ligne de chat avec tout ce qui s'est terminé pendant votre absence. Pratique quand vous jouez beaucoup de personnages.",
+FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF = "Le tableau s'ouvre tout seul à chaque connexion. Certains adorent, d'autres le trouvent gênant.",
+FURYSCHARACTERTRACKER_FUN_EXTRAS_TO_TRY = "Bonus amusants à essayer",
+FURYSCHARACTERTRACKER_UNDER_THE_BOARD_ARE_A_FEW = "Sous le tableau se trouvent quelques boutons. Voici les meilleurs. Cliquez sur un bouton pour l'essayer maintenant.",
+FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS = "Minuteurs de recherche : chaque recherche en cours sur chaque personnage, la plus proche d'abord.",
+FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS = "Afficher les minuteurs de recherche",
+FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO = "Ouvre la fenêtre des minuteurs de recherche.\n(aussi /fct timers, ou une touche que vous définissez)",
+FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON = "Palmarès : vos meilleurs chiffres sur un seul écran, fait pour une capture d'écran. Montrez-le à vos amis.",
+FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD = "Afficher le palmarès",
+FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT = "Ouvre le palmarès.\n(aussi /fct brag, ou une touche que vous définissez)",
+FURYSCHARACTERTRACKER_COPY_FOR_DISCORD_UNDER_THE_BOARD = "Copier pour Discord (sous le tableau) : l'onglet que vous regardez, sous forme de texte. Il s'ouvre déjà sélectionné. Appuyez sur Ctrl+C, puis collez-le où vous voulez.",
+FURYSCHARACTERTRACKER_OTHER_ACCOUNTS_THE_BUTTON_AT_THE = "Autres comptes : le bouton en haut à droite du tableau choisit le compte et le serveur que vous regardez.",
+FURYSCHARACTERTRACKER_PICK_WHAT_TO_TRACK_OPTIONAL = "Choisir quoi suivre (facultatif)",
+FURYSCHARACTERTRACKER_DON_T_WANT_EVERY_TAB_OR = "Vous ne voulez pas tous les onglets, ou tous les personnages ? Vous pouvez en désactiver. Un onglet ou un personnage désactivé n'est pas lu du tout, l'addon travaille donc encore moins.",
+FURYSCHARACTERTRACKER_N1_OPEN_CHARACTER_TRACKER_SETTINGS_BUTTON = "1. Ouvrez les réglages de Character Tracker (bouton à la dernière étape, ou /fct settings).",
+FURYSCHARACTERTRACKER_N2_CLICK_THE_TABS_TO_TRACK = "2. Cliquez sur la case Onglets à suivre. Décochez les onglets que vous n'utilisez pas.",
+FURYSCHARACTERTRACKER_N3_CLICK_THE_CHARACTERS_TO_TRACK = "3. Cliquez sur la case Personnages à suivre. Décochez les personnages que vous ne voulez pas sur le tableau.",
+FURYSCHARACTERTRACKER_EVERYTHING_STARTS_ON_SO_YOU_ONLY = "Tout est activé au départ : vous n'en avez besoin que si vous voulez moins.",
+FURYSCHARACTERTRACKER_WINDOWS_TOOLS_OPTIONAL = "Outils Windows (facultatif)",
+FURYSCHARACTERTRACKER_WANT_TO_SEE_YOUR_BOARD_WITH = "Vous voulez voir votre tableau jeu fermé, ou le mettre dans Excel ? C'est à cela que servent les outils Windows. Ils fonctionnent hors du jeu, ce sont donc un téléchargement gratuit à part. Vous n'en avez pas besoin pour utiliser le tableau.",
+FURYSCHARACTERTRACKER_N1_DOWNLOAD_THE_ZIP_AND_UNZIP = "1. Téléchargez le zip et décompressez-le dans n'importe quel dossier, par exemple Documents\\Elder Scrolls Online.",
+FURYSCHARACTERTRACKER_N2_DOUBLE_CLICK_OPEN_OFFLINE_VIEWER = "2. Double-cliquez sur Open Offline Viewer.cmd. Votre tableau s'ouvre dans votre navigateur web.",
+FURYSCHARACTERTRACKER_N3_IN_THE_VIEWER_CLICK_SAVE = "3. Dans la visionneuse, cliquez sur Enregistrer pour Excel pour créer un fichier qu'Excel peut ouvrir.",
+FURYSCHARACTERTRACKER_YOU_TURNED_NO_EXTRAS_ON_AND = "Vous n'avez activé aucun bonus, et c'est très bien : le tableau marche sans. Cliquez sur Retour si vous voulez finalement une alerte.",
+FURYSCHARACTERTRACKER_YOU_TURNED_ON_OF_NOTHING_HERE = "Vous avez activé %d sur %d : %s. Rien ici ne nécessite de rechargement.",
+FURYSCHARACTERTRACKER_NEXT_LOG_IN_ON_EACH_OF = "Ensuite : connectez-vous une fois sur chacun de vos personnages, puis tapez /fct pour les voir tous.",
+FURYSCHARACTERTRACKER_OPENS_CHARACTER_TRACKER_SETTINGS_WHERE_EVERY = "Ouvre les réglages de Character Tracker, où chaque fonction a sa propre case avec tous ses détails.\n(aussi /fct settings)",
+FURYSCHARACTERTRACKER_ONE_PAGE_ON_READING_THE_BOARD = "Une page sur la lecture du tableau : les couleurs, à quoi sert chaque onglet, et plus.\n(aussi /fct guide)",
+FURYSCHARACTERTRACKER_WANT_THIS_GUIDE_AGAIN_LATER_CLICK = "Vous voulez revoir ce guide plus tard ? Cliquez sur Commencer ici dans la barre de titre du tableau, ou tapez /fct start.",
+FURYSCHARACTERTRACKER_FURY_S_CHARACTER_TRACKER_START_HERE = "Fury's Character Tracker : Commencer ici",
+FURYSCHARACTERTRACKER_ACCOUNT_YOU = "%s  (vous)",
+FURYSCHARACTERTRACKER_NONE = "(aucun)",
+FURYSCHARACTERTRACKER_DETAILS_FOR_NAME = "Détails de %s",
+FURYSCHARACTERTRACKER_EDIT_THE_NOTE = "Modifier la note",
+FURYSCHARACTERTRACKER_WRITE_A_NOTE = "Écrire une note",
+FURYSCHARACTERTRACKER_COPY_NAME_FOR_DISCORD = "Copier %s pour Discord",
+FURYSCHARACTERTRACKER_MOVE_UP = "Monter",
+FURYSCHARACTERTRACKER_MOVE_DOWN = "Descendre",
+FURYSCHARACTERTRACKER_MOVE_TO_THE_TOP = "Mettre en haut",
+FURYSCHARACTERTRACKER_MOVE_TO_THE_BOTTOM = "Mettre en bas",
+FURYSCHARACTERTRACKER_REMOVE_NAME_FROM_THE_BOARD = "Retirer %s du tableau",
+FURYSCHARACTERTRACKER_TURNED_OFF_IT_LEFT_THE_BOARD = "%s désactivé : il a quitté le tableau et n'est pas lu quand vous vous y connectez. Réglages de Character Tracker > Personnages à suivre le réactive.",
+FURYSCHARACTERTRACKER_ACCOUNT_2 = "Compte : ",
+FURYSCHARACTERTRACKER_N_DAYS_SAVED_ONE_FOR_EVERY_DAY = "%d jours enregistrés, un pour chaque jour où vous avez joué ce personnage.",
+FURYSCHARACTERTRACKER_PICK_HEALER = "Soigneur",
+FURYSCHARACTERTRACKER_PICK_DPS = "DPS",
+FURYSCHARACTERTRACKER_PICK_TANK_DPS = "Tank/DPS",
+FURYSCHARACTERTRACKER_PICK_TANK_HEALER = "Tank/Soigneur",
+FURYSCHARACTERTRACKER_PICK_DPS_HEALER = "DPS/Soigneur",
+FURYSCHARACTERTRACKER_PICK_TANK_HEALER_DPS = "Tank/Soigneur/DPS",
+FURYSCHARACTERTRACKER_PICK_TRIAL_SET = "Ensemble d'épreuve",
+FURYSCHARACTERTRACKER_PICK_CRAFTED_SET = "Ensemble fabriqué",
+FURYSCHARACTERTRACKER_PICK_OVERLAND_SET = "Ensemble de zone",
+FURYSCHARACTERTRACKER_PICK_MIXED = "Mixte",
+FURYSCHARACTERTRACKER_PICK_NONE = "Aucun",
+FURYSCHARACTERTRACKER_PICK_ALTMER = "Altmer",
+FURYSCHARACTERTRACKER_PICK_ARGONIAN = "Argonien",
+FURYSCHARACTERTRACKER_PICK_BOSMER = "Bosmer",
+FURYSCHARACTERTRACKER_PICK_BRETON = "Bréton",
+FURYSCHARACTERTRACKER_PICK_DARK_ELF = "Elfe noir",
+FURYSCHARACTERTRACKER_PICK_IMPERIAL = "Impérial",
+FURYSCHARACTERTRACKER_PICK_KHAJIIT = "Khajiit",
+FURYSCHARACTERTRACKER_PICK_NORD = "Nordique",
+FURYSCHARACTERTRACKER_PICK_ORC = "Orque",
+FURYSCHARACTERTRACKER_PICK_REDGUARD = "Rougegarde",
+FURYSCHARACTERTRACKER_LINE_TWO_HANDED = "Arme à deux mains",
+FURYSCHARACTERTRACKER_LINE_ONE_HAND_AND_SHIELD = "Une main et bouclier",
+FURYSCHARACTERTRACKER_LINE_DUAL_WIELD = "Deux armes",
+FURYSCHARACTERTRACKER_LINE_DESTRUCTION_STAFF = "Bâton de destruction",
+FURYSCHARACTERTRACKER_LINE_RESTORATION_STAFF = "Bâton de rétablissement",
+FURYSCHARACTERTRACKER_LINE_LIGHT_ARMOR = "Armure légère",
+FURYSCHARACTERTRACKER_LINE_MEDIUM_ARMOR = "Armure moyenne",
+FURYSCHARACTERTRACKER_LINE_HEAVY_ARMOR = "Armure lourde",
+FURYSCHARACTERTRACKER_LINE_DARK_BROTHERHOOD = "Confrérie noire",
+FURYSCHARACTERTRACKER_LINE_FIGHTERS_GUILD = "Guilde des guerriers",
+FURYSCHARACTERTRACKER_LINE_MAGES_GUILD = "Guilde des mages",
+FURYSCHARACTERTRACKER_LINE_PSIJIC_ORDER = "Ordre psijique",
+FURYSCHARACTERTRACKER_LINE_THIEVES_GUILD = "Guilde des voleurs",
+FURYSCHARACTERTRACKER_LINE_UNDAUNTED = "Indomptables",
+FURYSCHARACTERTRACKER_LINE_ASSAULT = "Assaut",
+FURYSCHARACTERTRACKER_LINE_EXCAVATION = "Excavation",
+FURYSCHARACTERTRACKER_KIND_DAILY = "quotidiens",
+FURYSCHARACTERTRACKER_KIND_WEEKLY = "hebdomadaires",
 -- 2026.12.19.04: ESO theme wording (the maxed tile is light grey, your pick is white)
-SafeAddString(FURYSCHARACTERTRACKER_LEGEND_ESO, "Tuile |c%sclaire|r au max  ·  barre = avancement  ·  |c%s-|r rien  ·  |c%sblanc|r votre choix  ·  |c%sambre|r vous attend  ·  cliquez sur un nom pour les détails  ·  clic droit pour le menu", 1)
-SafeAddString(FURYSCHARACTERTRACKER_TILE_LINE_ESO, "Tuile claire = au max.   Barre derrière un nombre = avancement.   Tiret grisé = pas commencé.   Blanc = votre propre choix.   Ambre = vous attend.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO, "1. Une tuile claire signifie que c'est au max. Plus rien à faire là.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_N4_WHITE_ESO, "4. Blanc signifie quelque chose que vous avez choisi vous-même, comme un rôle.", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH, "Recherche terminée sur <<1>> personnages : <<2>>", 1)
-SafeAddString(FURYSCHARACTERTRACKER_RIDING_READY_BATCH, "Leçon d'équitation prête sur <<1>> personnages : <<2>>", 1)
+FURYSCHARACTERTRACKER_LEGEND_ESO = "Tuile |c%sclaire|r au max  ·  barre = avancement  ·  |c%s-|r rien  ·  |c%sblanc|r votre choix  ·  |c%sambre|r vous attend  ·  cliquez sur un nom pour les détails  ·  clic droit pour le menu",
+FURYSCHARACTERTRACKER_TILE_LINE_ESO = "Tuile claire = au max.   Barre derrière un nombre = avancement.   Tiret grisé = pas commencé.   Blanc = votre propre choix.   Ambre = vous attend.",
+FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO = "1. Une tuile claire signifie que c'est au max. Plus rien à faire là.",
+FURYSCHARACTERTRACKER_N4_WHITE_ESO = "4. Blanc signifie quelque chose que vous avez choisi vous-même, comme un rôle.",
+FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH = "Recherche terminée sur <<1>> personnages : <<2>>",
+FURYSCHARACTERTRACKER_RIDING_READY_BATCH = "Leçon d'équitation prête sur <<1>> personnages : <<2>>",
+}
+for id, text in pairs(strings) do SafeAddString(_G[id], text, 1) end
