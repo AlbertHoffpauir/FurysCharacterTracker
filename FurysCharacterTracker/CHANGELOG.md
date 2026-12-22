@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.22.01
+- Your characters now come from the one list every Fury addon shares (LibFury). Nothing looks different and your saved data is untouched.
+
 ## 2026.12.21.15
 - Stealth mode: the characters of a hidden account read "Hidden" in every Fury addon, from the names this addon keeps. Needs LibFury 2026.12.21.32.
 - `/fct` help list: "/fct alerts on | off" shows the | mark again. The game hid it as a formatting character.

@@ -288,8 +288,9 @@ end
 -- in the game's own order.
 function Roster:GameCharacters()
     local list = {}
-    for index = 1, GetNumCharacters() do
-        local name, gender, level, classId, raceId, alliance, id = GetCharacterInfo(index)
+    -- 2026.12.22.01: from the one list every Fury addon reads (LibFury.Chars), no longer a loop of its own
+    for _, entry in ipairs(LibFury.Chars.List()) do
+        local name, gender, level, classId, raceId, alliance, id = entry.name, entry.gender, entry.level, entry.classId, entry.raceId, entry.alliance, entry.id
         list[#list + 1] = { id = id, name = U.Plain(name), classId = classId, class = U.Plain(GetClassName(gender, classId)),
                             raceId = raceId, race = U.Plain(GetRaceName(gender, raceId)), level = level,
                             allianceId = alliance, alliance = U.Plain(GetAllianceName(alliance)) }
