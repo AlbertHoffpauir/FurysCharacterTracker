@@ -2,7 +2,7 @@
 
 Nothing in this folder ships with the addon. It builds the offline viewer and tests the addon outside the game.
 
-**AI disclosure:** this code was written with the assistance of an AI coding assistant (Claude by Anthropic), working from my designs and instructions.
+**AI disclosure:** this code was written with the assistance of an AI coding assistant (Claude by Anthropic), working from my designs and direction.
 
 ## How the addon is laid out
 
