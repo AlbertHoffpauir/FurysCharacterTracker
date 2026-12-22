@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.21.15
+- `/fct` help list: "/fct alerts on | off" shows the | mark again. The game hid it as a formatting character.
+
 ## 2026.12.21.14
 - Text ids now start with SI_ like the game's own (thanks to Baertram). Nothing you see changes. Needs LibFury 2026.12.21.30.
 
