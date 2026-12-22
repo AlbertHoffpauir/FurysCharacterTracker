@@ -140,6 +140,23 @@ local function OnAddOnLoaded(_, addonName)
     CT.home = { world = GetWorldName(), account = GetDisplayName() }
     CT.view = CT.home
 
+    -- 2026.12.21.15 (Albert): Stealth mode (LibFury) hides the characters of a hidden account too,
+    -- by the names this file keeps for every account on this PC. Runs only for hidden accounts.
+    LibFury:AddCharacterSource(function(account)
+        local names = {}
+        for _, accounts in pairs(FuryCT_SV or {}) do
+            for name, profile in pairs(type(accounts) == "table" and accounts or {}) do
+                local data = type(profile) == "table" and profile["$AccountWide"]
+                if string.lower(name) == account and type(data) == "table" and type(data.characters) == "table" then
+                    for _, c in pairs(data.characters) do
+                        if type(c) == "table" and type(c.name) == "string" then names[#names + 1] = c.name end
+                    end
+                end
+            end
+        end
+        return names
+    end)
+
     -- A brand-new install has nothing saved by any account on this PC. Everything starts turned
     -- off there, and the Start here walkthrough opens with the board the first time. Anyone who already
     -- used the addon keeps their settings exactly as they were.
