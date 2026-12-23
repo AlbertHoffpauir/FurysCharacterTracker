@@ -5,7 +5,7 @@
 ## AddOnVersion: 2026122201
 ## APIVersion: 101051 101052
 ## SavedVariables: FuryCT_SV
-## DependsOn: LibAddonMenu-2.0>=43 LibAsync>=30106 LibFury>=2026122201
+## DependsOn: LibAddonMenu-2.0>=43 LibAsync>=30106 LibFury>=2026122202
 ## OptionalDependsOn: FurysCommandCenter FurysArmory
 
 lang/strings.lua
