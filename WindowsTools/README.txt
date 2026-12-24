@@ -48,10 +48,12 @@ ExportToExcel.ps1         Reads the export rows the addon saves when you log out
                           opens it. One row per character, with its account and megaserver in the
                           first two columns. An account that last logged out on an addon version
                           before 1.5.0 is left out until you log in on it once; the tool tells you.
-Turn On Auto Export.cmd   Runs AutoExport.ps1 -On: puts a one-line .vbs in your Windows Startup folder
-                          ("Fury's Character Tracker Auto Export.vbs") that starts AutoExport.ps1
-                          hidden at every sign-in, and starts it now. No admin rights needed.
-Turn Off Auto Export.cmd  Runs AutoExport.ps1 -Off: removes that .vbs and stops the helper.
+Turn On Auto Export.cmd   Runs AutoExport.ps1 -On: adds a scheduled task for your Windows user,
+                          "Fury's Character Toolset Auto Export" (you can see it in Task
+                          Scheduler), that starts AutoExport.ps1 in the background at every sign-in,
+                          and starts it now. No admin rights needed.
+Turn Off Auto Export.cmd  Runs AutoExport.ps1 -Off: removes that task and stops the helper.
+                          Both also remove the Startup-folder .vbs that older versions used.
 AutoExport.ps1            The helper. Every 3 seconds it checks whether the saved data changed. When
                           it holds a new export request (you clicked Export to Excel in game), it runs
                           ExportToExcel.ps1 to write ESO Characters.csv in

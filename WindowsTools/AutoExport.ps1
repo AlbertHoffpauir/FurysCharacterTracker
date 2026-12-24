@@ -3,7 +3,11 @@
 # click Export to Excel in game. Nothing to run by hand once it is on.
 #
 #   Turn On Auto Export.cmd   starts it now and every time you sign in to Windows (no admin needed)
-#   Turn Off Auto Export.cmd  stops it and removes it from startup
+#   Turn Off Auto Export.cmd  stops it and removes its scheduled task
+#
+# It starts from a scheduled task you can see in Task Scheduler ("Fury's Character Toolset Auto
+# Export"), not from a hidden file in the Startup folder. Turning it on or off also removes the
+# Startup .vbs that versions before 2026.12.24.05 used.
 #
 # How it works: the Export button saves a timestamp and reloads the UI, which makes ESO write its
 # saved data. This watches that file (in the live and liveeu game folders); when one holds a newer
@@ -20,7 +24,9 @@ $savedVars = foreach ($folder in 'live', 'liveeu') { Join-Path $outDir "$folder\
 $outFile   = Join-Path $outDir 'ESO Characters.csv'
 $stateFile = Join-Path $dir 'AutoExport.state'
 $logFile   = Join-Path $dir 'AutoExport.log'
-$startup   = Join-Path ([Environment]::GetFolderPath('Startup')) "Fury's Character Tracker Auto Export.vbs"
+$taskName  = "Fury's Character Toolset Auto Export"
+# Older versions started the watcher from this file; it is removed whenever Auto Export is switched.
+$oldVbs    = Join-Path ([Environment]::GetFolderPath('Startup')) "Fury's Character Tracker Auto Export.vbs"
 
 function Log($text) {
     Add-Content -LiteralPath $logFile -Value ("{0}  {1}" -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $text)
@@ -32,24 +38,47 @@ function Stop-Watchers {
         ForEach-Object { Invoke-CimMethod -InputObject $_ -MethodName Terminate | Out-Null }
 }
 
-if ($On) {
-    # A tiny .vbs in the Startup folder launches the watcher hidden at every Windows sign-in.
-    $self = $MyInvocation.MyCommand.Path
-    $vbs = "CreateObject(""WScript.Shell"").Run ""powershell.exe -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File """"$self"""" -Watch"", 0, False"
-    # Unicode (UTF-16 with a byte order mark, which Windows Script Host reads): a Windows user name
-    # with accents or other letters in the path would be broken in ASCII.
-    Set-Content -LiteralPath $startup -Value $vbs -Encoding Unicode
+function Remove-Task {
+    Remove-Item -LiteralPath $oldVbs -ErrorAction SilentlyContinue
+    if (Get-ScheduledTask -TaskName $taskName -ErrorAction SilentlyContinue) {
+        Stop-ScheduledTask -TaskName $taskName -ErrorAction SilentlyContinue
+        Unregister-ScheduledTask -TaskName $taskName -Confirm:$false
+    }
     Stop-Watchers
-    Start-Process wscript.exe -ArgumentList "`"$startup`""
+}
+
+if ($On) {
+    Remove-Task
+    # A task for this Windows user only, at sign-in, with no time limit (the watcher runs until you
+    # sign out). conhost.exe keeps the console a plain one that -WindowStyle Hidden can hide.
+    $user      = "$env:USERDOMAIN\$env:USERNAME"
+    $arguments = "powershell.exe -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass " +
+                 "-File ""$($MyInvocation.MyCommand.Path)"" -Watch"
+    $action    = New-ScheduledTaskAction -Execute 'conhost.exe' -Argument $arguments -WorkingDirectory $dir
+    $trigger   = New-ScheduledTaskTrigger -AtLogOn -User $user
+    $principal = New-ScheduledTaskPrincipal -UserId $user -LogonType Interactive -RunLevel Limited
+    $settings  = New-ScheduledTaskSettingsSet -ExecutionTimeLimit ([TimeSpan]::Zero) `
+                     -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew
+    try {
+        Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Principal $principal `
+            -Settings $settings -Description 'Writes ESO Characters.csv after Export to Excel in game.' `
+            -ErrorAction Stop | Out-Null
+        Start-ScheduledTask -TaskName $taskName
+    }
+    catch {
+        Log ("Could not turn on: " + $_.Exception.Message)
+        Write-Host ("Auto Export could not be turned on: " + $_.Exception.Message) -ForegroundColor Red
+        exit 1
+    }
     Log 'Auto Export turned on'
     Write-Host 'Auto Export is on. It runs in the background now and every time you sign in to Windows.' -ForegroundColor Green
     Write-Host "Click Export to Excel in game and ESO Characters.csv appears in $outDir a few seconds later."
+    Write-Host "You can see it in Task Scheduler as ""$taskName""."
     exit 0
 }
 
 if ($Off) {
-    Remove-Item -LiteralPath $startup -ErrorAction SilentlyContinue
-    Stop-Watchers
+    Remove-Task
     Log 'Auto Export turned off'
     Write-Host 'Auto Export is off. You can still run ExportToExcel.cmd by hand.' -ForegroundColor Yellow
     exit 0
