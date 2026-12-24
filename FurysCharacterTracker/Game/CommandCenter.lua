@@ -48,7 +48,9 @@ CC:RegisterTile({
         local list, total = OpenWrits()
         if total == 0 then return GetString(SI_FURYSCHARACTERTRACKER_ALL_WRITS_DONE_TODAY) end
         if total == 1 then return GetString(SI_FURYSCHARACTERTRACKER_N1_WRIT_OPEN_ON_1_CHARACTER) end
-        if #list == 1 then return string.format(GetString(SI_FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_1_CHARACTER), total) end
+        if #list == 1 then
+            return string.format(GetString(SI_FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_1_CHARACTER), total)
+        end
         return string.format(GetString(SI_FURYSCHARACTERTRACKER_N_WRITS_OPEN_ON_N_CHARACTERS), total, #list)
     end,
     tip = function()
@@ -89,7 +91,9 @@ CC:RegisterTile({
     line = function()
         local done, total = Endeavors()
         if not done then return GetString(SI_FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_NOT_READ_YET_TODAY) end
-        if done >= total then return string.format(GetString(SI_FURYSCHARACTERTRACKER_ALL_DAILY_ENDEAVORS_DONE), total) end
+        if done >= total then
+            return string.format(GetString(SI_FURYSCHARACTERTRACKER_ALL_DAILY_ENDEAVORS_DONE), total)
+        end
         return string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_DAILY_ENDEAVORS_LEFT), total - done, total)
     end,
     tip = GetString(SI_FURYSCHARACTERTRACKER_THE_ACCOUNT_S_DAILY_ENDEAVORS_CHALLENGES),
@@ -97,9 +101,11 @@ CC:RegisterTile({
 })
 
 -- "Ready for you", one number for five things, each on its own line in the hover text.
-local REWARDS = { { id = "dungeon", what = GetString(SI_FURYSCHARACTERTRACKER_RANDOM_DUNGEON) }, { id = "battleground", what = GetString(SI_FURYSCHARACTERTRACKER_BATTLEGROUND) },
+local REWARDS = { { id = "dungeon", what = GetString(SI_FURYSCHARACTERTRACKER_RANDOM_DUNGEON) },
+    { id = "battleground", what = GetString(SI_FURYSCHARACTERTRACKER_BATTLEGROUND) },
                   { id = "tribute", what = zo_strformat("<<1>>", GetString(SI_ACTIVITY_FINDER_CATEGORY_TRIBUTE)) } }
-local BOARDS = { { id = "trial", what = GetString(SI_FURYSCHARACTERTRACKER_WEEKLY_TRIAL) }, { id = "arena", what = GetString(SI_FURYSCHARACTERTRACKER_WEEKLY_ARENA) } }
+local BOARDS = { { id = "trial", what = GetString(SI_FURYSCHARACTERTRACKER_WEEKLY_TRIAL) },
+    { id = "arena", what = GetString(SI_FURYSCHARACTERTRACKER_WEEKLY_ARENA) } }
 
 -- One saved weekly board for the account: nil when never read or its week is over, else { score =, name = }.
 local function Board(id, now)
@@ -124,7 +130,10 @@ end
 local function AddGroup(lines, g)
     lines[#lines + 1] = string.format("%s: %d", g.title, g.n)
     for i, text in ipairs(g.lines) do
-        if i > 5 then lines[#lines + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_AND_MORE), #g.lines - 5); break end
+        if i > 5 then
+            lines[#lines + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_AND_MORE), #g.lines - 5)
+            break
+        end
         lines[#lines + 1] = "   " .. text
     end
 end
@@ -150,7 +159,8 @@ local function Ready()
         end
         if free > 0 then
             n = n + 1   -- characters, not slots, so a few alts can't swamp the number
-            lines[#lines + 1] = free == 1 and string.format(GetString(SI_FURYSCHARACTERTRACKER_NAME_1_SLOT_CRAFTS), e.name, table.concat(crafts, ", "))
+            lines[#lines + 1] = free == 1
+                and string.format(GetString(SI_FURYSCHARACTERTRACKER_NAME_1_SLOT_CRAFTS), e.name, table.concat(crafts, ", "))
                 or string.format(GetString(SI_FURYSCHARACTERTRACKER_NAME_N_SLOTS_CRAFTS), e.name, free, table.concat(crafts, ", "))
         end
     end
@@ -194,13 +204,15 @@ local function Ready()
     local left = WeeklyEndeavorsLeft(now)
     if left and left > 0 then
         n = n + left
-        lines[#lines + 1] = left == 1 and GetString(SI_FURYSCHARACTERTRACKER_N1_WEEKLY_ENDEAVOR_LEFT) or string.format(GetString(SI_FURYSCHARACTERTRACKER_N_WEEKLY_ENDEAVORS_LEFT), left)
+        lines[#lines + 1] = left == 1 and GetString(SI_FURYSCHARACTERTRACKER_N1_WEEKLY_ENDEAVOR_LEFT)
+            or string.format(GetString(SI_FURYSCHARACTERTRACKER_N_WEEKLY_ENDEAVORS_LEFT), left)
     end
     for _, def in ipairs(BOARDS) do
         local board = Board(def.id, now)
         if board and board.score == 0 then
             n = n + 1
-            lines[#lines + 1] = board.name ~= "" and string.format(GetString(SI_FURYSCHARACTERTRACKER_NO_SCORE_YET), def.what, board.name) or string.format(GetString(SI_FURYSCHARACTERTRACKER_NAME_NO_SCORE_YET), def.what)
+            lines[#lines + 1] = board.name ~= "" and string.format(GetString(SI_FURYSCHARACTERTRACKER_NO_SCORE_YET), def.what, board.name)
+                or string.format(GetString(SI_FURYSCHARACTERTRACKER_NAME_NO_SCORE_YET), def.what)
         end
     end
     Group(GetString(SI_FURYSCHARACTERTRACKER_WEEKLIES_LEFT), GetString(SI_FURYSCHARACTERTRACKER_WEEKLIES), n, lines)
@@ -226,7 +238,9 @@ CC:RegisterTile({
     tip = function()
         local groups, total = Ready()
         local lines = {}
-        if total == 0 then lines[1] = GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_SLOTS_RIDING_LESSONS_DAILY_REWARDS) end
+        if total == 0 then
+            lines[1] = GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_SLOTS_RIDING_LESSONS_DAILY_REWARDS)
+        end
         for _, g in ipairs(groups) do
             if g.n > 0 then AddGroup(lines, g) end
         end
@@ -279,13 +293,18 @@ if CC.RegisterTimeline then
                 for _, e in ipairs(CT.Roster:List(nil, nil, CT.sv)) do
                     local first, count = EndingThisWeek(e.c, now)
                     if first then
-                        local what = count > 1 and string.format(GetString(SI_FURYSCHARACTERTRACKER_ITEM_TRAIT_AND_N_MORE_THIS_WEEK), first.item, first.trait, count - 1)
+                        local what = count > 1
+                            and string.format(GetString(SI_FURYSCHARACTERTRACKER_ITEM_TRAIT_AND_N_MORE_THIS_WEEK), first.item, first.trait,
+                                count - 1)
                                     or (first.item .. ", " .. first.trait)
-                        items[#items + 1] = { at = first.endsAt, text = string.format(GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_DONE_NAME), e.name), sub = what, open = OpenResearch }
+                        items[#items + 1] = { at = first.endsAt,
+                            text = string.format(GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_DONE_NAME), e.name), sub = what,
+                            open = OpenResearch }
                     end
                     local riding = e.c.ridingReadyAt
                     if riding and riding > now then
-                        items[#items + 1] = { at = riding, text = string.format(GetString(SI_FURYSCHARACTERTRACKER_RIDING_LESSON_READY_NAME), e.name), open = OpenRiding }
+                        items[#items + 1] = { at = riding,
+                            text = string.format(GetString(SI_FURYSCHARACTERTRACKER_RIDING_LESSON_READY_NAME), e.name), open = OpenRiding }
                     end
                 end
             end

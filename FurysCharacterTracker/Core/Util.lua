@@ -18,7 +18,9 @@ end
 function U.DayTime(timestamp)
     -- In the game, the clock picked in Fury's Command Center (12 or 24 hour). The offline viewer has
     -- no Theme and keeps the 12-hour form.
-    if CT.Theme and CT.Theme.Time then return CT.Theme.OsDate("%a ", timestamp) .. CT.Theme.Time(timestamp) end
+    if CT.Theme and CT.Theme.Time then
+        return CT.Theme.OsDate("%a ", timestamp) .. CT.Theme.Time(timestamp)
+    end
     return os.date("%a %I:%M %p", timestamp)
 end
 
@@ -56,8 +58,10 @@ end
 
 -- The short craft names ("Smith", "Cloth") are part of column keys ("research.Smith", "writ.Smith"),
 -- so they stay English in the code. This gives the text for the screen.
-local CRAFT_SHORT_IDS = { Smith = SI_FURYSCHARACTERTRACKER_SMITH, Cloth = SI_FURYSCHARACTERTRACKER_CLOTH, Wood = SI_FURYSCHARACTERTRACKER_WOOD,
-                          Jewelry = SI_FURYSCHARACTERTRACKER_JEWELRY, Alchemy = SI_FURYSCHARACTERTRACKER_ALCHEMY, Enchant = SI_FURYSCHARACTERTRACKER_ENCHANT, Provis = SI_FURYSCHARACTERTRACKER_PROVIS }
+local CRAFT_SHORT_IDS = { Smith = SI_FURYSCHARACTERTRACKER_SMITH, Cloth = SI_FURYSCHARACTERTRACKER_CLOTH,
+    Wood = SI_FURYSCHARACTERTRACKER_WOOD,
+                          Jewelry = SI_FURYSCHARACTERTRACKER_JEWELRY, Alchemy = SI_FURYSCHARACTERTRACKER_ALCHEMY,
+                              Enchant = SI_FURYSCHARACTERTRACKER_ENCHANT, Provis = SI_FURYSCHARACTERTRACKER_PROVIS }
 function U.CraftShort(short)
     local id = CRAFT_SHORT_IDS[short]
     if id then return GetString(id) end

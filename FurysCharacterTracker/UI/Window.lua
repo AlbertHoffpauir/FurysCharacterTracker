@@ -169,7 +169,8 @@ function Win:Initialize()
     -- Column headers, made once and reused by every tab.
     self.headers = {}
     for i = 1, MAX_CELLS do
-        local label = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_WindowHeaderCol" .. i, FurysCharacterTracker_WindowHeader, CT_LABEL)
+        local label = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_WindowHeaderCol" .. i, FurysCharacterTracker_WindowHeader,
+            CT_LABEL)
         label:SetFont(T.FONT_HEADER)
         label:SetColor(HEAD[1], HEAD[2], HEAD[3], 1)
         label:SetVerticalAlignment(TEXT_ALIGN_CENTER)
@@ -193,7 +194,8 @@ function Win:Initialize()
     -- Discord and Export to Excel last (Win:LayoutFooter).
     self.footer = {}
     for i, def in ipairs(X.FOOTER) do
-        local button = Button("FurysCharacterTracker_WindowFooter" .. i, FurysCharacterTracker_WindowFooter, def.label, 80, def.tip, actions[def.id])
+        local button = Button("FurysCharacterTracker_WindowFooter" .. i, FurysCharacterTracker_WindowFooter, def.label, 80, def.tip,
+            actions[def.id])
         self.footer[def.id] = button
     end
 
@@ -390,7 +392,11 @@ local function PaintCell(cell, column, e)
     local text = look.text
     local icon = column.icon and column.icon(e)
     if icon then text = U.Icon(icon, 20) .. " " .. text end
-    if look.maxed then CellRect(cell, "tile"):SetHidden(false) elseif cell.tile then cell.tile:SetHidden(true) end
+    if look.maxed then
+        CellRect(cell, "tile"):SetHidden(false)
+    elseif cell.tile then
+        cell.tile:SetHidden(true)
+    end
     if look.pct then
         local bar = CellRect(cell, "bar")
         bar:SetHidden(false)
@@ -438,7 +444,8 @@ local Marked = T.Pick
 local function AccountChoices()
     local choices, current = {}, 1
     for i, entry in ipairs(CT.Accounts()) do
-        choices[i] = { id = i, label = CT.ViewLabel(entry), text = entry == CT.home and string.format(GetString(SI_FURYSCHARACTERTRACKER_ACCOUNT_YOU), CT.ViewLabel(entry)) or CT.ViewLabel(entry), entry = entry }
+        choices[i] = { id = i, label = CT.ViewLabel(entry), text = entry == CT.home
+            and string.format(GetString(SI_FURYSCHARACTERTRACKER_ACCOUNT_YOU), CT.ViewLabel(entry)) or CT.ViewLabel(entry), entry = entry }
         if entry.world == CT.view.world and entry.account == CT.view.account then current = i end
     end
     return choices, current
@@ -481,7 +488,8 @@ function Win.Pick(owner, id, field, values)
     local current = (CT.Data().manual[id] or {})[field] or ""
     ClearMenu()
     for _, value in ipairs(values) do
-        AddMenuItem(Marked(value == "" and (GetString(SI_FURYSCHARACTERTRACKER_NONE)) or CT.Roster.PickText(value), value == current), function()
+        AddMenuItem(Marked(value == "" and (GetString(SI_FURYSCHARACTERTRACKER_NONE)) or CT.Roster.PickText(value), value == current),
+            function()
             CT.Roster:SetManual(id, field, value)
             Win:Refresh()
         end)
@@ -504,7 +512,8 @@ RowMenu = function(e, unread)   -- declared above CellClick
     ClearMenu()
     if e then
         AddMenuItem(string.format(GetString(SI_FURYSCHARACTERTRACKER_DETAILS_FOR_NAME), name), function() CT.Details:Show(e.id) end)
-        AddMenuItem(e.m.note and (GetString(SI_FURYSCHARACTERTRACKER_EDIT_THE_NOTE)) or GetString(SI_FURYSCHARACTERTRACKER_WRITE_A_NOTE), function() CT.TextWindow:ShowNote(e.id) end)
+        AddMenuItem(e.m.note and (GetString(SI_FURYSCHARACTERTRACKER_EDIT_THE_NOTE)) or GetString(SI_FURYSCHARACTERTRACKER_WRITE_A_NOTE),
+            function() CT.TextWindow:ShowNote(e.id) end)
         AddMenuItem(string.format(GetString(SI_FURYSCHARACTERTRACKER_COPY_NAME_FOR_DISCORD), name), function()
             local entry = CT.Roster:Entry(e.id)
             if entry then CT.TextWindow:ShowCopy(CT.Pages.DiscordCharacter(entry)) end
@@ -532,7 +541,13 @@ local function SetupUnreadRow(row, data, columns)
     for i, cell in ipairs(row.cells) do
         HideRects(cell)
         local text
-        if i == 1 then text = info.name elseif i == 2 then text = info.class or "" elseif i == 3 then text = X.UNREAD end
+        if i == 1 then
+            text = info.name
+        elseif i == 2 then
+            text = info.class or ""
+        elseif i == 3 then
+            text = X.UNREAD
+        end
         cell.label:SetHidden(text == nil)
         if text then
             if i == 3 then
@@ -704,7 +719,9 @@ local function FitColumns(columns, entries)
             local cell = Board.Cell(column, e)
             local font = cell.maxed and FONT_ON_TILE or LibFury.FONT_18
             local plain = tostring(cell.text or ""):gsub("|t[^|]*|t", ""):gsub("|c%x%x%x%x%x%x", ""):gsub("|r", "")
-            if plain ~= "" and plain ~= "-" and (plain:find("%d") == nil or plain:find("%a%a") ~= nil) then grows[i] = false end
+            if plain ~= "" and plain ~= "-" and (plain:find("%d") == nil or plain:find("%a%a") ~= nil) then
+                grows[i] = false
+            end
             local width = Width(font, cell.text) + 14
             if width > need[i] then need[i] = width end
         end
@@ -725,7 +742,9 @@ local function FitColumns(columns, entries)
         local copy = {}
         for k, v in pairs(column) do copy[k] = v end
         if need[i] > column.width then
-            if grows[i] then copy.width = column.width + math.floor((need[i] - column.width) * math.min(short, spare) / short) end
+            if grows[i] then
+                copy.width = column.width + math.floor((need[i] - column.width) * math.min(short, spare) / short)
+            end
         elseif lend > 0 then
             copy.width = column.width - math.floor((column.width - need[i]) * borrow / lend)
         end
@@ -792,7 +811,8 @@ function Win:Refresh()
 
     self.footer.scan:SetHidden(not CT.IsHome())
     local choices, current = AccountChoices()
-    T.SetDrop(self.accountButton, { prefix = GetString(SI_FURYSCHARACTERTRACKER_ACCOUNT_2), choices = choices, value = current, tip = X.ACCOUNT_TIP, min = 160,
+    T.SetDrop(self.accountButton,
+        { prefix = GetString(SI_FURYSCHARACTERTRACKER_ACCOUNT_2), choices = choices, value = current, tip = X.ACCOUNT_TIP, min = 160,
         onPick = function(id) CT.SetView(choices[id].entry) end })
     self:LayoutFooter()
 

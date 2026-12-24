@@ -36,7 +36,9 @@ function Timers:Build()
     ZO_ScrollList_AddDataType(self.list, ROW_TYPE, "FurysCharacterTracker_TimerRow", 26, SetupRow)
 
     local header = FurysCharacterTracker_TimersHeader
-    local titles = { { "Name", GetString(SI_FURYSCHARACTERTRACKER_CHARACTER_2) }, { "Craft", GetString(SI_FURYSCHARACTERTRACKER_CRAFT) }, { "Item", GetString(SI_LIBFURY_W_ITEM) }, { "Trait", GetString(SI_SMITHING_HEADER_TRAIT) }, { "Left", GetString(SI_FURYSCHARACTERTRACKER_TIME_LEFT) }, { "Ends", GetString(SI_FURYSCHARACTERTRACKER_FINISHES) } }
+    local titles = { { "Name", GetString(SI_FURYSCHARACTERTRACKER_CHARACTER_2) }, { "Craft", GetString(SI_FURYSCHARACTERTRACKER_CRAFT) },
+        { "Item", GetString(SI_LIBFURY_W_ITEM) }, { "Trait", GetString(SI_SMITHING_HEADER_TRAIT) },
+        { "Left", GetString(SI_FURYSCHARACTERTRACKER_TIME_LEFT) }, { "Ends", GetString(SI_FURYSCHARACTERTRACKER_FINISHES) } }
     -- Every heading sorts (click again to turn it around, a third click goes back to "needs you
     -- first"), and a search box sits in the title bar.
     self.heads = {}
@@ -109,7 +111,8 @@ function Timers:Refresh()
     ZO_ScrollList_Commit(self.list)
     FurysCharacterTracker_TimersSubtitle:SetText(CT.ViewLabel())
     local searching = self.search:GetSearch() ~= ""
-    FurysCharacterTracker_TimersSummary:SetText((searching and #rows == 0) and (GetString(SI_FURYSCHARACTERTRACKER_NOTHING_FITS_THE_SEARCH)) or CT.Pages.TimersSummary(rows))
+    FurysCharacterTracker_TimersSummary:SetText((searching and #rows == 0) and (GetString(SI_FURYSCHARACTERTRACKER_NOTHING_FITS_THE_SEARCH))
+        or CT.Pages.TimersSummary(rows))
     FurysCharacterTracker_TimersHeader:SetHidden(#rows == 0 and not searching)
 end
 
@@ -120,7 +123,11 @@ function Timers:Show()
     CT.Raise(FurysCharacterTracker_Timers)
     EVENT_MANAGER:RegisterForUpdate(CT.name .. "Timers", UPDATE_MS, function()
         -- Closed some other way (Esc)? Stop counting.
-        if FurysCharacterTracker_Timers:IsHidden() then EVENT_MANAGER:UnregisterForUpdate(CT.name .. "Timers") else self:Refresh() end
+        if FurysCharacterTracker_Timers:IsHidden() then
+            EVENT_MANAGER:UnregisterForUpdate(CT.name .. "Timers")
+        else
+            self:Refresh()
+        end
     end)
 end
 

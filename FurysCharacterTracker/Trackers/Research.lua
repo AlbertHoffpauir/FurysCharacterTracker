@@ -47,7 +47,8 @@ function Research.Names(craft)
         local saved = (CT.Data().researchNames or {})[craft] or {}
         for lineIndex, text in ipairs(saved) do
             local at = string.find(text, ":", 1, true)
-            lines[lineIndex] = { item = at and string.sub(text, 1, at - 1) or text, traits = U.Split(at and string.sub(text, at + 1) or "", ",") }
+            lines[lineIndex] = { item = at and string.sub(text, 1, at - 1) or text,
+                traits = U.Split(at and string.sub(text, at + 1) or "", ",") }
         end
     end
     return lines
@@ -79,11 +80,13 @@ function Research.Missing(entry)
         local line, traits = lines[lineIndex], {}
         for traitIndex = 1, #digits do   -- lean-ok: lists every unknown trait, searches for nothing
             if digits:sub(traitIndex, traitIndex) == "0" then
-                traits[#traits + 1] = line and line.traits[traitIndex] or string.format(GetString(SI_FURYSCHARACTERTRACKER_TRAIT_N), traitIndex)
+                traits[#traits + 1] = line and line.traits[traitIndex]
+                    or string.format(GetString(SI_FURYSCHARACTERTRACKER_TRAIT_N), traitIndex)
             end
         end
         if #traits > 0 then
-            list[#list + 1] = { item = line and line.item or string.format(GetString(SI_FURYSCHARACTERTRACKER_ITEM_N), lineIndex), traits = traits, of = #digits }
+            list[#list + 1] = { item = line and line.item or string.format(GetString(SI_FURYSCHARACTERTRACKER_ITEM_N), lineIndex),
+                traits = traits, of = #digits }
         end
     end
     return list
@@ -133,7 +136,9 @@ end
 -- Hover text for one craft on one character.
 function Research.CraftTip(c, craft)
     local entry = Research.Entry(c, craft)
-    if not entry then return Research.CraftName(craft) .. GetString(SI_FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_4) end
+    if not entry then
+        return Research.CraftName(craft) .. GetString(SI_FURYSCHARACTERTRACKER_NOT_READ_YET_LOG_IN_ON_4)
+    end
     local now = GetTimeStamp()
     local lines = { string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_TRAITS), Research.CraftName(craft), entry.known, entry.total) }
     if Complete(entry) then
@@ -146,7 +151,8 @@ function Research.CraftTip(c, craft)
     end
     lines[#lines + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_RESEARCHING_OF_SLOTS), busy, entry.slots)
     for _, timer in ipairs(entry.timers) do
-        local left = timer.endsAt > now and string.format(GetString(SI_FURYSCHARACTERTRACKER_DURATION_LEFT), U.Duration(timer.endsAt - now)) or GetString(SI_FURYSCHARACTERTRACKER_DONE_LOG_IN_TO_UPDATE)
+        local left = timer.endsAt > now and string.format(GetString(SI_FURYSCHARACTERTRACKER_DURATION_LEFT), U.Duration(timer.endsAt - now))
+            or GetString(SI_FURYSCHARACTERTRACKER_DONE_LOG_IN_TO_UPDATE)
         lines[#lines + 1] = string.format("  %s: %s  %s", timer.item, timer.trait, left)
     end
     lines[#lines + 1] = GetString(SI_FURYSCHARACTERTRACKER_MISSING)
@@ -174,7 +180,9 @@ local function CraftRows(name, craft, e, now, needs, running)
         end
     end
     local idle = e.slots - working - done
-    if idle > 0 then needs[#needs + 1] = { kind = "idle", name = name, craftName = craftName, count = idle } end
+    if idle > 0 then
+        needs[#needs + 1] = { kind = "idle", name = name, craftName = craftName, count = idle }
+    end
 end
 
 function Research.Rows(data, now)
@@ -199,28 +207,37 @@ function Research:Print()
             any = true
             local busy, slots, nextIn = Research.Summary(c, now)
             local idle = {}
-            for _, item in ipairs((Research.Idle(c, now))) do idle[#idle + 1] = string.format("%s %d", U.CraftShort(item.def.short), item.count) end
+            for _,
+                    item in ipairs((Research.Idle(c, now))) do idle[#idle + 1] = string.format("%s %d", U.CraftShort(item.def.short),
+                        item.count) end
             local soon, free = nextIn and U.Duration(nextIn), #idle > 0 and table.concat(idle, ", ")
-            if soon and free then U.Print(GetString(SI_FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN_IDLE), entry.name, busy, slots, soon, free)
+            if soon
+                    and free then U.Print(GetString(SI_FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN_IDLE), entry.name, busy, slots, soon,
+                        free)
             elseif soon then U.Print(GetString(SI_FURYSCHARACTERTRACKER_SLOTS_BUSY_NEXT_DONE_IN), entry.name, busy, slots, soon)
             elseif free then U.Print(GetString(SI_FURYSCHARACTERTRACKER_SLOTS_BUSY_IDLE), entry.name, busy, slots, free)
             else U.Print(GetString(SI_FURYSCHARACTERTRACKER_SLOTS_BUSY_N), entry.name, busy, slots) end
         end
     end
-    if not any then U.Print(GetString(SI_FURYSCHARACTERTRACKER_EVERY_CHARACTER_HAS_EVERY_TRAIT_RESEARCHED)) end
+    if not any then
+        U.Print(GetString(SI_FURYSCHARACTERTRACKER_EVERY_CHARACTER_HAS_EVERY_TRAIT_RESEARCHED))
+    end
 end
 
 -- Columns
 
 local columns = {
-    { key = "research", title = GetString(SI_FURYSCHARACTERTRACKER_RESEARCH), width = 84, max = function(e) return e.c.researchTotal or CT.RESEARCH_TOTAL end,
-      value = function(e) return e.c.research or 0 end, tip = GetString(SI_FURYSCHARACTERTRACKER_TRAITS_RESEARCHED_SMITHING_CLOTHING_WOODWORKING),
+    { key = "research", title = GetString(SI_FURYSCHARACTERTRACKER_RESEARCH), width = 84,
+        max = function(e) return e.c.researchTotal or CT.RESEARCH_TOTAL end,
+      value = function(e) return e.c.research or 0 end,
+          tip = GetString(SI_FURYSCHARACTERTRACKER_TRAITS_RESEARCHED_SMITHING_CLOTHING_WOODWORKING),
       head = string.format(GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_TRAITS_RESEARCHED_OUT_OF_N), CT.RESEARCH_TOTAL) },
 }
 for _, def in ipairs(Research.CRAFTS) do
     columns[#columns + 1] = {
         key = "research." .. def.short, title = U.CraftShort(def.short), width = 96,
-        head = function() return string.format(GetString(SI_FURYSCHARACTERTRACKER_CRAFT_TRAITS_RESEARCHED_IN_THIS_CRAFT), Research.CraftName(def.craft)) end,
+        head = function() return string.format(GetString(SI_FURYSCHARACTERTRACKER_CRAFT_TRAITS_RESEARCHED_IN_THIS_CRAFT),
+            Research.CraftName(def.craft)) end,
         max = function(e) local entry = Research.Entry(e.c, def.craft); return entry and entry.total or 1 end,
         value = function(e)
             local entry = Research.Entry(e.c, def.craft)
@@ -285,8 +302,11 @@ columns[#columns + 1] = {
     dim = function(v) return v == math.huge end,
     tip = function(e)
         local _, _, nextIn, finished = Research.Summary(e.c)
-        local text = nextIn and string.format(GetString(SI_FURYSCHARACTERTRACKER_NEXT_RESEARCH_FINISHES_IN_TIME), U.Duration(nextIn)) or GetString(SI_FURYSCHARACTERTRACKER_NOTHING_RESEARCHING_2)
-        if finished > 0 then text = text .. string.format(GetString(SI_FURYSCHARACTERTRACKER_FINISHED_SINCE_THIS_CHARACTER_WAS_LAST), finished) end
+        local text = nextIn and string.format(GetString(SI_FURYSCHARACTERTRACKER_NEXT_RESEARCH_FINISHES_IN_TIME), U.Duration(nextIn))
+            or GetString(SI_FURYSCHARACTERTRACKER_NOTHING_RESEARCHING_2)
+        if finished > 0 then
+            text = text .. string.format(GetString(SI_FURYSCHARACTERTRACKER_FINISHED_SINCE_THIS_CHARACTER_WAS_LAST), finished)
+        end
         return text
     end }
 
@@ -337,23 +357,33 @@ CT.Track({
                EVENT_SMITHING_TRAIT_RESEARCH_CANCELED, EVENT_SMITHING_TRAIT_RESEARCH_TIMES_UPDATED },
     columns = columns,
     summary = function(e)
-        return { CT.Trackers.Progress(GetString(SI_FURYSCHARACTERTRACKER_TRAITS_RESEARCHED), e.c.research, e.c.researchTotal or CT.RESEARCH_TOTAL) }
+        return { CT.Trackers.Progress(GetString(SI_FURYSCHARACTERTRACKER_TRAITS_RESEARCHED), e.c.research, e.c.researchTotal
+            or CT.RESEARCH_TOTAL) }
     end,
     sections = function(e)
         local c = e.c
         local section = { title = GetString(SI_FURYSCHARACTERTRACKER_RESEARCH), lines = {} }
         local now = GetTimeStamp()
         if not c.researchCrafts then
-            section.lines[1] = AllKnown(c) and (GetString(SI_FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED)) or GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_DETAILS_NOT_READ_YET_LOG)
+            section.lines[1] = AllKnown(c) and (GetString(SI_FURYSCHARACTERTRACKER_EVERY_TRAIT_RESEARCHED))
+                or GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_DETAILS_NOT_READ_YET_LOG)
         end
         for _, def in ipairs(Research.CRAFTS) do
             local entry = Research.Entry(c, def.craft)
             if entry then
-                section.lines[#section.lines + 1] = { Complete(entry) and string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_TRAITS_COMPLETE), Research.CraftName(def.craft), entry.known, entry.total)
-                                                      or string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_TRAITS_RESEARCH_SLOTS), Research.CraftName(def.craft), entry.known, entry.total, entry.slots), bold = true }
+                section.lines[#section.lines + 1] = { Complete(entry)
+                    and string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_TRAITS_COMPLETE), Research.CraftName(def.craft), entry.known,
+                        entry.total)
+                                                      or string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_TRAITS_RESEARCH_SLOTS),
+                                                              Research.CraftName(def.craft), entry.known, entry.total, entry.slots),
+                                                          bold = true }
                 for _, timer in ipairs(entry.timers) do
-                    local left = timer.endsAt > now and string.format(GetString(SI_FURYSCHARACTERTRACKER_DURATION_LEFT), U.Duration(timer.endsAt - now)) or GetString(SI_FURYSCHARACTERTRACKER_DONE_2)
-                    section.lines[#section.lines + 1] = { string.format(GetString(SI_FURYSCHARACTERTRACKER_RESEARCHING), timer.item, timer.trait, left), gold = true }
+                    local left = timer.endsAt > now
+                        and string.format(GetString(SI_FURYSCHARACTERTRACKER_DURATION_LEFT), U.Duration(timer.endsAt - now))
+                        or GetString(SI_FURYSCHARACTERTRACKER_DONE_2)
+                    section.lines[#section.lines + 1] = { string.format(GetString(SI_FURYSCHARACTERTRACKER_RESEARCHING), timer.item,
+                            timer.trait, left),
+                        gold = true }
                 end
                 for _, item in ipairs(Research.Missing(entry)) do
                     section.lines[#section.lines + 1] = string.format("    %s: %s", item.item, table.concat(item.traits, ", "))

@@ -22,7 +22,8 @@ local IS_WRIT_CRAFT = {}
 for _, def in ipairs(Daily.CRAFTS) do IS_WRIT_CRAFT[def.craft] = true end
 
 Daily.NONE, Daily.STARTED, Daily.DELIVER, Daily.DONE = 0, 1, 2, 3
-Daily.LABEL = { [0] = "-", [1] = GetString(SI_FURYSCHARACTERTRACKER_STARTED), [2] = GetString(SI_FURYSCHARACTERTRACKER_DELIVER), [3] = GetString(SI_FURYSCHARACTERTRACKER_DONE) }
+Daily.LABEL = { [0] = "-", [1] = GetString(SI_FURYSCHARACTERTRACKER_STARTED), [2] = GetString(SI_FURYSCHARACTERTRACKER_DELIVER),
+    [3] = GetString(SI_FURYSCHARACTERTRACKER_DONE) }
 
 -- When today's reset happened on a megaserver.
 function Daily.LastReset(world, now)
@@ -48,7 +49,11 @@ function Daily.Count(c, world, now)
     local done, inHand, deliver = 0, 0, 0
     for _, def in ipairs(Daily.CRAFTS) do
         local state = Daily.State(c, def.craft, world, now)
-        if state == Daily.DONE then done = done + 1 elseif state ~= Daily.NONE then inHand = inHand + 1 end
+        if state == Daily.DONE then
+            done = done + 1
+        elseif state ~= Daily.NONE then
+            inHand = inHand + 1
+        end
         if state == Daily.DELIVER then deliver = deliver + 1 end
     end
     return done, inHand, deliver
@@ -129,7 +134,9 @@ local function ReadCertified(c)
     local have = Daily.Certified(c) or {}
     local list = {}
     for _, def in ipairs(Daily.CRAFTS) do
-        if have[def.craft] or certifiedByQuests[def.craft] or (c.writs or {})[def.craft] then list[#list + 1] = def.craft end
+        if have[def.craft] or certifiedByQuests[def.craft] or (c.writs or {})[def.craft] then
+            list[#list + 1] = def.craft
+        end
     end
     c.writCrafts = table.concat(list, ",")
 end
@@ -197,7 +204,8 @@ local columns = {}
 for _, def in ipairs(Daily.CRAFTS) do
     columns[#columns + 1] = {
         key = "writ." .. def.short, title = U.CraftShort(def.short), width = 74, max = Daily.DONE, bar = false,
-        head = function() return string.format(GetString(SI_FURYSCHARACTERTRACKER_CRAFT_WRIT_TODAY_NOT_TAKEN_STARTED_DELIVER), U.CraftName(def.craft)) end,
+        head = function() return string.format(GetString(SI_FURYSCHARACTERTRACKER_CRAFT_WRIT_TODAY_NOT_TAKEN_STARTED_DELIVER),
+            U.CraftName(def.craft)) end,
         value = function(e) return Daily.State(e.c, def.craft, CT.view.world) end,
         display = function(v) return Daily.LABEL[v] end,
         tip = function(e)
@@ -205,8 +213,12 @@ for _, def in ipairs(Daily.CRAFTS) do
             local entry, state = (e.c.writs or {})[def.craft], Daily.State(e.c, def.craft, world)
             local craft = U.CraftName(def.craft)
             local text = state == Daily.NONE and string.format(GetString(SI_FURYSCHARACTERTRACKER_CRAFT_WRIT_NOT_TAKEN_TODAY), craft)
-                or string.format(GetString(SI_FURYSCHARACTERTRACKER_WRIT_2), craft, ({ GetString(SI_FURYSCHARACTERTRACKER_STARTED_2), GetString(SI_FURYSCHARACTERTRACKER_READY_TO_DELIVER), GetString(SI_FURYSCHARACTERTRACKER_DONE_TODAY) })[state], U.DayTime(entry.at))
-            return text .. string.format(GetString(SI_FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME), U.Clock(Daily.LastReset(world) + 86400))
+                or string.format(GetString(SI_FURYSCHARACTERTRACKER_WRIT_2), craft,
+                    ({ GetString(SI_FURYSCHARACTERTRACKER_STARTED_2), GetString(SI_FURYSCHARACTERTRACKER_READY_TO_DELIVER),
+                        GetString(SI_FURYSCHARACTERTRACKER_DONE_TODAY) })[state],
+                    U.DayTime(entry.at))
+            return text
+                .. string.format(GetString(SI_FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME), U.Clock(Daily.LastReset(world) + 86400))
         end }
 end
 columns[#columns + 1] = {
@@ -226,7 +238,8 @@ CT.Track({
         local items = {}
         for _, def in ipairs(Daily.CRAFTS) do
             local state = Daily.State(e.c, def.craft, world, now)
-            items[#items + 1] = { string.format(GetString(SI_FURYSCHARACTERTRACKER_CRAFT_WRIT), U.CraftName(def.craft)), Daily.LABEL[state], done = state == Daily.DONE, dim = state == Daily.NONE }
+            items[#items + 1] = { string.format(GetString(SI_FURYSCHARACTERTRACKER_CRAFT_WRIT), U.CraftName(def.craft)), Daily.LABEL[state],
+                done = state == Daily.DONE, dim = state == Daily.NONE }
         end
         return { { title = GetString(SI_FURYSCHARACTERTRACKER_DAILY), id = "daily", items = items } }
     end,

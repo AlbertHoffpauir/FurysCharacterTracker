@@ -50,7 +50,9 @@ local function Reads(view, id)
 end
 
 function Trackers.Reading(id)
-    if not id or Trackers.ALWAYS[id] or not (CT.sv and CT.sv.tabsOff and next(CT.sv.tabsOff)) then return true end
+    if not id or Trackers.ALWAYS[id] or not (CT.sv and CT.sv.tabsOff and next(CT.sv.tabsOff)) then
+        return true
+    end
     for _, view in ipairs(CT.VIEWS) do
         if Trackers.TabOn(view) and Reads(view, id) then return true end
     end

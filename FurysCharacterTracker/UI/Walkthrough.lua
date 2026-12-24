@@ -22,7 +22,8 @@ end
 -- Suggested = true adds the (suggested) tag; the switch still starts off and is the user's click.
 local function Checkbox(field, suggested)
     local switch = Switch(field)
-    return { type = "checkbox", name = switch.label, tooltip = string.format(GetString(SI_FURYSCHARACTERTRACKER_TURNED_ON_ABOUT), switch.about), suggested = suggested,
+    return { type = "checkbox", name = switch.label,
+        tooltip = string.format(GetString(SI_FURYSCHARACTERTRACKER_TURNED_ON_ABOUT), switch.about), suggested = suggested,
         getFunc = function() return CT.Pages.SwitchOn(switch) end,
         setFunc = function(on) CT.SetSwitch(switch, on) end }
 end
@@ -65,7 +66,8 @@ local function StepOpen()
             GetString(SI_FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND),
             GetString(SI_FURYSCHARACTERTRACKER_SH_OPEN_2),
         }), {
-            BoardButton(GetString(SI_FURYSCHARACTERTRACKER_OPEN_THE_BOARD), GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO)),
+            BoardButton(GetString(SI_FURYSCHARACTERTRACKER_OPEN_THE_BOARD),
+                GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO)),
             { type = "description", text = GetString(SI_FURYSCHARACTERTRACKER_SH_OPEN_KEY) },
         }) }
 end
@@ -85,7 +87,8 @@ local function StepDaily()
     return { title = GetString(SI_FURYSCHARACTERTRACKER_SH_DAILY_TITLE),
         intro = GetString(SI_FURYSCHARACTERTRACKER_SH_DAILY_INTRO),
         controls = Add({
-            BoardButton(GetString(SI_FURYSCHARACTERTRACKER_SH_DAILY_BUTTON), GetString(SI_FURYSCHARACTERTRACKER_SH_DAILY_BUTTON_TIP), "daily"),
+            BoardButton(GetString(SI_FURYSCHARACTERTRACKER_SH_DAILY_BUTTON), GetString(SI_FURYSCHARACTERTRACKER_SH_DAILY_BUTTON_TIP),
+                "daily"),
         }, Lines({
             GetString(SI_FURYSCHARACTERTRACKER_SH_DAILY_1),
             GetString(SI_FURYSCHARACTERTRACKER_SH_DAILY_2),
@@ -116,7 +119,8 @@ local function StepFind()
             GetString(SI_FURYSCHARACTERTRACKER_SH_FIND_2),
             GetString(SI_FURYSCHARACTERTRACKER_SH_FIND_3),
         }), {
-            BoardButton(GetString(SI_FURYSCHARACTERTRACKER_OPEN_THE_BOARD), GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO)),
+            BoardButton(GetString(SI_FURYSCHARACTERTRACKER_OPEN_THE_BOARD),
+                GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO)),
         }) }
 end
 
@@ -127,7 +131,8 @@ local function StepYours()
             GetString(SI_FURYSCHARACTERTRACKER_SH_YOURS_1),
             GetString(CT.Theme.ESO and SI_FURYSCHARACTERTRACKER_SH_YOURS_2_ESO or SI_FURYSCHARACTERTRACKER_SH_YOURS_2),
         }), {
-            BoardButton(GetString(SI_FURYSCHARACTERTRACKER_SH_YOURS_BUTTON), GetString(SI_FURYSCHARACTERTRACKER_SH_YOURS_BUTTON_TIP), "sets"),
+            BoardButton(GetString(SI_FURYSCHARACTERTRACKER_SH_YOURS_BUTTON), GetString(SI_FURYSCHARACTERTRACKER_SH_YOURS_BUTTON_TIP),
+                "sets"),
             { type = "description", text = GetString(SI_FURYSCHARACTERTRACKER_SH_YOURS_MORE) },
         }) }
 end
@@ -152,10 +157,12 @@ local function StepExtras()
         intro = GetString(SI_FURYSCHARACTERTRACKER_SH_EXTRAS_INTRO),
         controls = {
             { type = "description", text = GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS) },
-            { type = "button", name = GetString(SI_FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS), tooltip = GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO),
+            { type = "button", name = GetString(SI_FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS),
+                tooltip = GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO),
               func = function() CT.Timers:Show() end },
             { type = "description", text = GetString(SI_FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON) },
-            { type = "button", name = GetString(SI_FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD), tooltip = GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT),
+            { type = "button", name = GetString(SI_FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD),
+                tooltip = GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT),
               func = function() CT.Brag:Show() end },
             { type = "description", text = GetString(SI_FURYSCHARACTERTRACKER_SH_EXTRAS_TABS) },
             { type = "description", text = GetString(SI_FURYSCHARACTERTRACKER_SH_EXTRAS_ACCOUNTS) },

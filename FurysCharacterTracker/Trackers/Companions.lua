@@ -137,7 +137,8 @@ CT.Track({
     read = Read,
     start = Start,
     columns = {
-        { key = "companions", title = GetString(SI_FURYSCHARACTERTRACKER_COMPANIONS), width = 100, max = function(e) return e.c.companionsTotal or CT.COMPANION_TOTAL end,
+        { key = "companions", title = GetString(SI_FURYSCHARACTERTRACKER_COMPANIONS), width = 100,
+            max = function(e) return e.c.companionsTotal or CT.COMPANION_TOTAL end,
           head = GetString(SI_FURYSCHARACTERTRACKER_COMPANIONS_THIS_CHARACTER_CAN_SUMMON_EACH),
           value = function(e) return #(e.c.companions or {}) end,
           display = function(v, e) return U.Of(v, e.c.companionsTotal or CT.COMPANION_TOTAL) end,
@@ -150,7 +151,8 @@ CT.Track({
           end },
     },
     summary = function(e)
-        return { CT.Trackers.Progress(GetString(SI_FURYSCHARACTERTRACKER_COMPANIONS), #(e.c.companions or {}), e.c.companionsTotal or CT.COMPANION_TOTAL) }
+        return { CT.Trackers.Progress(GetString(SI_FURYSCHARACTERTRACKER_COMPANIONS), #(e.c.companions or {}), e.c.companionsTotal
+            or CT.COMPANION_TOTAL) }
     end,
     sections = function(e)
         local list = e.c.companions or {}
@@ -159,15 +161,21 @@ CT.Track({
         for _, name in ipairs(list) do
             local info = Level(name)
             if info then
-                items[#items + 1] = { name, string.format(GetString(SI_FURYSCHARACTERTRACKER_LEVEL_N), U.Whole(info.level)), done = info.level >= CT.COMPANION_LEVEL_MAX }
-                lines[#lines + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_2), name, U.Comma(info.rapport), U.Comma(info.rapportMax))
+                items[#items + 1] = { name, string.format(GetString(SI_FURYSCHARACTERTRACKER_LEVEL_N), U.Whole(info.level)),
+                    done = info.level >= CT.COMPANION_LEVEL_MAX }
+                lines[#lines + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_2), name, U.Comma(info.rapport),
+                    U.Comma(info.rapportMax))
             else
                 items[#items + 1] = { name, GetString(SI_FURYSCHARACTERTRACKER_UNLOCKED_2), dim = true }
             end
         end
         local section = { title = GetString(SI_FURYSCHARACTERTRACKER_COMPANIONS), items = items, lines = {} }
-        if #lines > 0 then section.lines[1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_RAPPORT_LIST), table.concat(lines, "  ·  ")) end
-        if #lines < #list then section.lines[#section.lines + 1] = GetString(SI_FURYSCHARACTERTRACKER_A_COMPANION_S_LEVEL_SHOWS_HERE) end
+        if #lines > 0 then
+            section.lines[1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_RAPPORT_LIST), table.concat(lines, "  ·  "))
+        end
+        if #lines < #list then
+            section.lines[#section.lines + 1] = GetString(SI_FURYSCHARACTERTRACKER_A_COMPANION_S_LEVEL_SHOWS_HERE)
+        end
         return { section }
     end,
     export = {

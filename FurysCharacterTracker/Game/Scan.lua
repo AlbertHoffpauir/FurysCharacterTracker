@@ -158,11 +158,15 @@ end
 -- this character has, ready to paste into Data/Lines.lua. Run it on an English client.
 function Scan:PrintIds()
     local lineIds, questIds = {}, {}
-    for _, skillType in ipairs({ SKILL_TYPE_WEAPON, SKILL_TYPE_ARMOR, SKILL_TYPE_WORLD, SKILL_TYPE_GUILD, SKILL_TYPE_AVA, SKILL_TYPE_TRADESKILL }) do
+    for _,
+            skillType in ipairs({ SKILL_TYPE_WEAPON, SKILL_TYPE_ARMOR, SKILL_TYPE_WORLD, SKILL_TYPE_GUILD, SKILL_TYPE_AVA,
+                SKILL_TYPE_TRADESKILL }) do
         for lineIndex = 1, GetNumSkillLines(skillType) do
             local lineId = GetSkillLineId(skillType, lineIndex)
             local name = U.Plain(GetSkillLineNameById(lineId))
-            if CT.LINE_BY_NAME[name] then lineIds[#lineIds + 1] = string.format("[%d] = \"%s\"", lineId, name) end
+            if CT.LINE_BY_NAME[name] then
+                lineIds[#lineIds + 1] = string.format("[%d] = \"%s\"", lineId, name)
+            end
         end
     end
     local questId = GetNextCompletedQuestId()

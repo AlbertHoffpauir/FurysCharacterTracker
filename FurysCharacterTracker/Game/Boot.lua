@@ -9,7 +9,8 @@ local X = CT.TEXT
 -- Every window of the addon, with its size. On a screen with less room than a window needs, for
 -- example a 4:3 monitor, it shrinks to fit so the close button stays on the screen.
 local function Windows()
-    return { { FurysCharacterTracker_Window, 1420, 784 }, { FurysCharacterTracker_Timers, 1000, 620 }, { FurysCharacterTracker_Details, 1000, 720 },
+    return { { FurysCharacterTracker_Window, 1420, 784 }, { FurysCharacterTracker_Timers, 1000, 620 },
+        { FurysCharacterTracker_Details, 1000, 720 },
              { FurysCharacterTracker_Brag, 960, 758 }, { FurysCharacterTracker_Text, 820, 520 } }
 end
 CT.Windows = Windows

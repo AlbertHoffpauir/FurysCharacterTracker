@@ -25,10 +25,12 @@ local PICK_IDS = {
     ["DPS/Healer"] = SI_FURYSCHARACTERTRACKER_PICK_DPS_HEALER, ["Tank/Healer/DPS"] = SI_FURYSCHARACTERTRACKER_PICK_TANK_HEALER_DPS,
     ["Trial set"] = SI_FURYSCHARACTERTRACKER_PICK_TRIAL_SET, ["Crafted set"] = SI_FURYSCHARACTERTRACKER_PICK_CRAFTED_SET,
     ["Overland set"] = SI_FURYSCHARACTERTRACKER_PICK_OVERLAND_SET, ["Mixed"] = SI_FURYSCHARACTERTRACKER_PICK_MIXED,
-    ["None"] = SI_FURYSCHARACTERTRACKER_PICK_NONE, ["Altmer"] = SI_FURYSCHARACTERTRACKER_PICK_ALTMER, ["Argonian"] = SI_FURYSCHARACTERTRACKER_PICK_ARGONIAN,
+    ["None"] = SI_FURYSCHARACTERTRACKER_PICK_NONE, ["Altmer"] = SI_FURYSCHARACTERTRACKER_PICK_ALTMER,
+        ["Argonian"] = SI_FURYSCHARACTERTRACKER_PICK_ARGONIAN,
     ["Bosmer"] = SI_FURYSCHARACTERTRACKER_PICK_BOSMER, ["Breton"] = SI_FURYSCHARACTERTRACKER_PICK_BRETON,
     ["Dark Elf"] = SI_FURYSCHARACTERTRACKER_PICK_DARK_ELF, ["Imperial"] = SI_FURYSCHARACTERTRACKER_PICK_IMPERIAL,
-    ["Khajiit"] = SI_FURYSCHARACTERTRACKER_PICK_KHAJIIT, ["Nord"] = SI_FURYSCHARACTERTRACKER_PICK_NORD, ["Orc"] = SI_FURYSCHARACTERTRACKER_PICK_ORC,
+    ["Khajiit"] = SI_FURYSCHARACTERTRACKER_PICK_KHAJIIT, ["Nord"] = SI_FURYSCHARACTERTRACKER_PICK_NORD,
+        ["Orc"] = SI_FURYSCHARACTERTRACKER_PICK_ORC,
     ["Redguard"] = SI_FURYSCHARACTERTRACKER_PICK_REDGUARD,
 }
 function Roster.PickText(value)
@@ -284,7 +286,8 @@ function Roster:GameCharacters()
     local list = {}
     -- From the one list every Fury addon reads (LibFury.Chars), no longer a loop of its own
     for _, entry in ipairs(LibFury.Chars.List()) do
-        local name, gender, level, classId, raceId, alliance, id = entry.name, entry.gender, entry.level, entry.classId, entry.raceId, entry.alliance, entry.id
+        local name, gender, level, classId, raceId, alliance, id = entry.name, entry.gender, entry.level, entry.classId, entry.raceId,
+            entry.alliance, entry.id
         list[#list + 1] = { id = id, name = U.Plain(name), classId = classId, class = U.Plain(GetClassName(gender, classId)),
                             raceId = raceId, race = U.Plain(GetRaceName(gender, raceId)), level = level,
                             allianceId = alliance, alliance = U.Plain(GetAllianceName(alliance)) }
@@ -333,7 +336,9 @@ function Roster:Unread()
     for _, info in ipairs(self:AccountRoster()) do
         local known = (info.id and data.characters[info.id]) or names[info.name]
         info.key = info.id or info.name
-        if not known and not data.hidden[info.key] and not data.hidden[info.name] then list[#list + 1] = info end
+        if not known and not data.hidden[info.key] and not data.hidden[info.name] then
+            list[#list + 1] = info
+        end
     end
     table.sort(list, function(a, b) return a.name < b.name end)
     return list

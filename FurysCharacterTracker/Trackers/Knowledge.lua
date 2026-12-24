@@ -5,7 +5,8 @@ local CT = FurysCharacterTracker
 local U = CT.Util
 
 local function Known(what, value, total)
-    return total and string.format(GetString(SI_FURYSCHARACTERTRACKER_KNOWN_VALUE_OF_TOTAL), what, U.Comma(value), U.Comma(total)) or string.format("%s: %s", what, U.Comma(value))
+    return total and string.format(GetString(SI_FURYSCHARACTERTRACKER_KNOWN_VALUE_OF_TOTAL), what, U.Comma(value), U.Comma(total))
+        or string.format("%s: %s", what, U.Comma(value))
 end
 
 -- Game only
@@ -66,7 +67,8 @@ local function ReadScribing(c)
         local craftedAbilityId = GetCraftedAbilityIdAtIndex(index)
         grimoiresTotal = grimoiresTotal + 1
         if IsCraftedAbilityUnlocked(craftedAbilityId) then grimoires = grimoires + 1 end
-        for slot = SCRIBING_SLOT_ITERATION_BEGIN, SCRIBING_SLOT_ITERATION_END do   -- primary (focus), secondary (signature), tertiary (affix)
+        for slot = SCRIBING_SLOT_ITERATION_BEGIN,
+                SCRIBING_SLOT_ITERATION_END do   -- primary (focus), secondary (signature), tertiary (affix)
             local total, unlocked = NewScripts(craftedAbilityId, slot, seen)
             scriptsTotal, scripts = scriptsTotal + total, scripts + unlocked
         end
@@ -84,19 +86,24 @@ CT.Track({
         { key = "recipes", title = GetString(SI_FURYSCHARACTERTRACKER_RECIPES), width = 84, max = function(e) return e.c.recipesTotal end,
           head = GetString(SI_FURYSCHARACTERTRACKER_RECIPES_PROVISIONING_RECIPES_FOOD_AND_DRINK),
           value = function(e) return e.c.recipes or 0 end,
-          tip = function(e) return Known(GetString(SI_FURYSCHARACTERTRACKER_PROVISIONING_RECIPES_KNOWN), e.c.recipes or 0, e.c.recipesTotal) end },
-        { key = "plans", title = GetString(SI_FURYSCHARACTERTRACKER_FURNISHING), width = 92, max = function(e) return e.c.furnishingsTotal end,
+          tip = function(e) return Known(GetString(SI_FURYSCHARACTERTRACKER_PROVISIONING_RECIPES_KNOWN), e.c.recipes or 0,
+              e.c.recipesTotal) end },
+        { key = "plans", title = GetString(SI_FURYSCHARACTERTRACKER_FURNISHING), width = 92,
+            max = function(e) return e.c.furnishingsTotal end,
           head = GetString(SI_FURYSCHARACTERTRACKER_FURNISHING_FURNISHING_PLANS_THIS_CHARACTER_KNOWS),
           value = function(e) return e.c.furnishings or 0 end,
-          tip = function(e) return Known(GetString(SI_FURYSCHARACTERTRACKER_FURNISHING_PLANS_KNOWN), e.c.furnishings or 0, e.c.furnishingsTotal) end },
+          tip = function(e) return Known(GetString(SI_FURYSCHARACTERTRACKER_FURNISHING_PLANS_KNOWN), e.c.furnishings or 0,
+              e.c.furnishingsTotal) end },
     },
     summary = function(e)
         local P = CT.Trackers.Progress
-        return { P(GetString(SI_FURYSCHARACTERTRACKER_RECIPES), e.c.recipes, e.c.recipesTotal), P(GetString(SI_FURYSCHARACTERTRACKER_FURNISHING_PLANS), e.c.furnishings, e.c.furnishingsTotal) }
+        return { P(GetString(SI_FURYSCHARACTERTRACKER_RECIPES), e.c.recipes, e.c.recipesTotal),
+            P(GetString(SI_FURYSCHARACTERTRACKER_FURNISHING_PLANS), e.c.furnishings, e.c.furnishingsTotal) }
     end,
     export = {
         { "Recipes", function(e) return e.c.recipes end }, { "Recipes total", function(e) return e.c.recipesTotal end },
-        { "Furnishing plans", function(e) return e.c.furnishings end }, { "Furnishing plans total", function(e) return e.c.furnishingsTotal end },
+        { "Furnishing plans", function(e) return e.c.furnishings end },
+            { "Furnishing plans total", function(e) return e.c.furnishingsTotal end },
     },
 })
 
@@ -122,21 +129,26 @@ CT.Track({
     read = ReadScribing,
     events = { EVENT_CRAFTED_ABILITY_LOCK_STATE_CHANGED, EVENT_CRAFTED_ABILITY_SCRIPT_LOCK_STATE_CHANGED },
     columns = {
-        { key = "scribing", title = GetString(SI_FURYSCHARACTERTRACKER_SCRIBING), width = 80, max = function(e) return e.c.scriptsTotal or CT.SCRIPTS_TOTAL end,
+        { key = "scribing", title = GetString(SI_FURYSCHARACTERTRACKER_SCRIBING), width = 80,
+            max = function(e) return e.c.scriptsTotal or CT.SCRIPTS_TOTAL end,
           head = GetString(SI_FURYSCHARACTERTRACKER_SCRIBING_GRIMOIRES_AND_SCRIPTS_THIS_CHARACTER),
           value = function(e) return e.c.scripts or 0 end,
           tip = function(e)
               local c = e.c
-              local text = string.format(GetString(SI_FURYSCHARACTERTRACKER_SCRIBING_LEARNED_OF_GRIMOIRES_SCRIPTS), c.scripts or 0, c.scriptsTotal or CT.SCRIPTS_TOTAL)
+              local text = string.format(GetString(SI_FURYSCHARACTERTRACKER_SCRIBING_LEARNED_OF_GRIMOIRES_SCRIPTS), c.scripts or 0,
+                  c.scriptsTotal or CT.SCRIPTS_TOTAL)
               if c.grimoires then
-                  text = text .. string.format(GetString(SI_FURYSCHARACTERTRACKER_GRIMOIRES_SCRIPTS), c.grimoires, c.grimoiresTotal, c.scriptsOnly, c.scriptsOnlyTotal)
+                  text = text
+                      .. string.format(GetString(SI_FURYSCHARACTERTRACKER_GRIMOIRES_SCRIPTS), c.grimoires, c.grimoiresTotal, c.scriptsOnly,
+                          c.scriptsOnlyTotal)
               end
               return text
           end },
     },
     summary = function(e)
         local P, c = CT.Trackers.Progress, e.c
-        return { P(GetString(SI_FURYSCHARACTERTRACKER_SCRIBING), c.scripts, c.scriptsTotal or CT.SCRIPTS_TOTAL), P(GetString(SI_FURYSCHARACTERTRACKER_GRIMOIRES), c.grimoires, c.grimoiresTotal),
+        return { P(GetString(SI_FURYSCHARACTERTRACKER_SCRIBING), c.scripts, c.scriptsTotal or CT.SCRIPTS_TOTAL),
+            P(GetString(SI_FURYSCHARACTERTRACKER_GRIMOIRES), c.grimoires, c.grimoiresTotal),
                  P(GetString(SI_FURYSCHARACTERTRACKER_SCRIPTS), c.scriptsOnly, c.scriptsOnlyTotal) }
     end,
     export = { { "Scribing (grimoires + scripts)", function(e) return e.c.scripts end } },

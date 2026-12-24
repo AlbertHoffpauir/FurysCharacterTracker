@@ -6,7 +6,7 @@ local CT = FurysCharacterTracker
 
 CT.name = "FurysCharacterTracker"
 CT.displayName = "Fury's Character Toolset"
-CT.version = "2026.12.23.02"
+CT.version = "2026.12.23.03"
 -- The Windows tools (offline viewer, Excel export) can't ship in the ESOUI zip; this page has the download.
 CT.toolsUrl = "https://github.com/AlbertHoffpauir/FurysCharacterTracker#downloads"
 
@@ -63,7 +63,9 @@ function CT.UpgradeAll()
     for _, accounts in pairs(FuryCT_SV or {}) do
         for _, profile in pairs(type(accounts) == "table" and accounts or {}) do
             local data = type(profile) == "table" and profile["$AccountWide"]
-            if type(data) == "table" and (data.dataVersion or 0) < #CT.UPGRADES then CT.UpgradeProfile(data) end
+            if type(data) == "table" and (data.dataVersion or 0) < #CT.UPGRADES then
+                CT.UpgradeProfile(data)
+            end
         end
     end
 end

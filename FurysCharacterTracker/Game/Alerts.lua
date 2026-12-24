@@ -38,13 +38,15 @@ local function Due(since, now)
         for _, craft in ipairs(sv.alertResearch ~= false and c.researchCrafts or {}) do
             for _, timer in ipairs(craft.timers or {}) do
                 if timer.endsAt > since and timer.endsAt <= now then
-                    due[#due + 1] = { at = timer.endsAt, view = "traits", who = entry.name .. suffix, text = string.format(GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_DONE), entry.name, suffix,
+                    due[#due + 1] = { at = timer.endsAt, view = "traits", who = entry.name .. suffix,
+                        text = string.format(GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_DONE), entry.name, suffix,
                                       timer.item, timer.trait, U.CraftName(craft.craft)) }
                 end
             end
         end
         if sv.alertRiding ~= false and c.ridingReadyAt and c.ridingReadyAt > since and c.ridingReadyAt <= now then
-            due[#due + 1] = { at = c.ridingReadyAt, view = "collections", who = entry.name .. suffix, text = string.format(GetString(SI_FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2), entry.name, suffix) }
+            due[#due + 1] = { at = c.ridingReadyAt, view = "collections", who = entry.name .. suffix,
+                text = string.format(GetString(SI_FURYSCHARACTERTRACKER_RIDING_LESSON_READY_2), entry.name, suffix) }
         end
     end)
     table.sort(due, function(a, b) return a.at < b.at end)
@@ -98,7 +100,8 @@ end
 function Alerts:Set(on)
     CT.sv.alertResearch, CT.sv.alertRiding = on, on
     self:Restart()
-    U.Print(GetString(on and SI_FURYSCHARACTERTRACKER_ALERTS_ON_A_CHAT_LINE_WHEN_RESEARCH or SI_FURYSCHARACTERTRACKER_ALERTS_OFF_A_CHAT_LINE_WHEN_RESEARCH))
+    U.Print(GetString(on and SI_FURYSCHARACTERTRACKER_ALERTS_ON_A_CHAT_LINE_WHEN_RESEARCH
+        or SI_FURYSCHARACTERTRACKER_ALERTS_OFF_A_CHAT_LINE_WHEN_RESEARCH))
 end
 
 -- At login: name the characters, on every account and megaserver, whose research has finished
@@ -108,7 +111,9 @@ function Alerts:LoginNotice()
     EachCharacter(function(entry, suffix)
         local _, _, _, finished = CT.Research.Summary(entry.c, now)
         if finished > 0 then done[#done + 1] = entry.name .. suffix end
-        if entry.c.ridingReadyAt and entry.c.ridingReadyAt <= now then riding[#riding + 1] = entry.name .. suffix end
+        if entry.c.ridingReadyAt and entry.c.ridingReadyAt <= now then
+            riding[#riding + 1] = entry.name .. suffix
+        end
     end)
     if #done > 0 then
         U.Tell("alerts", "imp", GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_FINISHED_ON_FCT_RESEARCH_FOR), table.concat(done, ", "))

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.23.03
+- Code tidy only: long lines wrapped and crammed lines opened up. Line breaks only; the compiled code is the same. Nothing changes in game.
+
 ## 2026.12.23.02
 - Nothing changes in game. Nineteen functions that nested four to six levels deep were untangled, and the check of what each tab reads now looks it up directly.
 
