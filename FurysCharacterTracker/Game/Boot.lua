@@ -180,6 +180,14 @@ local function OnAddOnLoaded(_, addonName)
     T.Window(FurysCharacterTracker_Text, { bg = "BG" })
     T.SkinAll(FurysCharacterTracker_Text)   -- its text box in the Fury Night look
     T.Window(FurysCharacterTracker_Details, { bg = "BG", bar = 66 })
+    -- Timers and Details get taller only (their lines have fixed widths); the text window any size.
+    local function TimersSized()
+        if FurysCharacterTracker_Timers:IsHidden() then return end
+        ZO_ScrollList_Commit(FurysCharacterTracker_TimersList)
+    end
+    T.KeepSize(FurysCharacterTracker_Timers, { sides = "height", onSize = TimersSized })
+    T.KeepSize(FurysCharacterTracker_Details, { sides = "height" })
+    T.KeepSize(FurysCharacterTracker_Text)
     T.Window(FurysCharacterTracker_Brag, { bg = "BG", bar = 92, center = true, font = T.Font("$(ANTIQUE_FONT)|36|soft-shadow-thick") })
     -- The brag card is made for screenshots, so its middle is solid. The edges still fade like every
     -- Fury window.
