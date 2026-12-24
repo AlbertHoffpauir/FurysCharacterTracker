@@ -120,7 +120,8 @@ CT.Track({
                      GetString(SI_FURYSCHARACTERTRACKER_THE_GAME_S_OWN_COUNT_IT)
           end },
     },
-    summary = function(e) return { CT.Trackers.Progress(GetString(SI_FURYSCHARACTERTRACKER_MOTIF_STYLES), e.c.motifs, e.c.motifsTotal) } end,
+    summary = function(e) return { CT.Trackers.Progress(GetString(SI_FURYSCHARACTERTRACKER_MOTIF_STYLES), e.c.motifs,
+        e.c.motifsTotal) } end,
     export = { { "Motif styles", function(e) return e.c.motifs end }, { "Motif styles total", function(e) return e.c.motifsTotal end } },
 })
 

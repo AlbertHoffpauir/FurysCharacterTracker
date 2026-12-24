@@ -38,7 +38,8 @@ function Research.Names(craft)
             local itemName, _, numTraits = GetSmithingResearchLineInfo(craft, lineIndex)
             local traits = {}
             for traitIndex = 1, numTraits do
-                traits[traitIndex] = U.Plain(GetString("SI_ITEMTRAITTYPE", (GetSmithingResearchLineTraitInfo(craft, lineIndex, traitIndex))))
+                traits[traitIndex] = U.Plain(GetString("SI_ITEMTRAITTYPE",
+                    (GetSmithingResearchLineTraitInfo(craft, lineIndex, traitIndex))))
             end
             lines[lineIndex] = { item = U.Plain(itemName), traits = traits }
         end

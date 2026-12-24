@@ -218,7 +218,8 @@ for _, def in ipairs(Daily.CRAFTS) do
                         GetString(SI_FURYSCHARACTERTRACKER_DONE_TODAY) })[state],
                     U.DayTime(entry.at))
             return text
-                .. string.format(GetString(SI_FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME), U.Clock(Daily.LastReset(world) + 86400))
+                .. string.format(GetString(SI_FURYSCHARACTERTRACKER_WRITS_RESET_DAILY_AT_YOUR_TIME),
+                    U.Clock(Daily.LastReset(world) + 86400))
         end }
 end
 columns[#columns + 1] = {

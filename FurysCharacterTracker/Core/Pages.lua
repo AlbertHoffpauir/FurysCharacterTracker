@@ -141,7 +141,8 @@ function Pages.TimerRow(row, now)
         return { name = row.name, craft = row.craftName, item = row.item, trait = row.trait,
                  left = U.Duration(row.endsAt - now), ends = Pages.When(row.endsAt), waiting = false }
     elseif row.kind == "done" then
-        return { name = row.name, craft = row.craftName, item = row.item, trait = row.trait, left = GetString(SI_FURYSCHARACTERTRACKER_DONE),
+        return { name = row.name, craft = row.craftName, item = row.item, trait = row.trait,
+            left = GetString(SI_FURYSCHARACTERTRACKER_DONE),
             ends = GetString(SI_FURYSCHARACTERTRACKER_SLOT_FREE_START_MORE), waiting = true }
     end
     return { name = row.name, craft = row.craftName,
@@ -314,7 +315,8 @@ function Pages.Brag()
                                       GetString(SI_FURYSCHARACTERTRACKER_CHARACTERS))
     return {
         title = CT.view and CT.Theme.Account(CT.view.account) or "",
-        subtitle = string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_CLASSES), count, #s.classOrder, CLASS_COUNT, CT.view and CT.view.world
+        subtitle = string.format(GetString(SI_FURYSCHARACTERTRACKER_OF_CLASSES), count, #s.classOrder, CLASS_COUNT, CT.view
+            and CT.view.world
             or ""),
         tiles = tiles, classes = classes, classCount = CLASS_COUNT,
         coverageTitle = everything and (GetString(SI_FURYSCHARACTERTRACKER_EVERY_CLASS_EVERY_ROLE))
@@ -375,7 +377,8 @@ function Pages.DiscordCharacter(e)
     if e.m.role then
         first[#first + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_ROLE_PICK), CT.Roster.PickText(e.m.role))
     end
-    first[#first + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_SKILL_POINTS), U.Comma(c.skillPoints), U.Comma(CT.SKILL_POINTS_MAX))
+    first[#first + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_SKILL_POINTS), U.Comma(c.skillPoints),
+        U.Comma(CT.SKILL_POINTS_MAX))
     first[#first + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_N_ACHIEVEMENT_POINTS), U.Comma(c.achievementPoints))
     first[#first + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_N_HOURS), U.Comma(c.playedHours))
     lines[#lines + 1] = table.concat(first, "  ·  ")

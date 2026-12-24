@@ -36,13 +36,13 @@ end
 function Details:Put(index, text, font, rgb, x, y, width, align, wrap)
     local label = self.labels[index]
     if not label then
-        label = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_DetailsText" .. index, self.content, CT_LABEL)
+        label = LibFury.Make("FurysCharacterTracker_DetailsText" .. index, self.content, "Label")
         self.labels[index] = label
     end
     label:SetHidden(false)
     label:ClearAnchors()
     label:SetMouseEnabled(false)
-    label:SetHandler("OnMouseUp", nil)
+    label.furyOn.OnMouseUp = nil
     label:SetFont(CT.Theme.Font(font))
     label:SetColor(rgb[1], rgb[2], rgb[3], 1)
     label:SetWrapMode(wrap and TEXT_WRAP_MODE_TRUNCATE or TEXT_WRAP_MODE_ELLIPSIS)
@@ -96,7 +96,9 @@ function Details:Fill(title, subtitle, sections, keepScroll)
                                    click and T.RGB.BLUE or (line.gold and VIOLET or (line.bold and TEXT or MUTED)), 0, y, WIDTH, nil, true)
             if click then
                 label:SetMouseEnabled(true)
-                label:SetHandler("OnMouseUp", function(_, _, upInside) if upInside then click() end end)
+                label.furyOn.OnMouseUp = function(_, _, upInside)
+                    if upInside then click() end
+                end
             end
             -- A long line wraps: give the label the height its text needs.
             local height = math.max(LINE_H, label:GetTextHeight())

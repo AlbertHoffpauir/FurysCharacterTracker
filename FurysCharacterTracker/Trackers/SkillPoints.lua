@@ -83,8 +83,10 @@ CT.Track({
               if left <= 0 then return GetString(SI_FURYSCHARACTERTRACKER_EVERY_SKYSHARD_COLLECTED) end
               local worth = math.floor((c.shards % 3 + left) / 3)
               local text = worth == 1
-                  and string.format(GetString(SI_FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_1_SKILL_POINT), c.shards, c.shardsTotal, left)
-                  or string.format(GetString(SI_FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_N_SKILL_POINTS), c.shards, c.shardsTotal, left,
+                  and string.format(GetString(SI_FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_1_SKILL_POINT), c.shards, c.shardsTotal,
+                      left)
+                  or string.format(GetString(SI_FURYSCHARACTERTRACKER_SKYSHARDS_OF_LEFT_WORTH_N_SKILL_POINTS), c.shards, c.shardsTotal,
+                      left,
                       worth)
               local zones = ZoneList(c.shardsMissing, GetString(SI_FURYSCHARACTERTRACKER_ZONES_WITH_SKYSHARDS_LEFT))
               return zones and (text .. "\n" .. zones) or text

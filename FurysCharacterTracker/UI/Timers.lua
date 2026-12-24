@@ -46,11 +46,7 @@ function Timers:Build()
         local label = header:GetNamedChild(title[1])
         label:SetFont(T.FONT_HEADER)
         Paint(label, title[2], T.RGB.BLUE)
-        label:SetMouseEnabled(true)
-        label:SetHandler("OnMouseUp", function(_, _, upInside)
-            if upInside then self:ClickSort(title[1]) end
-        end)
-        T.Tip(label, GetString(SI_FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2))
+        label.furyKey = title[1]
         self.heads[title[1]] = { label = label, text = title[2] }
     end
     self.search = T.SearchBox("FurysCharacterTracker_TimersSearch", FurysCharacterTracker_Timers, 220, GetString(SI_LIBFURY_W_SEARCH),
@@ -70,6 +66,14 @@ function Timers.SavePosition()
 end
 
 local SORT_FIELD = { Name = "name", Craft = "craft", Item = "item", Trait = "trait" }
+
+function Timers.HeadEnter(label)
+    T.ShowTip(label, GetString(SI_FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2))
+end
+
+function Timers.HeadExit()
+    T.HideTip()
+end
 
 function Timers:ClickSort(key)
     local sort = CT.sv.timersSort

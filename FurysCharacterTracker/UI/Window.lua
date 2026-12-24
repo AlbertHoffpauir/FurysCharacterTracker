@@ -97,11 +97,10 @@ function Win:BuildTabs()
         -- The shared Fury tab (LibFury T.Tab), the same as every other Fury window: a button, with the
         -- violet line under the tab you are on. It was a label drawn here. tab.label is that button;
         -- its text control is tab.text.
-        local button = T.Tab("FurysCharacterTracker_WindowTab" .. i, parent)
+        local button = T.Tab("FurysCharacterTracker_WindowTab" .. i, parent, { OnClicked = function() self:Show(view.id) end })
         button:SetText(view.title)
         local tab = { view = view, label = button, text = button:GetLabelControl() }
         SetTip(button, function() return view.tip end)
-        button:SetHandler("OnClicked", function() self:Show(view.id) end)
         self.tabs[i] = tab
     end
     self:LayoutTabs()
@@ -166,10 +165,13 @@ function Win:Initialize()
     end)
 
     -- Column headers, made once and reused by every tab.
+    local function HeaderUp(control, _, upInside)
+        if upInside and control.furySortClick then control.furySortClick() end
+    end
     self.headers = {}
     for i = 1, MAX_CELLS do
-        local label = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_WindowHeaderCol" .. i, FurysCharacterTracker_WindowHeader,
-            CT_LABEL)
+        local label = LibFury.Make("FurysCharacterTracker_WindowHeaderCol" .. i, FurysCharacterTracker_WindowHeader, "Label",
+            { OnMouseUp = HeaderUp })
         label:SetFont(T.FONT_HEADER)
         label:SetColor(HEAD[1], HEAD[2], HEAD[3], 1)
         label:SetVerticalAlignment(TEXT_ALIGN_CENTER)
@@ -788,11 +790,10 @@ function Win:Refresh()
             label:SetDimensions(column.width - 8, 26)
             label:SetHorizontalAlignment(ALIGN[column.align] or TEXT_ALIGN_CENTER)
             label:SetText(Board.Title(column) .. arrow)
-            label:SetHandler("OnMouseUp", function(_, _, upInside)
-                if not upInside then return end
+            label.furySortClick = function()
                 Board.ClickSort(view, column)
                 self:Refresh()
-            end)
+            end
             SetTip(label, function() return Board.HeadTip(column) end)
             label:SetHidden(false)
             x = x + column.width + GAP
