@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.23.04
+- README: the ZeniMax disclaimer the Add-On Terms ask for. Nothing changes in game.
+
 ## 2026.12.23.03
 - Code tidy only: long lines wrapped and crammed lines opened up. Line breaks only; the compiled code is the same. Nothing changes in game.
 
