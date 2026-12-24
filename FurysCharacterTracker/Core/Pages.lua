@@ -18,21 +18,26 @@ end
 
 -- Every file in Trackers/ adds its own: `summary` items go into the Progress block, `sections`
 -- become blocks of their own. Two trackers that give a section the same `id` share one block.
+-- A tracker's section joins the one with the same id when there is one, else it is added.
+local function AddSection(sections, byId, tracker, section)
+    local shared = section.id and byId[section.id]
+    if shared then
+        for _, item in ipairs(section.items or {}) do shared.items[#shared.items + 1] = item end
+        return
+    end
+    section.order = section.order or (tracker.id == "picks" and 1) or (tracker.id == "research" and 1000) or (10 + #sections)
+    section.items = section.items or {}
+    sections[#sections + 1] = section
+    if section.id then byId[section.id] = section end
+end
+
 function Pages.Details(e)
     local progress = { title = GetString(SI_FURYSCHARACTERTRACKER_PROGRESS), items = {}, order = 2 }
     local sections, byId = { progress }, {}
     for _, tracker in ipairs(CT.Trackers.list) do
         for _, item in ipairs(tracker.summary and tracker.summary(e) or {}) do progress.items[#progress.items + 1] = item end
         for _, section in ipairs(tracker.sections and tracker.sections(e) or {}) do
-            local shared = section.id and byId[section.id]
-            if shared then
-                for _, item in ipairs(section.items or {}) do shared.items[#shared.items + 1] = item end
-            else
-                section.order = section.order or (tracker.id == "picks" and 1) or (tracker.id == "research" and 1000) or (10 + #sections)
-                section.items = section.items or {}
-                sections[#sections + 1] = section
-                if section.id then byId[section.id] = section end
-            end
+            AddSection(sections, byId, tracker, section)
         end
     end
     for index, section in ipairs(sections) do section.index = index end
@@ -52,6 +57,14 @@ function Pages.SwitchOn(switch)
     return value == true
 end
 
+local function AddLines(section, lines)
+    for _, line in ipairs(lines) do
+        -- A line can read differently in the offline viewer, or be left out there.
+        if type(line) == "table" and not CT.live and line.viewer ~= nil then line = line.viewer end
+        if line then section.lines[#section.lines + 1] = line end
+    end
+end
+
 function Pages.Start()
     local sections = {}
     for _, def in ipairs(CT.TEXT.START) do
@@ -66,11 +79,7 @@ function Pages.Start()
             section.title = GetString(SI_FURYSCHARACTERTRACKER_N4_ALERTS)
             section.lines[1] = CT.TEXT.START_VIEWER
         else
-            for _, line in ipairs(def.lines) do
-                -- A line can read differently in the offline viewer, or be left out there.
-                if type(line) == "table" and not CT.live and line.viewer ~= nil then line = line.viewer end
-                if line then section.lines[#section.lines + 1] = line end
-            end
+            AddLines(section, def.lines)
         end
         sections[#sections + 1] = section
     end
@@ -247,7 +256,7 @@ function Pages.Brag()
             local roles = {}
             for i, key in ipairs(ROLE_KEYS) do
                 roles[i] = { key = key, on = s.classes[class][key] == true }
-                if not roles[i].on then everything = false end
+                everything = everything and roles[i].on
             end
             classes[index] = { name = class, roles = roles }
         end

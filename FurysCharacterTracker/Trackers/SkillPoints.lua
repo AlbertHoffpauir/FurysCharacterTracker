@@ -40,8 +40,9 @@ CT.Track({
             while zoneId do
                 local zoneName = U.Clean(U.Plain(GetZoneNameById(zoneId)))
                 local inZone, got = GetNumSkyshardsInZone(zoneId), 0
-                for index = 1, inZone do
-                    if GetSkyshardDiscoveryStatus(GetZoneSkyshardId(zoneId, index)) == SKYSHARD_DISCOVERY_STATUS_ACQUIRED then got = got + 1 end
+                for index = 1, inZone do   -- lean-ok: counts the shards you have, searches for nothing
+                    local status = GetSkyshardDiscoveryStatus(GetZoneSkyshardId(zoneId, index))
+                    got = got + (status == SKYSHARD_DISCOVERY_STATUS_ACQUIRED and 1 or 0)
                 end
                 if got < inZone then missing[#missing + 1] = string.format("%s %d/%d", zoneName, got, inZone) end
                 zoneId = GetNextZoneStoryZoneId(zoneId)

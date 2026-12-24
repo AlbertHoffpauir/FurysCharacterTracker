@@ -18,13 +18,10 @@ local function ReadRecipes(c)
         local _, numRecipes = GetRecipeListInfo(listIndex)
         for recipeIndex = 1, numRecipes do
             local known, _, _, _, _, _, station = GetRecipeInfo(listIndex, recipeIndex)
-            if station == CRAFTING_TYPE_PROVISIONING then
-                recipesTotal = recipesTotal + 1
-                if known then recipes = recipes + 1 end
-            else
-                plansTotal = plansTotal + 1
-                if known then plans = plans + 1 end
-            end
+            local food = station == CRAFTING_TYPE_PROVISIONING
+            if food then recipesTotal = recipesTotal + 1 else plansTotal = plansTotal + 1 end
+            if food and known then recipes = recipes + 1 end
+            if not food and known then plans = plans + 1 end
         end
     end
     c.recipes, c.recipesTotal, c.furnishings, c.furnishingsTotal = recipes, recipesTotal, plans, plansTotal
@@ -44,6 +41,21 @@ local function ReadMotifs(c)
     c.motifs, c.motifsTotal = known, total
 end
 
+-- The scripts in one slot of a grimoire that were not counted yet: how many, and how many are unlocked.
+local function NewScripts(craftedAbilityId, slot, seen)
+    local total, unlocked = 0, 0
+    for scriptIndex = 1, GetNumScriptsInSlotForCraftedAbility(craftedAbilityId, slot) do
+        local scriptId = GetScriptIdAtSlotIndexForCraftedAbility(craftedAbilityId, slot, scriptIndex)
+        local new = scriptId and scriptId ~= 0 and not seen[scriptId]
+        if new then
+            seen[scriptId] = true
+            total = total + 1
+        end
+        if new and IsCraftedAbilityScriptUnlocked(scriptId) then unlocked = unlocked + 1 end
+    end
+    return total, unlocked
+end
+
 -- Scribing is learned like recipes: a set number of grimoires and scripts per character.
 -- Counted the way Character Knowledge counts it (79 when everything is known): grimoires
 -- plus scripts. Many scripts fit several grimoires, so each script is counted once.
@@ -55,14 +67,8 @@ local function ReadScribing(c)
         grimoiresTotal = grimoiresTotal + 1
         if IsCraftedAbilityUnlocked(craftedAbilityId) then grimoires = grimoires + 1 end
         for slot = SCRIBING_SLOT_ITERATION_BEGIN, SCRIBING_SLOT_ITERATION_END do   -- primary (focus), secondary (signature), tertiary (affix)
-            for scriptIndex = 1, GetNumScriptsInSlotForCraftedAbility(craftedAbilityId, slot) do
-                local scriptId = GetScriptIdAtSlotIndexForCraftedAbility(craftedAbilityId, slot, scriptIndex)
-                if scriptId and scriptId ~= 0 and not seen[scriptId] then
-                    seen[scriptId] = true
-                    scriptsTotal = scriptsTotal + 1
-                    if IsCraftedAbilityScriptUnlocked(scriptId) then scripts = scripts + 1 end
-                end
-            end
+            local total, unlocked = NewScripts(craftedAbilityId, slot, seen)
+            scriptsTotal, scripts = scriptsTotal + total, scripts + unlocked
         end
     end
     c.grimoires, c.grimoiresTotal, c.scriptsOnly, c.scriptsOnlyTotal = grimoires, grimoiresTotal, scripts, scriptsTotal

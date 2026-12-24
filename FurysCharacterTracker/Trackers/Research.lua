@@ -77,7 +77,7 @@ function Research.Missing(entry)
     for digits in entry.need:gmatch("%S+") do
         lineIndex = lineIndex + 1
         local line, traits = lines[lineIndex], {}
-        for traitIndex = 1, #digits do
+        for traitIndex = 1, #digits do   -- lean-ok: lists every unknown trait, searches for nothing
             if digits:sub(traitIndex, traitIndex) == "0" then
                 traits[#traits + 1] = line and line.traits[traitIndex] or string.format(GetString(SI_FURYSCHARACTERTRACKER_TRAIT_N), traitIndex)
             end
@@ -89,6 +89,17 @@ function Research.Missing(entry)
     return list
 end
 
+-- Of one craft's research: how many still run, how many are done, and the seconds until the next one ends.
+local function Timers(entry, now)
+    local running, done, nextIn = 0, 0, nil
+    for _, timer in ipairs(entry.timers) do
+        local on = timer.endsAt > now
+        if on then running = running + 1 else done = done + 1 end
+        if on and (not nextIn or timer.endsAt - now < nextIn) then nextIn = timer.endsAt - now end
+    end
+    return running, done, nextIn
+end
+
 -- Busy slots, usable slots, seconds until the next one finishes (nil if none), and how many have
 -- finished since the character was last read. Crafts with every trait known have no slots to fill.
 function Research.Summary(c, now)
@@ -96,15 +107,10 @@ function Research.Summary(c, now)
     local busy, slots, nextIn, finished = 0, 0, nil, 0
     for _, entry in ipairs(c.researchCrafts or {}) do
         if not Complete(entry) then
+            local running, done, soonest = Timers(entry, now)
             slots = slots + entry.slots
-            for _, timer in ipairs(entry.timers) do
-                if timer.endsAt > now then
-                    busy = busy + 1
-                    if not nextIn or timer.endsAt - now < nextIn then nextIn = timer.endsAt - now end
-                else
-                    finished = finished + 1
-                end
-            end
+            busy, finished = busy + running, finished + done
+            if soonest and (not nextIn or soonest < nextIn) then nextIn = soonest end
         end
     end
     return busy, slots, nextIn, finished
@@ -116,10 +122,8 @@ function Research.Idle(c, now)
     for _, def in ipairs(Research.CRAFTS) do
         local entry = Research.Entry(c, def.craft)
         if entry and not Complete(entry) then
-            local working = 0
-            for _, timer in ipairs(entry.timers) do
-                if timer.endsAt > now then working = working + 1 else finished = finished + 1 end
-            end
+            local working, done = Timers(entry, now)
+            finished = finished + done
             if working < entry.slots then idle[#idle + 1] = { def = def, count = entry.slots - working } end
         end
     end
@@ -156,26 +160,29 @@ end
 
 -- Every research slot on an account, one row each: finished and idle first (they need you),
 -- then running research, soonest first. Characters with every trait known have no rows.
+-- One craft of one character: a row per research (running or done) and one for its free slots.
+local function CraftRows(name, craft, e, now, needs, running)
+    local craftName, working, done = Research.CraftName(craft), 0, 0
+    for _, timer in ipairs(e.timers) do
+        local row = { name = name, craftName = craftName, item = timer.item, trait = timer.trait, endsAt = timer.endsAt }
+        if timer.endsAt > now then
+            row.kind, working = "timer", working + 1
+            running[#running + 1] = row
+        else
+            row.kind, done = "done", done + 1
+            needs[#needs + 1] = row
+        end
+    end
+    local idle = e.slots - working - done
+    if idle > 0 then needs[#needs + 1] = { kind = "idle", name = name, craftName = craftName, count = idle } end
+end
+
 function Research.Rows(data, now)
     local needs, running = {}, {}
     for _, entry in ipairs(CT.Roster:List(nil, nil, data)) do
         for _, def in ipairs(Research.CRAFTS) do
             local e = Research.Entry(entry.c, def.craft)
-            if e and not Complete(e) then
-                local craftName, working, done = Research.CraftName(def.craft), 0, 0
-                for _, timer in ipairs(e.timers) do
-                    local row = { name = entry.name, craftName = craftName, item = timer.item, trait = timer.trait, endsAt = timer.endsAt }
-                    if timer.endsAt > now then
-                        row.kind, working = "timer", working + 1
-                        running[#running + 1] = row
-                    else
-                        row.kind, done = "done", done + 1
-                        needs[#needs + 1] = row
-                    end
-                end
-                local idle = e.slots - working - done
-                if idle > 0 then needs[#needs + 1] = { kind = "idle", name = entry.name, craftName = craftName, count = idle } end
-            end
+            if e and not Complete(e) then CraftRows(entry.name, def.craft, e, now, needs, running) end
         end
     end
     table.sort(running, function(a, b) return a.endsAt < b.endsAt end)
@@ -284,6 +291,22 @@ columns[#columns + 1] = {
     end }
 
 -- Game only: reads research for the character you are on.
+-- One trait of a research line: "1" when known, else "0". A research that is running is added to entry.timers.
+local function ReadTrait(entry, craft, lineIndex, traitIndex, itemName, now)
+    local traitType, _, isKnown = GetSmithingResearchLineTraitInfo(craft, lineIndex, traitIndex)
+    entry.total = entry.total + 1
+    if isKnown then
+        entry.known = entry.known + 1
+        return "1"
+    end
+    local _, remaining = GetSmithingResearchLineTraitTimes(craft, lineIndex, traitIndex)
+    if remaining and remaining > 0 then
+        entry.timers[#entry.timers + 1] = { item = U.Plain(itemName), trait = U.Plain(GetString("SI_ITEMTRAITTYPE", traitType)),
+                                            endsAt = now + remaining }
+    end
+    return "0"
+end
+
 local function Read(c)
     local known, total, crafts = 0, 0, {}
     local now = GetTimeStamp()
@@ -295,19 +318,7 @@ local function Read(c)
             local itemName, _, numTraits = GetSmithingResearchLineInfo(craft, lineIndex)
             local digits = {}
             for traitIndex = 1, numTraits do
-                local traitType, _, isKnown = GetSmithingResearchLineTraitInfo(craft, lineIndex, traitIndex)
-                entry.total = entry.total + 1
-                if isKnown then
-                    entry.known = entry.known + 1
-                    digits[traitIndex] = "1"
-                else
-                    digits[traitIndex] = "0"
-                    local _, remaining = GetSmithingResearchLineTraitTimes(craft, lineIndex, traitIndex)
-                    if remaining and remaining > 0 then
-                        entry.timers[#entry.timers + 1] = { item = U.Plain(itemName), trait = U.Plain(GetString("SI_ITEMTRAITTYPE", traitType)),
-                                                            endsAt = now + remaining }
-                    end
-                end
+                digits[traitIndex] = ReadTrait(entry, craft, lineIndex, traitIndex, itemName, now)
             end
             need[lineIndex] = table.concat(digits)
         end

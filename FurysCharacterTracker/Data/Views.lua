@@ -65,7 +65,7 @@ for _, view in ipairs(CT.VIEWS) do CT.VIEW_BY_ID[view.id] = view end
 if rawget(_G, "FurysArmory") then
     for _, view in ipairs(CT.VIEWS) do
         if view.id == "class" then
-            for i, key in ipairs(view.columns) do
+            for i, key in ipairs(view.columns) do   -- lean-ok: needs the column's place, to put the new one after it
                 if key == "classBuild" then table.insert(view.columns, i + 1, "armoryBuild") break end
             end
             -- Race, Alliance and Build give room to Armory build and Other class lines Armory build

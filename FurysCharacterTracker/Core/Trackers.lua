@@ -40,14 +40,19 @@ function Trackers.TabOn(view)
     return not (off and off[view.id])
 end
 
+-- What a tab reads, as a set, made the first time it is asked for.
+local function Reads(view, id)
+    if not view.readSet then
+        view.readSet = {}
+        for _, read in ipairs(view.reads or {}) do view.readSet[read] = true end
+    end
+    return view.readSet[id] == true
+end
+
 function Trackers.Reading(id)
     if not id or Trackers.ALWAYS[id] or not (CT.sv and CT.sv.tabsOff and next(CT.sv.tabsOff)) then return true end
     for _, view in ipairs(CT.VIEWS) do
-        if Trackers.TabOn(view) then
-            for _, read in ipairs(view.reads or {}) do
-                if read == id then return true end
-            end
-        end
+        if Trackers.TabOn(view) and Reads(view, id) then return true end
     end
     return false
 end

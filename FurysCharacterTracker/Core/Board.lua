@@ -131,6 +131,15 @@ function Board.UnreadTip(info)
 end
 
 -- The bottom row: how many characters have each column maxed, or the sum for plain numbers.
+local function MaxedCount(column, entries)
+    local maxed = 0
+    for _, e in ipairs(entries) do
+        local value, max = column.value(e), Max(column, e)
+        if type(value) == "number" and max and value >= max then maxed = maxed + 1 end
+    end
+    return maxed
+end
+
 function Board.Totals(view, columns, entries)
     local totals = {}
     for i, column in ipairs(columns) do
@@ -144,12 +153,7 @@ function Board.Totals(view, columns, entries)
             for _, e in ipairs(entries) do sum = sum + (column.value(e) or 0) end
             text = column.total and column.total(sum) or U.Comma(sum)
         elseif column.max then
-            local maxed = 0
-            for _, e in ipairs(entries) do
-                local value, max = column.value(e), Max(column, e)
-                if type(value) == "number" and max and value >= max then maxed = maxed + 1 end
-            end
-            text = U.Of(maxed, #entries)
+            text = U.Of(MaxedCount(column, entries), #entries)
         end
         totals[i] = text
     end

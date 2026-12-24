@@ -6,7 +6,7 @@ local CT = FurysCharacterTracker
 
 CT.name = "FurysCharacterTracker"
 CT.displayName = "Fury's Character Toolset"
-CT.version = "2026.12.23.01"
+CT.version = "2026.12.23.02"
 -- The Windows tools (offline viewer, Excel export) can't ship in the ESOUI zip; this page has the download.
 CT.toolsUrl = "https://github.com/AlbertHoffpauir/FurysCharacterTracker#downloads"
 
@@ -61,11 +61,9 @@ end
 -- to be in today's shape.
 function CT.UpgradeAll()
     for _, accounts in pairs(FuryCT_SV or {}) do
-        if type(accounts) == "table" then
-            for _, profile in pairs(accounts) do
-                local data = type(profile) == "table" and profile["$AccountWide"]
-                if type(data) == "table" and (data.dataVersion or 0) < #CT.UPGRADES then CT.UpgradeProfile(data) end
-            end
+        for _, profile in pairs(type(accounts) == "table" and accounts or {}) do
+            local data = type(profile) == "table" and profile["$AccountWide"]
+            if type(data) == "table" and (data.dataVersion or 0) < #CT.UPGRADES then CT.UpgradeProfile(data) end
         end
     end
 end
@@ -97,15 +95,13 @@ end
 function CT.Accounts()
     local list = {}
     for world, accounts in pairs(FuryCT_SV or {}) do
-        if type(accounts) == "table" then
-            for account, profile in pairs(accounts) do
-                local data = type(profile) == "table" and profile["$AccountWide"]
-                local isHome = CT.home and world == CT.home.world and account == CT.home.account
-                -- Hidden accounts are left out in Stealth mode (LibFury), except the one you are on
-                local hidden = not isHome and CT.Theme.HiddenAccount(account)
-                if not hidden and type(data) == "table" and type(data.characters) == "table" and next(data.characters) then
-                    list[#list + 1] = isHome and CT.home or { world = world, account = account }
-                end
+        for account, profile in pairs(type(accounts) == "table" and accounts or {}) do
+            local data = type(profile) == "table" and profile["$AccountWide"]
+            local isHome = CT.home and world == CT.home.world and account == CT.home.account
+            -- Hidden accounts are left out in Stealth mode (LibFury), except the one you are on
+            local hidden = not isHome and CT.Theme.HiddenAccount(account)
+            if not hidden and type(data) == "table" and type(data.characters) == "table" and next(data.characters) then
+                list[#list + 1] = isHome and CT.home or { world = world, account = account }
             end
         end
     end

@@ -121,6 +121,14 @@ local function WeeklyEndeavorsLeft(now)
 end
 
 -- { { title =, short =, n =, lines = { ... } } } in the hover's order, and the total.
+local function AddGroup(lines, g)
+    lines[#lines + 1] = string.format("%s: %d", g.title, g.n)
+    for i, text in ipairs(g.lines) do
+        if i > 5 then lines[#lines + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_AND_MORE), #g.lines - 5); break end
+        lines[#lines + 1] = "   " .. text
+    end
+end
+
 local function Ready()
     local groups, total = {}, 0
     if not CT.sv then return groups, total end
@@ -220,13 +228,7 @@ CC:RegisterTile({
         local lines = {}
         if total == 0 then lines[1] = GetString(SI_FURYSCHARACTERTRACKER_RESEARCH_SLOTS_RIDING_LESSONS_DAILY_REWARDS) end
         for _, g in ipairs(groups) do
-            if g.n > 0 then
-                lines[#lines + 1] = string.format("%s: %d", g.title, g.n)
-                for i, text in ipairs(g.lines) do
-                    if i > 5 then lines[#lines + 1] = string.format(GetString(SI_FURYSCHARACTERTRACKER_AND_MORE), #g.lines - 5); break end
-                    lines[#lines + 1] = "   " .. text
-                end
-            end
+            if g.n > 0 then AddGroup(lines, g) end
         end
         lines[#lines + 1] = GetString(SI_FURYSCHARACTERTRACKER_ON_THIS_ACCOUNT_CHARACTERS_COUNT_FROM)
         return table.concat(lines, "\n")
@@ -248,6 +250,18 @@ CC:RegisterTile({
 -- character and kind, so a few alts can't fill the list.
 if CC.RegisterTimeline then
     local WEEK = 7 * 86400
+    -- A character's research ending within a week: the first to end, and how many there are.
+    local function EndingThisWeek(c, now)
+        local first, count = nil, 0
+        for _, entry in ipairs(c.researchCrafts or {}) do
+            for _, timer in ipairs(entry.timers or {}) do
+                local due = timer.endsAt > now and timer.endsAt - now <= WEEK
+                if due then count = count + 1 end
+                if due and (not first or timer.endsAt < first.endsAt) then first = timer end
+            end
+        end
+        return first, count
+    end
     local EVERY = 30
     local kept, keptAt = {}, 0
 
@@ -263,15 +277,7 @@ if CC.RegisterTimeline then
             local items = {}
             if CT.sv then
                 for _, e in ipairs(CT.Roster:List(nil, nil, CT.sv)) do
-                    local first, count = nil, 0
-                    for _, entry in ipairs(e.c.researchCrafts or {}) do
-                        for _, timer in ipairs(entry.timers or {}) do
-                            if timer.endsAt > now and timer.endsAt - now <= WEEK then
-                                count = count + 1
-                                if not first or timer.endsAt < first.endsAt then first = timer end
-                            end
-                        end
-                    end
+                    local first, count = EndingThisWeek(e.c, now)
                     if first then
                         local what = count > 1 and string.format(GetString(SI_FURYSCHARACTERTRACKER_ITEM_TRAIT_AND_N_MORE_THIS_WEEK), first.item, first.trait, count - 1)
                                     or (first.item .. ", " .. first.trait)

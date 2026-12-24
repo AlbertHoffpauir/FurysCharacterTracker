@@ -19,7 +19,7 @@ if A.Theme.ESO and A.TEXT then
     A.TEXT.LEGEND = string.format(GetString(SI_FURYSCHARACTERTRACKER_LEGEND_ESO), H.VIOLET, H.MUTED, H.BLUE, H.WARN)
     local old, new = GetString(SI_FURYSCHARACTERTRACKER_VIOLET_TILE_MAXED_A_BAR_BEHIND), GetString(SI_FURYSCHARACTERTRACKER_TILE_LINE_ESO)
     for _, def in ipairs(A.TEXT.START or {}) do
-        for i, line in ipairs(def.lines or {}) do
+        for i, line in ipairs(def.lines or {}) do   -- lean-ok: swaps a text wherever it stands, searches for nothing
             if line == old then def.lines[i] = new end
         end
     end

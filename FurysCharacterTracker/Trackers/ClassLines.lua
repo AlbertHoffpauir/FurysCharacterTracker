@@ -73,16 +73,20 @@ end
 
 -- For other Fury addons. Every character of the logged-in account with the class skill lines saved for
 -- it: { { id = "<character id>", name = "...", lines = { [lineId] = rank } } }.
+local function LineLevels(classLines)
+    local lines = {}
+    for _, text in ipairs(classLines) do
+        local p = U.Split(text, "|")
+        if tonumber(p[1]) then lines[tonumber(p[1])] = tonumber(p[3]) or 0 end
+    end
+    return lines
+end
+
 function CT.ClassLineIds()
     local out = {}
     for id, c in pairs((CT.sv and CT.sv.characters) or {}) do
         if c.classLines then
-            local lines = {}
-            for _, text in ipairs(c.classLines) do
-                local p = U.Split(text, "|")
-                if tonumber(p[1]) then lines[tonumber(p[1])] = tonumber(p[3]) or 0 end
-            end
-            out[#out + 1] = { id = tostring(id), name = c.name or tostring(id), lines = lines }
+            out[#out + 1] = { id = tostring(id), name = c.name or tostring(id), lines = LineLevels(c.classLines) }
         end
     end
     return out

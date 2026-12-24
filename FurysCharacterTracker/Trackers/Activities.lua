@@ -88,10 +88,8 @@ local function Read(c, account)
         local count = { [TIMED_ACTIVITY_TYPE_DAILY] = { 0, 0 }, [TIMED_ACTIVITY_TYPE_WEEKLY] = { 0, 0 } }
         for index = 1, GetNumTimedActivities() do
             local tally = count[GetTimedActivityType(index)]
-            if tally then
-                tally[2] = tally[2] + 1
-                if GetTimedActivityProgress(index) >= GetTimedActivityMaxProgress(index) then tally[1] = tally[1] + 1 end
-            end
+            if tally then tally[2] = tally[2] + 1 end
+            if tally and GetTimedActivityProgress(index) >= GetTimedActivityMaxProgress(index) then tally[1] = tally[1] + 1 end
         end
         local daily, weekly = count[TIMED_ACTIVITY_TYPE_DAILY], count[TIMED_ACTIVITY_TYPE_WEEKLY]
         account.challenges = {

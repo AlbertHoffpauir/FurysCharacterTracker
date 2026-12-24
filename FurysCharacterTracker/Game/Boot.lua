@@ -142,16 +142,18 @@ local function OnAddOnLoaded(_, addonName)
 
     -- Stealth mode (LibFury) hides the characters of a hidden account too, by the names this file
     -- keeps for every account on this PC. Runs only for hidden accounts.
+    local function AddNames(names, characters)
+        for _, c in pairs(characters) do
+            if type(c) == "table" and type(c.name) == "string" then names[#names + 1] = c.name end
+        end
+    end
     LibFury:AddCharacterSource(function(account)
         local names = {}
         for _, accounts in pairs(FuryCT_SV or {}) do
             for name, profile in pairs(type(accounts) == "table" and accounts or {}) do
                 local data = type(profile) == "table" and profile["$AccountWide"]
-                if string.lower(name) == account and type(data) == "table" and type(data.characters) == "table" then
-                    for _, c in pairs(data.characters) do
-                        if type(c) == "table" and type(c.name) == "string" then names[#names + 1] = c.name end
-                    end
-                end
+                local mine = string.lower(name) == account and type(data) == "table" and type(data.characters) == "table"
+                if mine then AddNames(names, data.characters) end
             end
         end
         return names
