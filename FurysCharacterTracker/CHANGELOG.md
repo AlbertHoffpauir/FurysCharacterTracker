@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.24.03
+- Code tidy only: functions nothing used any more are gone. Nothing changes in game.
+
 ## 2026.12.24.02
 - The window can be resized by dragging an edge; the size is remembered.
 

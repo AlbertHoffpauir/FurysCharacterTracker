@@ -27,7 +27,6 @@ local TEXT = T.RGB.TEXT
 local DIM = T.RGB.MUTED
 local PICK = T.RGB.BLUE
 local HEAD = T.RGB.BLUE               -- column headers
-local SUB = T.RGB.SUB
 
 -- The game's own sort arrows, drawn inside the column title.
 local SORT_UP = " |t16:16:EsoUI/Art/Miscellaneous/list_sortUp.dds|t"
@@ -460,12 +459,6 @@ local function AccountChoices()
         if entry.world == CT.view.world and entry.account == CT.view.account then current = i end
     end
     return choices, current
-end
-
--- Dropdown of accounts and megaservers.
-function Win.PickAccount(owner)
-    local choices, current = AccountChoices()
-    T.ShowChoices(owner, choices, current, function(id) CT.SetView(choices[id].entry) end)
 end
 
 -- Filters left, actions right, Copy for Discord and Export to Excel last.

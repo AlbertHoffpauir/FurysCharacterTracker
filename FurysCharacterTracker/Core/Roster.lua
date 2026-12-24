@@ -170,13 +170,6 @@ function Roster:Entry(id, data)
     return { id = id, name = c.name or id, c = c, m = data.manual[id] or {} }
 end
 
-function Roster:IdByName(name, data)
-    data = data or CT.Data()
-    for id, c in pairs(data.characters) do
-        if c.name == name then return id end
-    end
-end
-
 function Roster:SetManual(id, field, value)
     local data = CT.Data()
     data.manual[id] = data.manual[id] or {}
@@ -205,16 +198,6 @@ function Roster:SetTracked(id, name, on, data)
     else
         hidden[id or name] = true
     end
-end
-
-function Roster:ShowAll()
-    local hidden = CT.Data().hidden
-    for key in pairs(hidden) do hidden[key] = nil end
-end
-
--- True when "Show removed" has something to bring back.
-function Roster:AnyHidden()
-    return next(CT.Data().hidden) ~= nil
 end
 
 -- Your own row order: move a character up or down one row, or to the top or bottom.
