@@ -330,12 +330,10 @@ local function EnsureCells(row, count)
     if #row.cells >= count then return end
     local base = row:GetName()
     for i = #row.cells + 1, count do
-        local label = WINDOW_MANAGER:CreateControl(base .. "Cell" .. i, row, CT_LABEL)
+        -- The template (Window.xml) carries the hover and click handlers, so a cell needs no SetHandler.
+        local label = WINDOW_MANAGER:CreateControlFromVirtual(base .. "Cell" .. i, row, "FurysCharacterTracker_Cell")
         label:SetDrawLayer(DL_TEXT)
         label:SetFont(CT.Theme.Font(LibFury.FONT_18))
-        label:SetVerticalAlignment(TEXT_ALIGN_CENTER)
-        label:SetWrapMode(TEXT_WRAP_MODE_ELLIPSIS)
-        label:SetMouseEnabled(true)
         row.cells[i] = { label = label, row = row, index = i }
     end
 end
@@ -379,11 +377,24 @@ local function HookCell(cell)
     local label = cell.label
     if label.furyCellHooked then return end
     label.furyCellHooked = true
-    SetTip(label, function()
+    label.furyTipHooked = true
+    label.furyTip = function()
         if label.furyUnreadTip then return label.furyUnreadTip end
         if label.furyE and label.furyColumn then return Board.Tip(label.furyColumn, label.furyE) end
-    end)
-    label:SetHandler("OnMouseUp", CellClick)
+    end
+end
+
+-- Called by the cell template. A cell that was never hooked (the totals row) does nothing.
+function Win.CellEnter(label)
+    if label.furyCellHooked then TipEnter(label) end
+end
+
+function Win.CellExit(label)
+    if label.furyCellHooked then TipExit(label) end
+end
+
+function Win.CellUp(label, button, upInside)
+    if label.furyCellHooked then CellClick(label, button, upInside) end
 end
 
 -- Draws one cell from what Core/Board.lua says about it.

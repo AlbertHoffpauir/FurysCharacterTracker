@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.24.01
+- Board cells come from one shared template that already has the hover and click handlers, so making the rows ahead of time after a load no longer sets three handlers per cell (840 calls on a full board). Nothing looks or works differently.
+
 ## 2026.12.23.04
 - README: the ZeniMax disclaimer the Add-On Terms ask for. Nothing changes in game.
 
