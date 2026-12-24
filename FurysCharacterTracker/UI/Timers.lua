@@ -37,8 +37,8 @@ function Timers:Build()
 
     local header = FurysCharacterTracker_TimersHeader
     local titles = { { "Name", GetString(SI_FURYSCHARACTERTRACKER_CHARACTER_2) }, { "Craft", GetString(SI_FURYSCHARACTERTRACKER_CRAFT) }, { "Item", GetString(SI_LIBFURY_W_ITEM) }, { "Trait", GetString(SI_SMITHING_HEADER_TRAIT) }, { "Left", GetString(SI_FURYSCHARACTERTRACKER_TIME_LEFT) }, { "Ends", GetString(SI_FURYSCHARACTERTRACKER_FINISHES) } }
-    -- 2026.12.11.01 (list standard): every heading sorts (click again to turn it around, a third
-    -- click goes back to "needs you first"), and a search box sits in the title bar.
+    -- Every heading sorts (click again to turn it around, a third click goes back to "needs you
+    -- first"), and a search box sits in the title bar.
     self.heads = {}
     for _, title in ipairs(titles) do
         local label = header:GetNamedChild(title[1])

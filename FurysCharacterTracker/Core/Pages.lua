@@ -2,15 +2,13 @@
 -- What the other windows say, with no drawing in it: the details of one character, the Start here
 -- page, the brag card, the research timers' top line, and the text for "Copy for Discord".
 -- The game windows (UI/) and the offline viewer draw what this file hands them.
---
 -- A page is a list of sections: { title =, items = { { key, value, done =, dim = } }, lines = { ... } }.
--- A line is a text, or { text, bold =, gold =, switch = (a switch from Data/Text.lua), url = true }.
 local CT = FurysCharacterTracker
 local U = CT.Util
 local Pages = {}
 CT.Pages = Pages
 
--- Details of one character ---------------------------------------------------------------------
+-- Details of one character
 
 function Pages.DetailsHeader(e)
     local c = e.c
@@ -45,7 +43,7 @@ function Pages.Details(e)
     return sections
 end
 
--- Start here -------------------------------------------------------------------------------------
+-- Start here
 
 -- Whether a switch (Data/Text.lua) is on for the account you are logged in on.
 function Pages.SwitchOn(switch)
@@ -76,7 +74,7 @@ function Pages.Start()
         end
         sections[#sections + 1] = section
     end
-    -- 1.5.7: the other Fury addons, the same lines as in every Fury addon (LibFury). In game only.
+    -- The other Fury addons, the same lines as in every Fury addon (LibFury). In game only.
     if CT.live then
         local more = { title = "6. " .. CT.Theme.MORE_TITLE, lines = {} }
         for _, entry in ipairs(CT.Theme.More()) do
@@ -89,11 +87,11 @@ function Pages.Start()
 end
 
 function Pages.StartHeader()
-    -- 1.9.26: in game, Start here is the walkthrough; this page is "How the board works".
+    -- In game, Start here is the walkthrough; this page is "How the board works".
     return CT.live and (GetString(SI_FURYSCHARACTERTRACKER_HOW_THE_BOARD_WORKS)) or GetString(SI_LIBFURY_START_HERE), "Fury's Character Toolset v" .. CT.version .. "  ·  " .. (CT.live and (GetString(SI_FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_FROM_THE)) or GetString(SI_FURYSCHARACTERTRACKER_OPEN_THIS_PAGE_AGAIN_WITH_THE))
 end
 
--- Research timers -----------------------------------------------------------------------------
+-- Research timers
 
 function Pages.TimersSummary(rows)
     if #rows == 0 then
@@ -127,7 +125,7 @@ function Pages.TimerRow(row, now)
              ends = GetString(SI_FURYSCHARACTERTRACKER_NOTHING_RESEARCHING), waiting = true }
 end
 
--- Brag card -----------------------------------------------------------------------------------
+-- Brag card
 
 local CLASS_COUNT = 7   -- Dragonknight, Sorcerer, Nightblade, Templar, Warden, Necromancer, Arcanist
 local ROLE_KEYS = { "Tank", "Healer", "DPS" }
@@ -267,7 +265,7 @@ function Pages.Brag()
     }
 end
 
--- Copy for Discord -----------------------------------------------------------------------------
+-- Copy for Discord
 
 local DISCORD_LIMIT = 2000
 

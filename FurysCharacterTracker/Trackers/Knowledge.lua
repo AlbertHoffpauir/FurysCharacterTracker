@@ -8,7 +8,7 @@ local function Known(what, value, total)
     return total and string.format(GetString(SI_FURYSCHARACTERTRACKER_KNOWN_VALUE_OF_TOTAL), what, U.Comma(value), U.Comma(total)) or string.format("%s: %s", what, U.Comma(value))
 end
 
--- Game only -------------------------------------------------------------------------------------
+-- Game only
 
 -- Provisioning recipes and furnishing plans live in the same recipe lists;
 -- the crafting station each one needs tells them apart.

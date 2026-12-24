@@ -3,11 +3,6 @@
 -- intro quest before it can summon them. So a companion counts for a character when the intro
 -- quest is done on it, or when you have summoned that companion on it (which also covers characters
 -- that skip the quest after you have unlocked a companion on three others).
---   c.companions, c.companionsTotal   short names this character can summon, and how many exist
---   data.companionSeen[id][name]      companions summoned on that character
---   account.companions[name]          "level;rapport;top rapport;when": read while that companion is out
--- A companion's level and rapport are the same on every character, and the game only tells them
--- for the companion that is out, so they fill in as you play with each one.
 local CT = FurysCharacterTracker
 local U = CT.Util
 
@@ -24,7 +19,7 @@ local function WithLevel(name)
     return info and string.format(GetString(SI_FURYSCHARACTERTRACKER_LEVEL_4), name, info.level) or name
 end
 
--- Game only ---------------------------------------------------------------------------------
+-- Game only
 
 -- "Sharp-as-Night" -> "Sharp", "Azandar al-Cybiades" -> "Azandar": short names for the board.
 local function ShortName(name)
@@ -56,10 +51,8 @@ local function IntroQuestId(collectibleId, name)
     end
 end
 
--- Intro quests found by name instead of by ID. Walking every finished quest is slow, so it is done
--- at most once per login, and only when a companion you own is not accounted for by ID.
--- 1.9.9: the walk is shared with the writ tracker (CT.WalkQuests in Core/Util.lua), so the list is
--- gone through once per login, not once for each.
+-- Intro quests found by name instead of by ID. Walking every finished quest is slow, so it is done at
+-- most once per login, and only when a companion you own is not accounted for by ID.
 local doneByName = {}
 CT.OnQuestWalk(function(questId, questName)
     if not CT.INTRO_QUEST_IDS[questId] then

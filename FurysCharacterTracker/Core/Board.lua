@@ -2,27 +2,6 @@
 -- The board's rules, with no drawing in them: what each cell says and how it looks, the sort
 -- order, the totals row, the line above the columns. The game window (UI/Window.lua) and the
 -- offline viewer both draw what this file hands them, so they cannot disagree.
---
--- A column (made in Trackers/*.lua) is a table with:
---   key      unique name; a tab lists its columns by key (Data/Views.lua)
---   title    column title: text, or function() for a title that comes from saved data
---   width    in pixels
---   align    "left" or "center" (the default)
---   head     hover text of the title: what the column is (text or function())
---   value    function(e) -> number or text; also what the column sorts by
---   max      number or function(e): makes it a progress cell, violet when value >= max
---   display  function(value, e) -> the text shown instead of the plain value
---   dim      function(value, e) -> true to show the cell dim
---   gold     function(value, e) -> true to show the cell as maxed
---   warn     function(value, e) -> true to show the cell amber: it wants your attention
---   bar      false: no progress bar behind an in-progress value
---   tip      hover text of a cell: text or function(e)
---   foot     function(entries) -> the text of the bottom row for this column
---   sum      true: the totals row adds the column up (total = function(sum) -> text, optional)
---   pick     { field =, values = }: click for a dropdown of your own picks
---   note     true: click to edit the note
---   icon     function(e) -> texture drawn before the text (game only)
--- `e` is a board entry: { id =, name =, c = saved character, m = your picks }.
 local CT = FurysCharacterTracker
 local U = CT.Util
 local Board = {}
@@ -35,8 +14,8 @@ function CT.Prefs()
     return CT.sv or sessionPrefs
 end
 
--- The tabs on the board: the ones turned on in Settings > Tabs to track (2026.12.11.03). With every
--- tab off, Overview stays so the board is never empty.
+-- The tabs on the board: the ones turned on in Settings > Tabs to track. With every tab off, Overview
+-- stays so the board is never empty.
 function Board.Views()
     local list = {}
     for _, view in ipairs(CT.VIEWS) do
@@ -105,7 +84,7 @@ function Board.HeadTip(column)
     return (head or Board.Title(column)) .. "\n\n" .. CT.TEXT.SORT_TIP
 end
 
--- Sorting -------------------------------------------------------------------------------------
+-- Sorting
 -- Remembered per tab as { key = column key, desc = }. Nothing remembered = your own row order.
 
 local function SortValue(column)
@@ -136,7 +115,7 @@ function Board.ClickSort(view, column)
     end
 end
 
--- Rows --------------------------------------------------------------------------------------------
+-- Rows
 
 -- The characters on a tab, in order, and the ones on the account not read yet (those come last).
 function Board.Rows(view)

@@ -1,11 +1,5 @@
 -- shared
--- Research: traits known and missing per craft, research slots, and timers. Saved per character:
---   c.research, c.researchTotal      traits known, and how many exist
---   c.researchCrafts = { { craft =, known =, total =, slots =, need =, timers = { { item =, trait =, endsAt = } } }, ... }
--- `need` is one short text per craft: a group of digits per item in the game's order, one digit per
--- trait, 1 = known, 0 = missing ("111111110 000000000 ..."). The item and trait names are the same
--- for every character, so they are saved once per account (data.researchNames).
--- Timers are saved as the moment they finish, so they count down on whichever character you play.
+-- Research: traits known and missing per craft, research slots, and timers.
 local CT = FurysCharacterTracker
 local U = CT.Util
 local Research = {}
@@ -209,7 +203,7 @@ function Research:Print()
     if not any then U.Print(GetString(SI_FURYSCHARACTERTRACKER_EVERY_CHARACTER_HAS_EVERY_TRAIT_RESEARCHED)) end
 end
 
--- Columns --------------------------------------------------------------------------------------
+-- Columns
 
 local columns = {
     { key = "research", title = GetString(SI_FURYSCHARACTERTRACKER_RESEARCH), width = 84, max = function(e) return e.c.researchTotal or CT.RESEARCH_TOTAL end,

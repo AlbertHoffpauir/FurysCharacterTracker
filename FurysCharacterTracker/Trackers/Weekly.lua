@@ -3,11 +3,6 @@
 -- Archive (solo and duo), the battleground leaderboard, and the Cyrodiil campaign reward tier.
 -- Since Update 48 a leaderboard holds one entry per ACCOUNT (its best score) and 500 places, so the
 -- score and place are saved for the account, and each character only keeps whether it ran it.
--- Everything is saved with the moment its week ends, so it empties by itself at the turnover:
---   account.weekly = { trial = "ends at;score;place;state;credited;name", arena =,
---                      archiveSolo =, archiveDuo =, battleground = }       place 0 = not on the leaderboard
---   c.weekly = { the same texts as read on this character: only state is used (0 = not started,
---                1 = started, 2 = completed), and cyrodiil = "ends at;tier;progress;needed;0;campaign" }
 local CT = FurysCharacterTracker
 local U = CT.Util
 
@@ -132,7 +127,7 @@ function CT.WeeklySummary(now)
     return table.concat(parts, "  ·  ")
 end
 
--- Game only ---------------------------------------------------------------------------------
+-- Game only
 
 -- The game only knows a leaderboard after it has been asked for (its own leaderboard window does
 -- the same when you open it): before that the name is empty and the score and place are 0.
@@ -269,7 +264,7 @@ local function Start(queue)
     Ask()
 end
 
--- Columns -----------------------------------------------------------------------------------
+-- Columns
 
 local columns = {}
 for _, def in ipairs(BOARDS) do columns[#columns + 1] = BoardColumn(def) end

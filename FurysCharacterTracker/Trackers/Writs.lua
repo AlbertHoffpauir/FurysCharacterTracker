@@ -3,11 +3,6 @@
 --   c.writs[craft] = { state =, at = }   craft = the game's craft number; at = when it got that state
 --   c.writCrafts = "1,2,6"              the crafts this character is certified for (can take writs for)
 -- The daily reset is 10:00 UTC on NA and 03:00 UTC on EU (since Update 37).
---
--- Which craft a writ is for is found without reading its name, so it works on every game language:
--- the quest's own "craft this" steps say which craft they need. The quest's ID is remembered with
--- its craft (data.writQuestIds), because a writ that is ready to deliver has no such step left.
--- On an English client the quest's name comes first (1.8.5), because it is never wrong.
 local CT = FurysCharacterTracker
 local U = CT.Util
 local Daily = {}
@@ -67,7 +62,7 @@ function Daily.Certified(c)
     return set
 end
 
--- Game only ---------------------------------------------------------------------------------
+-- Game only
 
 local function CraftFromName(questName, word)
     local name = zo_strlower(U.Plain(questName))
@@ -104,8 +99,8 @@ local function ReadWrit(journalIndex)
     local questId = GetJournalQuestId(journalIndex)
     local fromSteps = CraftFromSteps(journalIndex)
     if fromSteps then sv.writBySteps = true end
-    -- 1.8.5: on an English client the quest's name is the surest sign (the steps of an alchemy
-    -- writ can point at another craft), then the steps, then the quest's ID as learned before.
+    -- On an English client the quest's name is the surest sign (the steps of an alchemy writ can point
+    -- at another craft), then the steps, then the quest's ID as learned before.
     local craft = CraftFromName(GetJournalQuestName(journalIndex)) or fromSteps or sv.writQuestIds[questId]
     if not craft then return nil end
     sv.writQuestIds[questId] = craft
@@ -119,11 +114,9 @@ local function ReadWrit(journalIndex)
     return craft, state
 end
 
--- Which crafts this character is certified for. The game has no direct answer, so it is read from
--- the quests the character has finished: a crafting quest that is a known daily writ (by quest
--- ID, any language) or, on an English client, is named as a craft's certification or writ. Any
--- writ seen in the journal counts too. Walking every finished quest is slow: once per login.
--- 1.9.9: the walk is shared with the companion tracker (CT.WalkQuests in Core/Util.lua).
+-- Which crafts this character is certified for. The game has no direct answer, so it is read from the
+-- quests the character has finished: a crafting quest that is a known daily writ (by quest ID, any
+-- language) or, on an English client, is named as a craft's certification or writ.
 local certifiedByQuests = {}
 CT.OnQuestWalk(function(questId, name, questType)
     if questType == QUEST_TYPE_CRAFTING then
@@ -155,8 +148,8 @@ local function Read(c)
             end
         end
     end
-    -- 1.8.5: a writ of today that was in the journal and is gone was handed in, even when the game's
-    -- "quest removed" event was missed (an abandoned writ is cleared by that event, below).
+    -- A writ of today that was in the journal and is gone was handed in, even when the game's "quest
+    -- removed" event was missed (an abandoned writ is cleared by that event, below).
     local today = Daily.LastReset(CT.home and CT.home.world)
     for craft, entry in pairs(previous or {}) do
         if not inJournal[craft] then
@@ -189,8 +182,8 @@ local function Start(queue, current)
         c.writs[craft] = isCompleted and { state = Daily.DONE, at = GetTimeStamp() } or nil
         queue(true)
     end)
-    -- 1.8.5: read the writs again whenever any quest is finished or removed, and once more on the
-    -- way out (logout, character switch, reload), so a hand-in is never missed.
+    -- Read the writs again whenever any quest is finished or removed, and once more on the way out
+    -- (logout, character switch, reload), so a hand-in is never missed.
     Register("Complete", EVENT_QUEST_COMPLETE, function() queue(true) end)
     EVENT_MANAGER:RegisterForEvent(CT.name .. "WritOut", EVENT_PLAYER_DEACTIVATED, function()
         local c = current()
@@ -198,7 +191,7 @@ local function Start(queue, current)
     end)
 end
 
--- Columns --------------------------------------------------------------------------------------
+-- Columns
 
 local columns = {}
 for _, def in ipairs(Daily.CRAFTS) do

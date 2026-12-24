@@ -9,8 +9,8 @@ CT.Alerts = Alerts
 
 local CHECK_MS = 60000
 
--- 1.9.8: each alert while you play also leaves a line in Fury's Command Center's inbox (an optional addon; its
--- inbox starts turned off). A click on the line opens the board on `view`.
+-- Each alert while you play also leaves a line in Fury's Command Center's inbox (an optional addon;
+-- its inbox starts turned off). A click on the line opens the board on `view`.
 local function Inbox(text, view)
     local CC = FurysCommandCenter
     if not (CC and CC.Post) then return end
@@ -51,9 +51,9 @@ local function Due(since, now)
     return due
 end
 
--- 2026.12.21.02 (Albert, C2): one line per kind and check. A single finish keeps its full line;
--- several become "Research done on 4 characters: A, B, C, D", so a long play day can't fill the
--- Command Center's inbox (it keeps 100 lines) and push older lines out.
+-- One line per kind and check. A single finish keeps its full line; several become "Research done on 4
+-- characters: A, B, C, D", so a long play day can't fill the Command Center's inbox (it keeps 100
+-- lines) and push older lines out.
 local function Batch(items, many, view)
     if #items == 0 then return end
     if #items == 1 then

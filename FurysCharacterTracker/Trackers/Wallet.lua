@@ -1,10 +1,5 @@
 -- shared
 -- Money, bag space and Champion Points spent.
---   c.gold, c.telvar, c.ap, c.vouchers   what the character carries
---   c.bagUsed, c.bagSize
---   c.cp = { { name =, spent =, unspent = }, ... }   one per Champion Point tree
---   account.bankGold, bankTelvar, bankAP, bankVouchers, bankUsed, bankSize
---   account.wallet = { "Transmute Crystals|1234", ... }   what the whole account shares
 local CT = FurysCharacterTracker
 local U = CT.Util
 
@@ -70,12 +65,12 @@ end
 local function Money(key, title, width, field, what)
     return { key = key, title = title, width = width, sum = true, head = string.format(GetString(SI_FURYSCHARACTERTRACKER_VALUE_BY_THIS_CHARACTER_THE_BOTTOM_ROW), what),
              value = function(e) return e.c[field] or 0 end,
-             -- 1.9.24: gold reads ••• in Stealth mode (LibFury)
+             -- Gold reads ••• in Stealth mode (LibFury)
              display = function(v)
                  if field == "gold" then return CT.Theme.Secret(U.Comma(v)) end
                  return U.Comma(v)
              end,
-             -- 1.9.25: the bottom Total row hides gold the same way
+             -- The bottom Total row hides gold the same way
              total = function(sum)
                  if field == "gold" then return CT.Theme.Secret(U.Comma(sum)) end
                  return U.Comma(sum)
@@ -116,7 +111,7 @@ CT.Track({
     start = function(queue)
         EVENT_MANAGER:RegisterForEvent(CT.name .. "Bag", EVENT_INVENTORY_SINGLE_SLOT_UPDATE, queue)
         EVENT_MANAGER:AddFilterForEvent(CT.name .. "Bag", EVENT_INVENTORY_SINGLE_SLOT_UPDATE, REGISTER_FILTER_BAG_ID, BAG_BACKPACK)
-        -- 1.9.9: only items coming and going, not durability or charge changes on what is in the bag.
+        -- Only items coming and going, not durability or charge changes on what is in the bag.
         EVENT_MANAGER:AddFilterForEvent(CT.name .. "Bag", EVENT_INVENTORY_SINGLE_SLOT_UPDATE, REGISTER_FILTER_INVENTORY_UPDATE_REASON, INVENTORY_UPDATE_REASON_DEFAULT)
     end,
     columns = {

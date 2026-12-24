@@ -1,12 +1,6 @@
 -- shared
 -- Where the skill points still to earn are: skyshards (three make a point), public dungeons
 -- (each one's group event gives a point) and Alliance War rank (a point per rank).
---   c.shards, c.shardsTotal          skyshards collected, and how many exist
---   c.shardsMissing                  "Glenumbra 13/16;Stormhaven 15/16": zones with some left
---   c.pubDungeons, c.pubDungeonsTotal, c.pubDungeonsMissing ("Group event;Group event")
---   c.avaRank                        Alliance War rank, 0 to 50
--- A public dungeon counts once its group event achievement is earned: that achievement is what
--- gives the skill point. The zone guide is no use here, it goes by the dungeon's quests.
 local CT = FurysCharacterTracker
 local U = CT.Util
 

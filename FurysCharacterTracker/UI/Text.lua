@@ -31,7 +31,7 @@ function Window:Build()
     self.clear:SetAnchor(RIGHT, self.save, LEFT, -8, 0)
 end
 
--- 1.9.28: LibFury keeps one order for every Fury window, so the pop-up is in front of them all.
+-- LibFury keeps one order for every Fury window, so the pop-up is in front of them all.
 local function ShowOnTop(control)
     if control:IsHidden() then SCENE_MANAGER:ShowTopLevel(control) end
     CT.Theme.OnTop(control)

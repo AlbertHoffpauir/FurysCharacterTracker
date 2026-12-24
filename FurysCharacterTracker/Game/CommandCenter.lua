@@ -1,11 +1,7 @@
--- This addon's tiles in Fury's Command Center (an optional addon): daily crafting writs still
--- open on your characters, and the account's daily endeavors still to do (on at install), and
--- since 1.9.7 "Ready for you": free research slots, riding lessons, daily rewards, unspent skill
--- points and weeklies left, in one number (off until you turn it on). 1.9.16: research and
--- riding timers of every character for the "Coming up" list on the Command Center's Bridge tab
--- (at the end of this file). The Command Center
--- counts them every few seconds and shows them on its strip and on this addon's card.
--- Without the Command Center installed, nothing here runs.
+-- This addon's tiles in Fury's Command Center (an optional addon): daily crafting writs still open on
+-- your characters, and the account's daily endeavors still to do (on at install), and since 1.9.7
+-- "Ready for you": free research slots, riding lessons, daily rewards, unspent skill points and
+-- weeklies left, in one number (off until you turn it on).
 local CT = FurysCharacterTracker
 if not FurysCommandCenter then return end
 local CC = FurysCommandCenter
@@ -15,10 +11,8 @@ local ADDON = CT.Theme.MENU_NAME
 
 local RECENT_DAYS = 14   -- a craft counts for a character when it did that writ in the last two weeks
 
-------------------------------------------------------------------------------
 -- D2a: writs open today. A character's writs count for the crafts it did in the last two weeks
 -- (the same rule the Daily tab uses), and only on the account you are logged in on.
-------------------------------------------------------------------------------
 local function OpenWrits()
     local list, total = {}, 0
     if not CT.sv then return list, total end
@@ -48,7 +42,7 @@ CC:RegisterTile({
     glyph = "EsoUI/Art/Inventory/inventory_tabIcon_crafting_up.dds",
     essential = true,
     order = 10,
-    -- 2026.12.21.02 (Albert, C4): the number is characters, not writs (6 alts x 7 crafts showed 42)
+    -- The number is characters, not writs (6 alts x 7 crafts showed 42)
     count = function() return #(OpenWrits()), "warn" end,
     line = function()
         local list, total = OpenWrits()
@@ -68,9 +62,7 @@ CC:RegisterTile({
     open = function() CT.Window:Show("daily") end,
 })
 
-------------------------------------------------------------------------------
 -- D2b: the account's daily endeavors still to do today
-------------------------------------------------------------------------------
 -- done, total, or nil when never read / reset since the last read.
 local function Endeavors()
     local saved = CT.sv and (CT.sv.account or {}).challenges
@@ -87,7 +79,7 @@ CC:RegisterTile({
     addon = ADDON,
     name = GetString(SI_FURYSCHARACTERTRACKER_DAILY_ENDEAVORS_LEFT),
     glyph = "EsoUI/Art/MainMenu/menuBar_journal_up.dds",
-    -- 2026.12.21.02 (Albert, C3): no longer on at install (Command Center keeps it on where it was)
+    -- No longer on at install (Command Center keeps it on where it was)
     order = 20,
     count = function()
         local done, total = Endeavors()
@@ -104,18 +96,7 @@ CC:RegisterTile({
     open = function() CT.Window:Show("daily") end,
 })
 
-------------------------------------------------------------------------------
--- 1.9.7: "Ready for you", one number for five things, each on its own line in the hover text.
--- On the account you are logged in on (the one you can act on):
---   research   characters with a free research slot (a finished timer frees its slot), the
---              same "needs you" as the research timers window
---   riding     characters whose next riding lesson can be bought now
---   rewards    the daily random rewards (dungeon, battleground, Tales of Tribute) still waiting
---              on the character you are on (they only count for the one you play)
---   skill pts  characters with skill points not assigned yet
---   weeklies   weekly endeavors left, and the weekly trial and arena with no score this week
--- Starts turned off on the strip.
-------------------------------------------------------------------------------
+-- "Ready for you", one number for five things, each on its own line in the hover text.
 local REWARDS = { { id = "dungeon", what = GetString(SI_FURYSCHARACTERTRACKER_RANDOM_DUNGEON) }, { id = "battleground", what = GetString(SI_FURYSCHARACTERTRACKER_BATTLEGROUND) },
                   { id = "tribute", what = zo_strformat("<<1>>", GetString(SI_ACTIVITY_FINDER_CATEGORY_TRIBUTE)) } }
 local BOARDS = { { id = "trial", what = GetString(SI_FURYSCHARACTERTRACKER_WEEKLY_TRIAL) }, { id = "arena", what = GetString(SI_FURYSCHARACTERTRACKER_WEEKLY_ARENA) } }
@@ -262,13 +243,9 @@ CC:RegisterTile({
     end,
 })
 
-------------------------------------------------------------------------------
--- 1.9.16: "Coming up" on the Command Center's Bridge tab: for every character on the account
--- you are logged in on, the next research to finish in the next 7 days and the next riding
--- lesson. One line per character and kind, so a few alts can't fill the list. Asked only while
--- the Bridge is on screen, and worked out at most every 30 seconds. An older Command Center has
--- no "Coming up" list, so nothing is handed over.
-------------------------------------------------------------------------------
+-- "Coming up" on the Command Center's Bridge tab: for every character on the account you are logged in
+-- on, the next research to finish in the next 7 days and the next riding lesson. One line per
+-- character and kind, so a few alts can't fill the list.
 if CC.RegisterTimeline then
     local WEEK = 7 * 86400
     local EVERY = 30

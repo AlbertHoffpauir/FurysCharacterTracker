@@ -1,12 +1,8 @@
--- 1.9.26: Start here is a first-time walkthrough (LibFury, LIB 35): one step at a time with the
--- real switches in it. It opens by itself with the board the first time on a new install; the
--- Start here button on the board, the settings page and /fct start bring it back. The one-page
--- guide it replaced is still there, as "How the board works" (last step, and /fct guide).
--- 2026.12.18.01: rewritten in plain words, one idea per step, every feature covered. The switches
--- and buttons stay in the steps so you try things while you read.
--- 2026.12.21.06: rebuilt after the review. The Daily tab, the Search box, notes and picks get a step;
--- "What each tab shows", "Pick what to track" and "Windows tools" became pointer lines; alerts and
--- login are one step; the last step lists what is on and what is off.
+-- Start here is a first-time walkthrough (LibFury): one step at a time with the real switches in it.
+-- It opens by itself with the board the first time on a new install; the Start here button on the
+-- board, the settings page and /fct start bring it back. The one-page guide it replaced is still
+-- there, as "How the board works" (last step, and /fct guide). Rewritten in plain words, one idea per
+-- step, every feature covered.
 local CT = FurysCharacterTracker
 local X = CT.TEXT
 local Walk = {}
@@ -23,7 +19,7 @@ local function Switch(field)
 end
 
 -- One check box per switch, the same saved value as the settings page.
--- 1.9.27: suggested = true adds the (suggested) tag; the switch still starts off and is the user's click.
+-- Suggested = true adds the (suggested) tag; the switch still starts off and is the user's click.
 local function Checkbox(field, suggested)
     local switch = Switch(field)
     return { type = "checkbox", name = switch.label, tooltip = string.format(GetString(SI_FURYSCHARACTERTRACKER_TURNED_ON_ABOUT), switch.about), suggested = suggested,

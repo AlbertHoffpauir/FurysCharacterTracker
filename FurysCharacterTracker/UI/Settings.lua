@@ -25,7 +25,7 @@ local function Checkbox(switch)
     return { type = "checkbox", name = switch.label, tooltip = string.format(GetString(SI_FURYSCHARACTERTRACKER_TURNED_ON_ABOUT), switch.about), getFunc = Get, setFunc = Set }
 end
 
--- Tabs to track and Characters to track (2026.12.11.03) ------------------------------------------
+-- Tabs to track and Characters to track
 -- What each tab reads, for the checkbox tips (Data/Views.lua `reads` is the list the code uses).
 local READS = {
     overview = GetString(SI_FURYSCHARACTERTRACKER_NOTHING_OF_ITS_OWN_A_COLUMN),
@@ -150,8 +150,8 @@ local function OnPanelClosed(panel)
         GetString(SI_LIBFURY_THEME_RELOAD_NOW), function() ReloadUI("ingame") end)
 end
 
--- 1.9.6: every feature sits in its own box that opens and closes. 1.9.10: the shared file does
--- it (LibFury, T.Boxes) and sorts the boxes A to Z.
+-- Every feature sits in its own box that opens and closes. The shared file does it (LibFury, T.Boxes)
+-- and sorts the boxes A to Z.
 local function Boxes(options)
     return CT.Theme.Boxes(options)
 end
@@ -175,7 +175,7 @@ function Settings:Build()
           func = function() CT.Walkthrough:Show() end },
         { type = "button", name = GetString(SI_FURYSCHARACTERTRACKER_OPEN_THE_BOARD), width = "half", tooltip = GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT),
           func = function() CT.Window:Show() end },
-        -- 1.9.27: "on" while at least one of its switches is on.
+        -- "on" while at least one of its switches is on.
         { type = "header", name = GetString(SI_FURYSCHARACTERTRACKER_ALERTS_WHILE_YOU_PLAY), tip = GetString(SI_FURYSCHARACTERTRACKER_CHAT_LINES_WHEN_RESEARCH_FINISHES_OR),
           state = function()
               for _, switch in ipairs(CT.TEXT.SWITCHES) do
@@ -188,7 +188,7 @@ function Settings:Build()
     for _, switch in ipairs(CT.TEXT.SWITCHES) do
         if switch.field == "openAtLogin" then boardSwitches[#boardSwitches + 1] = Checkbox(switch) else options[#options + 1] = Checkbox(switch) end
     end
-    options[#options + 1] = CT.Theme.ChatLines("alerts", GetString(SI_FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE))   -- 2026.12.11
+    options[#options + 1] = CT.Theme.ChatLines("alerts", GetString(SI_FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE))
     local rest = {
         { type = "header", name = GetString(SI_FURYSCHARACTERTRACKER_BOARD), tip = GetString(SI_FURYSCHARACTERTRACKER_OPENING_THE_BOARD_AT_LOGIN_AND) },
         boardSwitches[1],
@@ -218,20 +218,20 @@ function Settings:Build()
     for _, option in ipairs(rest) do options[#options + 1] = option end
     for _, option in ipairs(TabOptions()) do options[#options + 1] = option end
     for _, option in ipairs(CharacterOptions()) do options[#options + 1] = option end
-    -- 1.9.27: with Fury's Command Center installed, a box that says where this addon's tiles are set.
+    -- With Fury's Command Center installed, a box that says where this addon's tiles are set.
     if FurysCommandCenter then
         options[#options + 1] = { type = "header", name = GetString(SI_LIBFURY_W_COMMAND_CENTER_TILES), tip = GetString(SI_FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE) }
         options[#options + 1] = { type = "description",
             text = GetString(SI_FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2) }
     end
-    for _, o in ipairs(CT.Theme.ChatOptions()) do options[#options + 1] = o end   -- 2026.12.11: Chat messages
-    for _, o in ipairs(CT.Theme.ThemeOptions()) do options[#options + 1] = o end   -- 2026.12.19: Theme (Fury's theme / ESO theme)
-    options = Boxes(options)   -- 1.9.6: each feature in its own box
-    CT.Theme.MoreOptions(options)   -- 1.5.7: the other Fury addons, at the very end (open)
+    for _, o in ipairs(CT.Theme.ChatOptions()) do options[#options + 1] = o end   -- Chat messages
+    for _, o in ipairs(CT.Theme.ThemeOptions()) do options[#options + 1] = o end   -- Theme (Fury's theme / ESO theme)
+    options = Boxes(options)   -- each feature in its own box
+    CT.Theme.MoreOptions(options)   -- the other Fury addons, at the very end (open)
     self.panel = LAM:RegisterAddonPanel("FurysCharacterTracker_Settings", panel)
     LAM:RegisterOptionControls("FurysCharacterTracker_Settings", options)
     CALLBACK_MANAGER:RegisterCallback("LAM-PanelClosed", OnPanelClosed)
-    CT.Theme.StylePanel(self.panel)   -- 1.9.10: glyph and Prose Antique title
+    CT.Theme.StylePanel(self.panel)   -- glyph and Prose Antique title
 end
 
 function Settings:Open()

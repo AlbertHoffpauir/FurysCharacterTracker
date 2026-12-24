@@ -9,8 +9,8 @@ local function Rank(c, line)
     return math.min((c.lines or {})[line.name] or 0, line.max)
 end
 
--- 2026.12.19.01: a line's English name is the key its rank is saved under and what the Excel export
--- writes, so it stays. This gives the name for the screen; an unknown name comes back as it is.
+-- A line's English name is the key its rank is saved under and what the Excel export writes, so it
+-- stays. This gives the name for the screen; an unknown name comes back as it is.
 local LINE_IDS = {
     ["Two Handed"] = SI_FURYSCHARACTERTRACKER_LINE_TWO_HANDED, ["One Hand and Shield"] = SI_FURYSCHARACTERTRACKER_LINE_ONE_HAND_AND_SHIELD,
     ["Dual Wield"] = SI_FURYSCHARACTERTRACKER_LINE_DUAL_WIELD, ["Bow"] = SI_FURYSCHARACTERTRACKER_BOW,
@@ -76,7 +76,7 @@ columns[#columns + 1] = {
     head = GetString(SI_FURYSCHARACTERTRACKER_UNASSIGNED_SKILL_POINTS_THIS_CHARACTER_HAS),
     tip = function(e) return (e.c.unspent or 0) == 0 and (GetString(SI_FURYSCHARACTERTRACKER_EVERY_SKILL_POINT_IS_SPENT)) or (e.c.unspent == 1 and GetString(SI_FURYSCHARACTERTRACKER_N1_SKILL_POINT_WAITING_TO_BE_SPENT) or string.format(GetString(SI_FURYSCHARACTERTRACKER_N_SKILL_POINTS_WAITING_TO_BE_SPENT), e.c.unspent)) end }
 
--- Game only ---------------------------------------------------------------------------------
+-- Game only
 
 -- Skill lines on the board: current rank, 0 if not discovered. Vampire and Werewolf vanish from
 -- the skill list when cured, so those keep the best rank ever seen.

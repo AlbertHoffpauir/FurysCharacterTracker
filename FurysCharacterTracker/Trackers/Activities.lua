@@ -1,10 +1,6 @@
 -- shared
 -- Daily and weekly things outside crafting: the once-a-day reward of the dungeon finder,
 -- battlegrounds and Tales of Tribute, trial quests handed in, and the account's Challenges.
---   c.rewardAt = { dungeon =, battleground =, tribute = }   when each daily reward can be earned again
---                                                           (0 = it is waiting now)
---   c.trials = { "when;quest name", ... }                   trial quests handed in, newest last
---   account.challenges = { daily = "done;total;resets at", weekly = "..." }
 local CT = FurysCharacterTracker
 local U = CT.Util
 
@@ -37,7 +33,7 @@ local function RecentTrials(c, now)
     return list
 end
 
--- 2026.12.19.01: "daily" and "weekly" are keys of the saved data; these are the words for the screen.
+-- "daily" and "weekly" are keys of the saved data; these are the words for the screen.
 local KIND_TEXT = { daily = SI_FURYSCHARACTERTRACKER_KIND_DAILY, weekly = SI_FURYSCHARACTERTRACKER_KIND_WEEKLY }
 
 -- The account's Challenges as text for the Daily tab's top line, or nil when never read.
@@ -77,7 +73,7 @@ local function RewardColumn(def)
              end }
 end
 
--- Game only ---------------------------------------------------------------------------------
+-- Game only
 
 local function Read(c, account)
     local now = GetTimeStamp()

@@ -16,13 +16,13 @@ end
 
 -- "Sat 03:15 PM"
 function U.DayTime(timestamp)
-    -- 1.9.10: in the game, the clock picked in Fury's Command Center (12 or 24 hour). The offline
-    -- viewer has no Theme and keeps the 12-hour form.
+    -- In the game, the clock picked in Fury's Command Center (12 or 24 hour). The offline viewer has
+    -- no Theme and keeps the 12-hour form.
     if CT.Theme and CT.Theme.Time then return CT.Theme.OsDate("%a ", timestamp) .. CT.Theme.Time(timestamp) end
     return os.date("%a %I:%M %p", timestamp)
 end
 
--- "03:15 PM" or "15:15": 2026.12.21.05, the clock picked in Fury's Command Center, like U.DayTime.
+-- "03:15 PM" or "15:15": the clock picked in Fury's Command Center, like U.DayTime.
 function U.Clock(timestamp)
     if CT.Theme and CT.Theme.Time then return CT.Theme.Time(timestamp) end
     return os.date("%I:%M %p", timestamp)
@@ -54,8 +54,8 @@ function U.CraftName(craft)
     return CT.TEXT.CRAFTS[craft] or "?"
 end
 
--- 2026.12.19.01: the short craft names ("Smith", "Cloth") are part of column keys ("research.Smith",
--- "writ.Smith"), so they stay English in the code. This gives the text for the screen.
+-- The short craft names ("Smith", "Cloth") are part of column keys ("research.Smith", "writ.Smith"),
+-- so they stay English in the code. This gives the text for the screen.
 local CRAFT_SHORT_IDS = { Smith = SI_FURYSCHARACTERTRACKER_SMITH, Cloth = SI_FURYSCHARACTERTRACKER_CLOTH, Wood = SI_FURYSCHARACTERTRACKER_WOOD,
                           Jewelry = SI_FURYSCHARACTERTRACKER_JEWELRY, Alchemy = SI_FURYSCHARACTERTRACKER_ALCHEMY, Enchant = SI_FURYSCHARACTERTRACKER_ENCHANT, Provis = SI_FURYSCHARACTERTRACKER_PROVIS }
 function U.CraftShort(short)
@@ -135,10 +135,8 @@ function U.Clean(text)
     return (tostring(text or ""):gsub("[|;\n]", " "))
 end
 
--- 1.9.9: one walk over the character's finished quests per login, shared by every tracker that
--- needs it (companion intro quests, writ certification). Before, each walked the whole list itself.
--- A tracker registers what it wants to see with CT.OnQuestWalk when its file loads, and calls
--- CT.WalkQuests() the first time it needs the answer.
+-- One walk over the character's finished quests per login, shared by every tracker that needs it
+-- (companion intro quests, writ certification). Before, each walked the whole list itself.
 local questVisitors, questsWalked = {}, false
 
 function CT.OnQuestWalk(visit)

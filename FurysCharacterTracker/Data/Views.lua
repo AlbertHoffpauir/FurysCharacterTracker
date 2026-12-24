@@ -1,11 +1,6 @@
 -- shared
 -- The tabs of the board. Each names its columns by key; the columns themselves are made by the
 -- files in Trackers/. To show a column on a tab, add its key here.
---   live      the tab shows timers, so it redraws once a minute while it is open
---   totals    label of the bottom row when it adds up instead of counting maxed characters
---   reads     the parts (CT.Track ids) this tab needs. 2026.12.11.03: a part is read only while a
---             tab that reads it is on (Settings > Tabs to track); see CT.Trackers.Reading.
---   summary   function(data, now) -> a line for the top of the tab (and its hover text), instead of the usual one
 local CT = FurysCharacterTracker
 
 local function Lines(groupId, ...)
@@ -65,16 +60,16 @@ CT.VIEWS = {
 CT.VIEW_BY_ID = {}
 for _, view in ipairs(CT.VIEWS) do CT.VIEW_BY_ID[view.id] = view end
 
--- 2026.12.21.08 (one-product review, C2): with Armory Toolset installed the Class tab also shows each
--- character's Armory build (the manifest loads that addon first when it is there).
+-- With Armory Toolset installed the Class tab also shows each character's Armory build (the manifest
+-- loads that addon first when it is there).
 if rawget(_G, "FurysArmory") then
     for _, view in ipairs(CT.VIEWS) do
         if view.id == "class" then
             for i, key in ipairs(view.columns) do
                 if key == "classBuild" then table.insert(view.columns, i + 1, "armoryBuild") break end
             end
-            -- 2026.12.21.10 (Albert "yes"): Race, Alliance and Build give room to Armory build and Other class lines
-            -- 2026.12.21.11 (Albert: Armory build took more than its share): Armory build and Maxed trimmed
+            -- Race, Alliance and Build give room to Armory build and Other class lines Armory build
+            -- and Maxed trimmed
             view.widths = { race = 76, alliance = 104, classBuild = 74, armoryBuild = 168, classMaxed = 46, classOther = 198 }
         end
     end

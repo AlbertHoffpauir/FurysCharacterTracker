@@ -3,9 +3,6 @@
 -- swapped for another class's. Other lines it has trained are kept too. Saved one text per line:
 --   c.classLines = { "skill line id|line name|rank|class id|class name|state", ... }
 -- state: "a" one of the three in use, "t" being trained, "" trained earlier and not in use.
--- Class mastery is not kept as a line: it is not earned or ranked, it simply comes with using all
--- three of your own class's lines, so the board only says which build was picked (pure class or
--- subclassing). 1.5.0 to 1.5.3 saved it with state "m"; those rows are skipped.
 local CT = FurysCharacterTracker
 local U = CT.Util
 local MAX = CT.CLASS_LINE_MAX
@@ -74,8 +71,8 @@ local function LineColumn(index)
              end }
 end
 
--- 2026.12.21.08 (one-product review, C2): for other Fury addons. Every character of the logged-in account
--- with the class skill lines saved for it: { { id = "<character id>", name = "...", lines = { [lineId] = rank } } }.
+-- For other Fury addons. Every character of the logged-in account with the class skill lines saved for
+-- it: { { id = "<character id>", name = "...", lines = { [lineId] = rank } } }.
 function CT.ClassLineIds()
     local out = {}
     for id, c in pairs((CT.sv and CT.sv.characters) or {}) do

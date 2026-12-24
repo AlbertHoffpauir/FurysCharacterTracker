@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.23.01
+- Nothing changes in game. The comments in the code were shortened and tidied; the longer explanations moved to docs/CODE-NOTES.md on GitHub.
+
 ## 2026.12.22.01
 - Your characters now come from the one list every Fury addon shares (LibFury). Nothing looks different and your saved data is untouched.
 
