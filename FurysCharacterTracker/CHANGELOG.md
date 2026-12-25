@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.25.01
+- New **Start here** guide: 6 steps in plain words instead of 10, about 2 minutes. Each step has one idea, the real switches with a short line under each, and a button to try things. Dots show where you are, and Skip goes to the last step. The last step shows what is on and what is off. Nothing was removed: what left the guide is still in the settings.
+
 ## 2026.12.24.05
 - Windows tools: Turn On Auto Export now starts the helper from a scheduled task you can see in Task Scheduler ("Fury's Character Toolset Auto Export") instead of a hidden file in the Windows Startup folder. Turning it on or off also removes that old Startup file. If you use Auto Export, double-click Turn On Auto Export.cmd once to switch over. Nothing changes in game.
 

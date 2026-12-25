@@ -38,26 +38,22 @@ Das ist alles. Ab jetzt aktualisiert sich die Tafel von selbst, während du spie
 
 ## Die Anleitung „Hier starten“
 
-Hier starten ist eine kurze Tour, die dich Schritt für Schritt durch das Addon führt. Jeder Schritt hat eine Idee und ein paar Zeilen zum Lesen. Manche Schritte haben echte Schalter und Knöpfe, sodass du Dinge unterwegs ausprobieren kannst. Was du in der Anleitung einstellst, ist wirklich eingestellt.
+Hier starten ist eine kurze Anleitung mit den echten Schaltern des Addons. Was du in der Anleitung einstellst, ist wirklich eingestellt. Sie hat 6 Schritte und dauert etwa 2 Minuten.
 
 - Sie öffnet sich von selbst, wenn du die Tafel zum ersten Mal öffnest.
-- Du kannst jederzeit **Zurück**, **Weiter** oder **Überspringen** wählen.
+- **Zurück**, **Weiter** und **Überspringen** sind unten. **Überspringen** führt zum letzten Schritt. Klicke einen Punkt an, um zu einem Schritt zu springen.
 - Nichts schaltet sich von selbst ein. Manche Schalter sind als **(empfohlen)** markiert, als guter erster Versuch, aber jeder bleibt aus, bis du ihn anklickst.
-- Der letzte Schritt listet auf, was ein- und was ausgeschaltet ist.
+- Der letzte Schritt zeigt, was an und was aus ist.
 - Noch einmal? Klicke **Hier starten** in der Titelleiste der Tafel, oder gib `/fct start` ein.
 
-Die zehn Schritte:
+Die 6 Schritte:
 
-1. **Willkommen**: was das Addon tut.
-2. **Tafel öffnen**: `/fct`, der Knopf oder eine Taste.
-3. **Die Tafel füllen**: einmal auf jedem Charakter einloggen.
-4. **Was ist heute noch zu tun?**: der Reiter Täglich, mit einem Knopf, der ihn öffnet.
-5. **So liest du die Tafel**: was die Farben bedeuten.
-6. **Finden und sortieren**: das Feld Suchen, Sortieren und die Details eines Charakters.
-7. **Mach sie zu deiner**: Notizen, deine eigene Reihenfolge und deine Wahl auf dem Reiter Rollen & Ausrüstung.
-8. **Lass es dir Bescheid sagen**: die zwei Meldungen, die Zusammenfassung beim Einloggen, Tafel beim Einloggen öffnen und wie viele Chatzeilen du bekommst.
-9. **Extras**: Analysetimer, die Prahlkarte und wo du den Rest findest.
-10. **Alles bereit**: was ein- und was ausgeschaltet ist, mit Knöpfen zur Tafel, zu den Einstellungen und zur einseitigen Anleitung.
+1. **Willkommen bei Fury's Character Toolset**: Alle deine Charaktere auf einer Tafel. Sieh, wer noch Schriebe offen hat und wessen Analyse fertig ist.
+2. **Öffnen und füllen**: Die Tafel ist das Fenster mit allen deinen Charakteren.
+3. **Was ist heute noch zu tun?**: Das beantwortet der Reiter Täglich. Jede Zeile ist ein Charakter.
+4. **Lesen, sortieren, anpassen**: Farben sagen dir, was fertig ist. Mit ein, zwei Klicks findest du, was du brauchst.
+5. **Lass es dir Bescheid sagen**: Das Addon kann eine Chatzeile schreiben, wenn etwas fertig ist.
+6. **Alles bereit**: Gut gemacht. Das hast du eingeschaltet.
 
 ## So öffnest du die Tafel
 

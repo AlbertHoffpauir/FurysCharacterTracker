@@ -38,26 +38,22 @@ Eso es todo. A partir de ahora el tablero se actualiza solo mientras juegas.
 
 ## La guía Empieza aquí
 
-Empieza aquí es un recorrido corto que te enseña el addon paso a paso. Cada paso tiene una idea y unas pocas líneas que leer. Algunos pasos tienen interruptores y botones reales, para que pruebes cosas sobre la marcha. Lo que ajustas en la guía queda ajustado de verdad.
+Empieza aquí es una guía corta con los interruptores reales del addon. Lo que ajustas en la guía queda ajustado de verdad. Tiene 6 pasos y lleva unos 2 minutos.
 
 - Se abre sola la primera vez que abres el tablero.
-- Puedes ir **Atrás**, **Siguiente** o **Saltar** en cualquier momento.
+- **Atrás**, **Siguiente** y **Saltar** están abajo. **Saltar** lleva al último paso. Haz clic en un punto para ir a cualquier paso.
 - Nada se activa solo. Algunos interruptores llevan la marca **(recomendado)** como buen primer intento, pero cada uno sigue desactivado hasta que haces clic en él.
-- El último paso enumera lo que está activado y lo que está desactivado.
+- El último paso muestra qué está activado y qué no.
 - ¿Otra vez? Haz clic en **Empieza aquí** en la barra de título del tablero, o escribe `/fct start`.
 
-Los diez pasos:
+Los 6 pasos:
 
-1. **Bienvenida**: qué hace el addon.
-2. **Abrir el tablero**: `/fct`, el botón o una tecla.
-3. **Llenar el tablero**: inicia sesión una vez con cada personaje.
-4. **¿Qué queda por hacer hoy?**: la pestaña Diario, con un botón que la abre.
-5. **Cómo leer el tablero**: qué significan los colores.
-6. **Buscar y ordenar**: la casilla Buscar, la ordenación y los detalles de un personaje.
-7. **Hazlo tuyo**: notas, tu propio orden de filas y tus elecciones en la pestaña Roles y equipo.
-8. **Deja que te avise**: los dos avisos, el resumen al iniciar sesión, abrir el tablero al iniciar sesión y cuántas líneas de chat recibes.
-9. **Extras**: los temporizadores de investigación, la tarjeta para presumir y dónde está lo demás.
-10. **Todo listo**: lo que está activado y desactivado, con botones al tablero, a los ajustes y a la guía de una página.
+1. **Te damos la bienvenida a Fury's Character Toolset**: Todos tus personajes en un solo tablero. Mira quién tiene encargos por hacer y qué investigación ha terminado.
+2. **Ábrelo y llénalo**: El tablero es la ventana con todos tus personajes.
+3. **¿Qué queda por hacer hoy?**: La pestaña Diario lo responde. Cada fila es un personaje.
+4. **Léelo, ordénalo, hazlo tuyo**: Los colores te dicen qué está hecho. Con uno o dos clics encuentras lo que necesitas.
+5. **Deja que te avise**: El addon puede escribir una línea en el chat cuando algo está listo.
+6. **Todo listo**: Buen trabajo. Esto es lo que has activado.
 
 ## Cómo abrir el tablero
 

@@ -41,26 +41,22 @@ All your characters, on every account on this PC, on one board. See who still ha
 [SIZE="4"][FONT="Georgia"][COLOR="#5CC2FF"][B]Everything else[/B][/COLOR][/FONT][/SIZE]
 [IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/divider.png[/IMG]
 [B]The Start here guide[/B]
-[SPOILER]Start here is a short tour, one step at a time. Each step has one subject and a few short lines. Most steps have a real switch or a button, so you try things as you read. What you set in the guide is really set.
+[SPOILER]Start here is a short guide with the addon's real switches in it. What you set in the guide is really set. It has 6 steps and takes about 2 minutes.
 [LIST]
 [*]It opens by itself the first time you open the board.
-[*]You can go [B]Back[/B], [B]Next[/B] or [B]Skip[/B] at any time.
+[*][B]Back[/B], [B]Next[/B] and [B]Skip[/B] are at the bottom. [B]Skip[/B] goes to the last step. Click a dot to jump to any step.
 [*]Nothing turns on by itself. Some switches are tagged [B](suggested)[/B] as a good first try, but each one stays off until you click it.
-[*]The last step lists what is on and what is off.
+[*]The last step shows what is on and what is off.
 [*]Want it again? Click [B]Start here[/B] in the board's title bar, or type [FONT="Courier New"][B]/fct start[/B][/FONT].
 [/LIST]
-The ten steps:
+The 6 steps:
 [LIST=1]
-[*][B]Welcome[/B]: what the addon does.
-[*][B]Open the board[/B]: [FONT="Courier New"][B]/fct[/B][/FONT], the button, or a key.
-[*][B]Fill the board[/B]: log in on each character once.
-[*][B]What is left to do today?[/B]: the Daily tab, with a button that opens it.
-[*][B]How to read the board[/B]: what the colors mean.
-[*][B]Find and sort[/B]: the Search box, sorting, and a character's details.
-[*][B]Make it yours[/B]: notes, your own row order, and your picks on the Roles & gear tab.
-[*][B]Let it tell you[/B]: the two alerts, the summary at login, opening the board at login, and how many chat lines you get.
-[*][B]Extras[/B]: research timers, the brag card, and where to find the rest.
-[*][B]You're all set[/B]: what is on and what is off, with buttons to the board, the settings and the one-page guide.
+[*][B]Welcome to Fury's Character Toolset[/B]: All your characters on one board. See who has writs to do and whose research is done.
+[*][B]Open it and fill it[/B]: The board is the window with all your characters on it.
+[*][B]What is left to do today?[/B]: The Daily tab answers that. Each row is one character.
+[*][B]Read it, sort it, make it yours[/B]: Colors tell you what is done. A click or two finds what you need.
+[*][B]Let it tell you[/B]: The addon can write a chat line when something is ready.
+[*][B]You're set[/B]: Good work. Here is what you turned on.
 [/LIST][/SPOILER]
 [B]Every feature[/B]
 [SPOILER][COLOR="#5CC2FF"][B]The buttons under the board[/B][/COLOR]

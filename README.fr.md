@@ -38,26 +38,22 @@ C'est tout. À partir de maintenant, le tableau se met à jour tout seul pendant
 
 ## Le guide « Commencer ici »
 
-Commencer ici est une courte visite qui vous présente l'addon une étape à la fois. Chaque étape a une idée et quelques lignes à lire. Certaines étapes ont de vrais interrupteurs et boutons, pour essayer au fur et à mesure. Ce que vous réglez dans le guide est vraiment réglé.
+Commencer ici est un petit guide avec les vrais interrupteurs de l'addon. Ce que vous réglez dans le guide est vraiment réglé. Il a 6 étapes et prend environ 2 minutes.
 
 - Il s'ouvre tout seul la première fois que vous ouvrez le tableau.
-- Vous pouvez faire **Retour**, **Suivant** ou **Passer** à tout moment.
+- **Retour**, **Suivant** et **Passer** sont en bas. **Passer** mène à la dernière étape. Cliquez sur un point pour aller à une étape.
 - Rien ne s'active tout seul. Certains interrupteurs sont marqués **(suggéré)** comme un bon premier essai, mais chacun reste désactivé jusqu'à ce que vous cliquiez dessus.
-- La dernière étape liste ce qui est activé et ce qui est désactivé.
+- La dernière étape montre ce qui est activé et ce qui ne l'est pas.
 - Vous le voulez encore ? Cliquez sur **Commencer ici** dans la barre de titre du tableau, ou tapez `/fct start`.
 
-Les dix étapes :
+Les 6 étapes :
 
-1. **Bienvenue** : ce que fait l'addon.
-2. **Ouvrir le tableau** : `/fct`, le bouton ou une touche.
-3. **Remplir le tableau** : connectez-vous une fois sur chaque personnage.
-4. **Que reste-t-il à faire aujourd'hui ?** : l'onglet Quotidien, avec un bouton qui l'ouvre.
-5. **Comment lire le tableau** : ce que signifient les couleurs.
-6. **Trouver et trier** : la case Rechercher, le tri et les détails d'un personnage.
-7. **Faites-le vôtre** : les notes, votre propre ordre des lignes et vos choix dans l'onglet Rôles et équipement.
-8. **Laissez-le vous prévenir** : les deux alertes, le résumé à la connexion, l'ouverture du tableau à la connexion et le nombre de lignes de chat.
-9. **Bonus** : les minuteurs de recherche, le palmarès et où trouver le reste.
-10. **Tout est prêt** : ce qui est activé et désactivé, avec des boutons vers le tableau, les réglages et le guide en une page.
+1. **Bienvenue dans Fury's Character Toolset** : Tous vos personnages sur un seul tableau. Voyez qui a des commandes à faire et quelle recherche est terminée.
+2. **Ouvrez-le et remplissez-le** : Le tableau est la fenêtre avec tous vos personnages.
+3. **Que reste-t-il à faire aujourd'hui ?** : L'onglet Quotidien y répond. Chaque ligne est un personnage.
+4. **Lisez-le, triez-le, faites-en le vôtre** : Les couleurs vous disent ce qui est fini. Un clic ou deux suffisent pour trouver ce qu'il vous faut.
+5. **Laissez-le vous prévenir** : L'addon peut écrire une ligne dans le chat quand quelque chose est prêt.
+6. **C'est prêt** : Bravo. Voici ce que vous avez activé.
 
 ## Comment ouvrir le tableau
 

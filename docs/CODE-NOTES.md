@@ -399,15 +399,13 @@ The walk is shared with the companion tracker (CT.WalkQuests in Core/Util.lua).
 Above `local CT = FurysCharacterTracker`:
 
 ```text
-Start here is a first-time walkthrough (LibFury): one step at a time with the
-real switches in it. It opens by itself with the board the first time on a new install; the
-Start here button on the board, the settings page and /fct start bring it back. The one-page
-guide it replaced is still there, as "How the board works" (last step, and /fct guide).
-Rewritten in plain words, one idea per step, every feature covered. The switches
-and buttons stay in the steps so you try things while you read.
-Rebuilt after the review. The Daily tab, the Search box, notes and picks get a step;
-"What each tab shows", "Pick what to track" and "Windows tools" became pointer lines; alerts and
-login are one step; the last step lists what is on and what is off.
+Start here in LibFury's guide window (opts.dots, T.Guide): short steps, one big idea each, at most six real
+switches with a plain line under each (hint), and a recap with three things to remember on the last step. It opens
+with the board the first time on a new install, with the Start here button, the settings page and /fct start.
+Every switch reads and writes the same saved setting as the settings page; nothing turns itself on, and (suggested)
+is only a word. T.Guide is made with the theme, so the file-level G is filled in when the guide is first shown.
+The color words on the reading step have a second text for the Plain ESO theme (ids ending in _ESO).
+"How the board works" (last step, /fct guide) is a page of its own.
 ```
 
 ## UI/Window.lua

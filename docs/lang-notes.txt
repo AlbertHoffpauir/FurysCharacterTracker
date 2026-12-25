@@ -656,32 +656,9 @@ SI_FURYSCHARACTERTRACKER_CLICK_TO_SORT_BY_THIS_COLUMN_2	column header tooltip | 
 SI_FURYSCHARACTERTRACKER_TYPE_PART_OF_A_CHARACTER_CRAFT	search box tooltip | no limit | Research timers filter
 SI_FURYSCHARACTERTRACKER_AMBER_NEEDS_YOU_DONE_OR_IDLE	legend line under the Research timers list | one line, ~90 chars | crafting research timers
 SI_FURYSCHARACTERTRACKER_NOTHING_FITS_THE_SEARCH	summary line under the Research timers list | one line | search filter
-SI_FURYSCHARACTERTRACKER_THIS_GUIDE_TAKES_ABOUT_TWO_MINUTES	guide note text (first page) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_HALFWAY_THERE_EVERYTHING_FROM_HERE_ON	guide note text (middle page) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_THAT_S_THE_WHOLE_TOUR_EVERYTHING	guide note text (last page) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_WELCOME_TO_FURY_S_CHARACTER_TRACKER	guide page title | one line, ~40 chars | setup guide welcome
-SI_FURYSCHARACTERTRACKER_N1_TYPE_FCT_IN_CHAT_AND	guide step line | no limit | open the board, slash command
 SI_FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_NEXT_TO	LAM button tooltip | long, wraps | open the board
-SI_FURYSCHARACTERTRACKER_HOW_TO_READ_THE_BOARD	guide page title | one line, ~40 chars | reading the board
-SI_FURYSCHARACTERTRACKER_EACH_ROW_IS_ONE_CHARACTER_EACH	guide intro text | long, wraps | reading the board, tab names
-SI_FURYSCHARACTERTRACKER_N1_A_VIOLET_TILE_MEANS_IT	guide step line | no limit | board colors
-SI_FURYSCHARACTERTRACKER_N2_A_BAR_BEHIND_A_NUMBER	guide step line | no limit | board progress bars
-SI_FURYSCHARACTERTRACKER_N3_A_DIM_DASH_MEANS_NOT	guide step line | no limit | board colors
-SI_FURYSCHARACTERTRACKER_N4_BLUE_MEANS_SOMETHING_YOU_PICKED	guide step line | no limit | board colors
-SI_FURYSCHARACTERTRACKER_N5_AMBER_MEANS_SOMETHING_IS_WAITING	guide step line | no limit | board colors
-SI_FURYSCHARACTERTRACKER_STUCK_ON_WHAT_SOMETHING_MEANS_REST	guide text line | no limit | tooltips
-SI_FURYSCHARACTERTRACKER_CHAT_LINES_PICK_NONE_IF_YOU	guide description | long, wraps | chat alerts
-SI_FURYSCHARACTERTRACKER_ONE_CHAT_LINE_WITH_EVERYTHING_THAT	guide description | long, wraps | login summary chat line
-SI_FURYSCHARACTERTRACKER_THE_BOARD_POPS_UP_BY_ITSELF	guide description | long, wraps | open board at login
-SI_FURYSCHARACTERTRACKER_RESEARCH_TIMERS_EVERY_RESEARCH_IN_PROGRESS	guide description | long, wraps | Research timers window
-SI_FURYSCHARACTERTRACKER_SHOW_RESEARCH_TIMERS	LAM button in guide | ~30 chars, cut off | Research timers window
-SI_FURYSCHARACTERTRACKER_OPENS_THE_RESEARCH_TIMERS_WINDOW_ALSO	tooltip: Show research timers button, setup guide | long, wraps | research timers, slash command
-SI_FURYSCHARACTERTRACKER_BRAG_CARD_YOUR_BEST_NUMBERS_ON	text in setup guide (board tools step) | long, wraps | brag card summary screen
-SI_FURYSCHARACTERTRACKER_SHOW_THE_BRAG_CARD	button in the setup guide, full width | ~30 chars, cut off if longer | brag card summary screen
-SI_FURYSCHARACTERTRACKER_OPENS_THE_BRAG_CARD_ALSO_FCT	tooltip: Show the brag card button, setup guide | long, wraps | brag card, slash command
-SI_FURYSCHARACTERTRACKER_OPENS_CHARACTER_TRACKER_SETTINGS_WHERE_EVERY	tooltip: Open settings button, setup guide | long, wraps | addon settings, slash command
 SI_FURYSCHARACTERTRACKER_ONE_PAGE_ON_READING_THE_BOARD	tooltip: How the board works button, setup guide | long, wraps | board help page, slash command
-SI_FURYSCHARACTERTRACKER_WANT_THIS_GUIDE_AGAIN_LATER_CLICK	last-step text in setup guide; Start here = title bar button | long, wraps | reopen the guide
 SI_FURYSCHARACTERTRACKER_FURY_S_CHARACTER_TRACKER_START_HERE	title bar of the setup guide window | one line, ~45 chars | setup walkthrough
 SI_FURYSCHARACTERTRACKER_ACCOUNT_YOU	entry of the account drop-down, %s = your own account name | short | account picker
 SI_FURYSCHARACTERTRACKER_NONE	right-click menu item, empty choice for a manual field | short, ~20 chars | character roster fields
@@ -738,55 +715,56 @@ SI_FURYSCHARACTERTRACKER_KIND_DAILY	kind word inserted into endeavor lines | sho
 SI_FURYSCHARACTERTRACKER_KIND_WEEKLY	kind word inserted into endeavor lines | short | weekly endeavors
 SI_FURYSCHARACTERTRACKER_LEGEND_ESO	legend line under the board in the ESO theme, %s = color codes, keep all four in order | one line, ~200 chars, wraps | board colors (ESO theme)
 SI_FURYSCHARACTERTRACKER_TILE_LINE_ESO	guide text line in the Start here guide, ESO theme | wraps | reading the board (ESO theme)
-SI_FURYSCHARACTERTRACKER_N1_LIGHT_TILE_ESO	guide step line, ESO theme | no limit | board colors (ESO theme)
-SI_FURYSCHARACTERTRACKER_N4_WHITE_ESO	guide step line, ESO theme | no limit | board colors (ESO theme)
 SI_FURYSCHARACTERTRACKER_RESEARCH_DONE_BATCH	chat + inbox line; <<1>> count (2 or more), <<2>> character names | one line | research finished
 SI_FURYSCHARACTERTRACKER_RIDING_READY_BATCH	chat + inbox line; <<1>> count (2 or more), <<2>> character names | one line | riding lesson ready
-SI_FURYSCHARACTERTRACKER_SH_WELCOME_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_WELCOME_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_WELCOME_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_WELCOME_3	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_OPEN_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_OPEN_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_OPEN_KEY	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FILL_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FILL_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FILL_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FILL_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FILL_3	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_SH_FILL_UNREAD	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_SH_DAILY_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DAILY_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_SH_DAILY_BUTTON	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_SH_DAILY_BUTTON_TIP	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DAILY_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DAILY_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DAILY_3	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DAILY_4	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DAILY_5	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FIND_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FIND_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FIND_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FIND_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_FIND_3	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_YOURS_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_YOURS_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_YOURS_1	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_YOURS_2	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_YOURS_2_ESO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_SH_YOURS_BUTTON	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_SH_YOURS_BUTTON_TIP	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_YOURS_MORE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_SH_TELL_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_TELL_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_EXTRAS_TITLE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_EXTRAS_INTRO	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_EXTRAS_TABS	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_EXTRAS_ACCOUNTS	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_EXTRAS_COPY	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_EXTRAS_TOOLS	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DONE_ON	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DONE_OFF	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DONE_NOTHING	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
-SI_FURYSCHARACTERTRACKER_SH_DONE_NOTE	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
 SI_FURYSCHARACTERTRACKER_SH_ACCOUNTS_GAME	Start here guide (UI/Walkthrough.lua) | long, wraps | setup guide
+SI_FURYSCHARACTERTRACKER_SH1_IDEA	Start here guide, big line under the step's title | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH1_2_1	Start here guide, numbered line after In this guide you will: starts with a verb | one line | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH1_2_2	Start here guide, numbered line after In this guide you will: starts with a verb | one line | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH1_2_3	Start here guide, numbered line after In this guide you will: starts with a verb | one line | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH1_2_4	Start here guide, numbered line after In this guide you will: starts with a verb | one line | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH1_2_5	Start here guide, numbered line after In this guide you will: starts with a verb | one line | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH1_3	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH2_TITLE	Start here guide, step title | ~40 chars | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH2_IDEA	Start here guide, big line under the step's title | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH2_1	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH2_2_1	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH2_2_2	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH2_2_3	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH3_IDEA	Start here guide, big line under the step's title | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH3_1	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH3_2_1	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH3_2_2	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH3_2_3	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_TITLE	Start here guide, step title | ~40 chars | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_IDEA	Start here guide, big line under the step's title | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_1_1	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_1_1_ESO	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_1_2	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_1_3	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_1_4	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_1_4_ESO	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_2	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_3_1	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_3_2	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_3_3	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_4	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH4_4_ESO	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH5_IDEA	Start here guide, big line under the step's title | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH5_1	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH5_2	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH5_3	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH5_4	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH6_2	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH6_3_1	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH6_3_2	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH6_4	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH6_5	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
+SI_FURYSCHARACTERTRACKER_SH6_6	Start here guide, plain line, or the small line under a control | wraps | plain words a child can read, short sentences
