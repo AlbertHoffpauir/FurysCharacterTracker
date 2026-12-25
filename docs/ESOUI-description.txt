@@ -49,15 +49,19 @@ All your characters, on every account on this PC, on one board. See who still ha
 [*]The last step shows what is on and what is off.
 [*]Want it again? Click [B]Start here[/B] in the board's title bar, or type [FONT="Courier New"][B]/fct start[/B][/FONT].
 [/LIST]
-The 6 steps:
-[LIST=1]
-[*][B]Welcome to Fury's Character Toolset[/B]: All your characters on one board. See who has writs to do and whose research is done.
-[*][B]Open it and fill it[/B]: The board is the window with all your characters on it.
-[*][B]What is left to do today?[/B]: The Daily tab answers that. Each row is one character.
-[*][B]Read it, sort it, make it yours[/B]: Colors tell you what is done. A click or two finds what you need.
-[*][B]Let it tell you[/B]: The addon can write a chat line when something is ready.
-[*][B]You're set[/B]: Good work. Here is what you turned on.
-[/LIST][/SPOILER]
+The 6 steps. The pictures are examples, with the suggested switches clicked on.
+[B]1. Welcome to Fury's Character Toolset[/B]
+[IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/start-1.jpg[/IMG]
+[B]2. Open it and fill it[/B]
+[IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/start-2.jpg[/IMG]
+[B]3. What is left to do today?[/B]
+[IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/start-3.jpg[/IMG]
+[B]4. Read it, sort it, make it yours[/B]
+[IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/start-4.jpg[/IMG]
+[B]5. Let it tell you[/B]
+[IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/start-5.jpg[/IMG]
+[B]6. You're set[/B]
+[IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/start-6.jpg[/IMG][/SPOILER]
 [B]Every feature[/B]
 [SPOILER][COLOR="#5CC2FF"][B]The buttons under the board[/B][/COLOR]
 [LIST]
