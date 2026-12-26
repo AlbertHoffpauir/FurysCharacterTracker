@@ -81,7 +81,7 @@ function U.Short(n)
     n = math.floor((n or 0) + 0.5)
     local sign = n < 0 and "-" or ""
     if n < 0 then n = -n end
-    if n >= 1000000 then return string.format("%s%.1fM", sign, math.floor(n / 100000) / 10) end
+    if n >= 1000000 then return CT.Theme.Fmt("%s%.1fM", sign, math.floor(n / 100000) / 10) end
     if n >= 10000 then return string.format("%s%dk", sign, math.floor(n / 1000)) end
     return sign .. LibFury.Num(n)
 end
