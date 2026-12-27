@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.26.02
+- **Weekly tab: Done stays.** A character that finished the weekly trial, the weekly arena or an Infinite Archive run went back to "-" after leaving it. Done and Started now stay until the week ends. The character that holds your account's place on the leaderboard is marked Done too, also for a run from before this update.
+
 ## 2026.12.26.01
 - **Watch the intro video** is on the first and the last step of Start here. It opens the video in your browser, and the game asks first.
 
