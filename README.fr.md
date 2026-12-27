@@ -16,6 +16,8 @@ Anciennement Fury's Character Tracker. Son dossier dans AddOns s'appelle toujour
 
 Cet addon met tous vos personnages sur un seul grand tableau. Vous voyez qui a encore des commandes à faire aujourd'hui, quelles recherches sont terminées, combien d'or chacun possède, quelles lignes de compétences sont au maximum, et bien plus. Pas besoin de vous connecter sur chaque personnage pour vérifier. Il lit tout directement dans le jeu, tout seul.
 
+**Vidéo tutoriel :** voyez comment tout fonctionne dans ma vidéo. [La regarder sur YouTube](https://youtube.com/live/-1_m0ytWAD0) (en anglais).
+
 ## Ce qu'il vous faut
 
 Il vous faut trois petites bibliothèques. Elles sont gratuites, et l'addon ne se charge pas sans elles. Cherchez chacune dans Minion et installez-la.
@@ -44,6 +46,7 @@ Commencer ici est un petit guide avec les vrais interrupteurs de l'addon. Ce que
 - **Retour**, **Suivant** et **Passer** sont en bas. **Passer** mène à la dernière étape. Cliquez sur un point pour aller à une étape.
 - Rien ne s'active tout seul. Certains interrupteurs sont marqués **(suggéré)** comme un bon premier essai, mais chacun reste désactivé jusqu'à ce que vous cliquiez dessus.
 - La dernière étape montre ce qui est activé et ce qui ne l'est pas.
+- La première et la dernière étape ont un bouton pour la vidéo d'introduction.
 - Vous le voulez encore ? Cliquez sur **Commencer ici** dans la barre de titre du tableau, ou tapez `/fct start`.
 
 Les 6 étapes :

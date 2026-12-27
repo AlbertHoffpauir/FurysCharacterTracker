@@ -16,6 +16,8 @@ Früher Fury's Character Tracker. Der Ordner in AddOns heißt weiterhin `FurysCh
 
 Dieses Addon bringt alle deine Charaktere auf eine große Tafel. Du siehst, wer heute noch Schriebe zu erledigen hat, wessen Analyse fertig ist, wie viel Gold jeder hat, welche Fertigkeitslinien maximal sind, und vieles mehr. Du musst dich nicht auf jedem Charakter einloggen, um nachzusehen. Es liest alles direkt aus dem Spiel, von selbst.
 
+**Video-Anleitung:** Sieh in meinem Video, wie alles funktioniert. [Auf YouTube ansehen](https://youtube.com/live/-1_m0ytWAD0) (Englisch).
+
 ## Was du brauchst
 
 Du brauchst drei kleine Bibliotheken. Sie sind kostenlos, und ohne sie lädt das Addon nicht. Suche in Minion nach jeder einzelnen und installiere sie.
@@ -44,6 +46,7 @@ Hier starten ist eine kurze Anleitung mit den echten Schaltern des Addons. Was d
 - **Zurück**, **Weiter** und **Überspringen** sind unten. **Überspringen** führt zum letzten Schritt. Klicke einen Punkt an, um zu einem Schritt zu springen.
 - Nichts schaltet sich von selbst ein. Manche Schalter sind als **(empfohlen)** markiert, als guter erster Versuch, aber jeder bleibt aus, bis du ihn anklickst.
 - Der letzte Schritt zeigt, was an und was aus ist.
+- Der erste und der letzte Schritt haben einen Knopf für das Einführungsvideo.
 - Noch einmal? Klicke **Hier starten** in der Titelleiste der Tafel, oder gib `/fct start` ein.
 
 Die 6 Schritte:

@@ -16,6 +16,8 @@ Antes Fury's Character Tracker. Su carpeta en AddOns sigue siendo `FurysCharacte
 
 Este addon pone todos tus personajes en un gran tablero. Puedes ver quién tiene aún encargos por hacer hoy, qué investigación ha terminado, cuánto oro tiene cada uno, qué líneas de habilidades están al máximo y mucho más. No tienes que iniciar sesión con cada personaje para comprobarlo. Lo lee todo directamente del juego, por sí solo.
 
+**Tutorial en vídeo:** mira cómo funciona todo en mi vídeo. [Verlo en YouTube](https://youtube.com/live/-1_m0ytWAD0) (en inglés).
+
 ## Lo que necesitas
 
 Necesitas tres pequeñas bibliotecas. Son gratuitas, y el addon no se carga sin ellas. Busca cada una en Minion e instálala.
@@ -44,6 +46,7 @@ Empieza aquí es una guía corta con los interruptores reales del addon. Lo que 
 - **Atrás**, **Siguiente** y **Saltar** están abajo. **Saltar** lleva al último paso. Haz clic en un punto para ir a cualquier paso.
 - Nada se activa solo. Algunos interruptores llevan la marca **(recomendado)** como buen primer intento, pero cada uno sigue desactivado hasta que haces clic en él.
 - El último paso muestra qué está activado y qué no.
+- El primer paso y el último tienen un botón para el vídeo de introducción.
 - ¿Otra vez? Haz clic en **Empieza aquí** en la barra de título del tablero, o escribe `/fct start`.
 
 Los 6 pasos:

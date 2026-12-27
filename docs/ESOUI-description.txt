@@ -12,6 +12,9 @@
 
 All your characters, on every account on this PC, on one board. See who still has writs to do today, whose research is finished and who has the gold, without logging in on each one. You never type anything in: the addon reads a character when you log in on it.
 
+[CENTER][YOUTUBE]-1_m0ytWAD0[/YOUTUBE]
+[SIZE="1"][URL="https://youtube.com/live/-1_m0ytWAD0"]Watch it on YouTube[/URL][/SIZE][/CENTER]
+
 [SIZE="4"][FONT="Georgia"][COLOR="#5CC2FF"][B]Why players use it[/B][/COLOR][/FONT][/SIZE]
 [IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/divider.png[/IMG]
 [IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/icon-people.png[/IMG] [COLOR="#A08CFF"][B]Every character on one board.[/B][/COLOR] Every account on this PC too. No typing and no setup.
@@ -47,6 +50,7 @@ All your characters, on every account on this PC, on one board. See who still ha
 [*][B]Back[/B], [B]Next[/B] and [B]Skip[/B] are at the bottom. [B]Skip[/B] goes to the last step. Click a dot to jump to any step.
 [*]Nothing turns on by itself. Some switches are tagged [B](suggested)[/B] as a good first try, but each one stays off until you click it.
 [*]The last step shows what is on and what is off.
+[*]The first and the last step have a button for the intro video.
 [*]Want it again? Click [B]Start here[/B] in the board's title bar, or type [FONT="Courier New"][B]/fct start[/B][/FONT].
 [/LIST]
 The 6 steps. The pictures are examples, with the suggested switches clicked on.

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.26.01
+- **Watch the intro video** is on the first and the last step of Start here. It opens the video in your browser, and the game asks first.
+
 ## 2026.12.25.02
 - Short numbers in the millions use your language's decimal mark (1,2M in German).
 
