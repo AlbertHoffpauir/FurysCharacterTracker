@@ -176,6 +176,7 @@ function Win:Initialize()
         label:SetColor(HEAD[1], HEAD[2], HEAD[3], 1)
         label:SetVerticalAlignment(TEXT_ALIGN_CENTER)
         label:SetWrapMode(TEXT_WRAP_MODE_ELLIPSIS)
+        label:SetMaxLineCount(1)
         label:SetMouseEnabled(true)
         label:SetHidden(true)
         self.headers[i] = label
@@ -702,7 +703,9 @@ local function ViewWidths(columns, view)
     return own
 end
 
-local function FitColumns(columns, entries)
+-- first = the label the bottom row shows under the first column. sorted = the key of the column that shows the
+-- sort arrow, which needs room for it.
+local function FitColumns(columns, entries, first, sorted)
     local measure = Win.measure
     if not measure then
         measure = WINDOW_MANAGER:CreateControl("FurysCharacterTracker_WindowMeasure", FurysCharacterTracker_Window, CT_LABEL)
@@ -716,9 +719,12 @@ local function FitColumns(columns, entries)
         text = text:gsub("|t(%d+):[^|]*|t", function(size) icons = icons + tonumber(size); return "" end)
         return measure:GetStringWidth(text) / GetUIGlobalScale() + icons
     end
-    local need, used, grows = {}, 12, {}
+    -- want = what the column is given if there is room: always its header with the sort arrow, and what its cells
+    -- hold when they are numbers.
+    local need, used, grows, want = {}, 12, {}, {}
     for i, column in ipairs(columns) do
-        need[i] = Width(T.FONT_HEADER, Board.Title(column)) + 26
+        need[i] = Width(T.FONT_HEADER, Board.Title(column)) + (column.key == sorted and 32 or 12)
+        want[i] = need[i]
         grows[i] = true
         for n, e in ipairs(entries) do
             if n > 200 then break end
@@ -731,13 +737,14 @@ local function FitColumns(columns, entries)
             local width = Width(font, cell.text) + 14
             if width > need[i] then need[i] = width end
         end
+        if i == 1 and first then need[i] = math.max(need[i], Width(LibFury.FONT_18_THICK, first) + 14) end
+        if grows[i] or column.fit or i == 1 then want[i] = need[i] end
         used = used + column.width + (i > 1 and GAP or 0)
     end
     local short, spare = 0, math.max(0, RowWidth() - used)
     for i, column in ipairs(columns) do
-        if need[i] > column.width then
-            if grows[i] then short = short + need[i] - column.width end
-        else spare = spare + column.width - need[i] end
+        if want[i] > column.width then short = short + want[i] - column.width
+        elseif need[i] <= column.width then spare = spare + column.width - need[i] end
     end
     if short == 0 or spare == 0 then return columns end
     local free = math.max(0, RowWidth() - used)
@@ -747,11 +754,9 @@ local function FitColumns(columns, entries)
     for i, column in ipairs(columns) do
         local copy = {}
         for k, v in pairs(column) do copy[k] = v end
-        if need[i] > column.width then
-            if grows[i] then
-                copy.width = column.width + math.floor((need[i] - column.width) * math.min(short, spare) / short)
-            end
-        elseif lend > 0 then
+        if want[i] > column.width then
+            copy.width = column.width + math.floor((want[i] - column.width) * math.min(short, spare) / short)
+        elseif need[i] <= column.width and lend > 0 then
             copy.width = column.width - math.floor((column.width - need[i]) * borrow / lend)
         end
         fitted[i] = copy
@@ -775,9 +780,10 @@ function Win:Refresh()
         entries = SearchEntries(entries, columns, self.search:GetSearch())
         unread = T.SearchRows(unread, self.search:GetSearch(), function(info) return info.name end)
     end
-    columns = FitColumns(SpreadColumns(ViewWidths(columns, view)), entries)
-    self.columns = columns
     local sort = Board.Sort(view)
+    columns = FitColumns(SpreadColumns(ViewWidths(columns, view)), entries,
+        view.totals or GetString(SI_FURYSCHARACTERTRACKER_MAXED_ON), sort and sort.key)
+    self.columns = columns
 
     -- Headers.
     local x = 6

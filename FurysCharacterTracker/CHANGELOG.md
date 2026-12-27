@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.27.01
+- **Column headers fit.** A column now grows to fit its header and the sort arrow when the window has room, in every language. The Class and Role columns grow to the longest name they show, and the first column fits the bottom row's label.
+
 ## 2026.12.26.02
 - **Weekly tab: Done stays.** A character that finished the weekly trial, the weekly arena or an Infinite Archive run went back to "-" after leaving it. Done and Started now stay until the week ends. The character that holds your account's place on the leaderboard is marked Done too, also for a run from before this update.
 
