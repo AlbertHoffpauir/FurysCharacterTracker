@@ -6,7 +6,7 @@ local CT = FurysCharacterTracker
 
 CT.name = "FurysCharacterTracker"
 CT.displayName = "Fury's Character Toolset"
-CT.version = "2026.12.29.02"
+CT.version = "2026.12.29.03"
 -- The offline viewer and the Excel export are in Fury's Tools, a Windows program; this page has the download.
 CT.toolsUrl = "https://toolset.furyous.me/windows-tools/"
 

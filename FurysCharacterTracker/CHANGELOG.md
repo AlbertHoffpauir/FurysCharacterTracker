@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.29.03
+- **New players notice Start here.** On a new install the Start here button is bright until the guide is finished, says "Continue: step 2 of 7" when you stopped on the way, and the settings window asks "New here?" on top. Skip closes the guide. Nothing changes if you already had the addon.
+- Needs LibFury 2026.12.29.08. A reload of the UI is enough.
+
 ## 2026.12.29.02
 - **The offline viewer and the Excel export are now in Fury's Tools**, one free Windows program for all of Fury's addons. The settings, the Start here page, the export messages and the README say how it works there. Get it with the button in the settings or `/fct tools`. The older separate tools still work, but they get no more updates. A reload of the UI is enough.
 

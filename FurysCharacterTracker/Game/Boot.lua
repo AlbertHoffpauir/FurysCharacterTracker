@@ -170,6 +170,7 @@ local function OnAddOnLoaded(_, addonName)
     elseif sv.dataVersion == nil then
         sv.startShown = true
     end
+    CT.Theme.KeepGuide(isNewInstall)
     CT.UpgradeProfile(sv, isNewInstall)
     CT.UpgradeAll()
 
