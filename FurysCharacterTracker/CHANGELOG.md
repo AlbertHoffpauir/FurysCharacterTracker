@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.29.02
+- **The offline viewer and the Excel export are now in Fury's Tools**, one free Windows program for all of Fury's addons. The settings, the Start here page, the export messages and the README say how it works there. Get it with the button in the settings or `/fct tools`. The older separate tools still work, but they get no more updates. A reload of the UI is enough.
+
 ## 2026.12.29.01
 - **New settings window.** Settings > Addons > Fury's Character Toolset now starts with a big button, "Open the settings window". The window holds the same settings as short rows: the small buttons at the end of a row turn it on or off, a click on a row shows the rest of its settings on the right, and there is a search box and "Only what is on". Alerts, Tabs to track and Characters to track are pages of their own there, one row per tick box. The gear on the addon's window opens it, and the gear on the settings window opens the page under Settings > Addons. No setting changed. Needs LibFury 2026.12.29.02. A reload of the UI is enough.
 

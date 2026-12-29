@@ -134,15 +134,15 @@
 
 ## Windowsツール（任意、別途ダウンロード）
 
-オフラインビューアーとExcelエクスポートはゲームの外で動くので、**Fury's Character Toolset Windows Tools** という別の無料ダウンロードになっています。ボードを使うだけなら必要ありません。
+オフラインビューアーとExcelエクスポートはゲームの外で動くので、アドオンのダウンロードには含まれません。Furyの全アドオン用の無料Windowsプログラム [Fury's Tools](https://toolset.furyous.me/windows-tools/) に入っています。ボードを使うだけなら必要ありません。
 
-1. ゲーム内で、設定の **Windowsツールを入手** をクリックするか、`/fct tools` と入力します。ブラウザーを開く前にゲームが確認します。ESOUI のページのリンクも使えます。
-2. ダウンロードしたものを任意のフォルダーに解凍します。たとえば Documents\Elder Scrolls Online。
+1. ゲーム内で、設定の **Fury's Tools を入手** をクリックするか、`/fct tools` と入力します。ブラウザーを開く前にゲームが確認します。
+2. Fury's Tools を起動し、**Character Toolset** をオンにします。どのツールも最初はオフです。
 3. ゲームが保存するのは、ログアウトしたときか /reloadui と入力したときだけです。先にどちらかを行ってください。
 
-**オフラインビューアー。** **Open Offline Viewer.cmd** をダブルクリックします。ゲームを閉じたまま、同じボードがウェブブラウザーで開きます。このPCのすべてのアカウントとサーバーが対象です。すべてのタブ、ここから開始、研究タイマー、自慢カード、詳細、Discord用にコピーがあります。
+**オフラインビューアー。** Fury's Tools の **Open board** をクリックします。ゲームを閉じたまま、同じボードがウェブブラウザーで開きます。このPCのすべてのアカウントとサーバーが対象です。すべてのタブ、ここから開始、研究タイマー、自慢カード、詳細、Discord用にコピーがあります。
 
-**Excelにエクスポート。** 簡単な方法: オフラインビューアーを開いて **Save for Excel** をクリックします。もう1つの方法: **Turn On Auto Export.cmd** を一度ダブルクリックします。その後、ボードの **Excelにエクスポート** をクリックします。UIがリロードされ、数秒後に `ESO Characters.csv` が Documents\Elder Scrolls Online にできます。すべてのアカウントについて、1キャラクター1行です。
+**Excelにエクスポート。** 簡単な方法: Fury's Tools の **Export to Excel** をクリックします。もう1つの方法: そこで **Character Toolset Auto Export** を一度オンにします。その後、ボードの **Excelにエクスポート** をクリックします。UIがリロードされ、数秒後に `ESO Characters.csv` が Documents\Elder Scrolls Online にできます。すべてのアカウントについて、1キャラクター1行です。
 
 Mac の場合やツールがない場合: エクスポート用の行は保存データファイルの中に、`FCT|` で始まるタブ区切りの行として入っています。
 
@@ -160,7 +160,7 @@ Mac の場合やツールがない場合: エクスポート用の行は保存�
 - `/fct scan` このキャラクターを今もう一度読み取ります
 - `/fct export` Excelにエクスポート
 - `/fct settings` 設定ページ
-- `/fct tools` Windowsツールを入手
+- `/fct tools` Windows用の Fury's Tools を入手
 - `/fct ids` 追跡しているスキルラインとコンパニオンクエストの、ゲーム自体のID番号（翻訳者向け）
 
 ## よくある質問

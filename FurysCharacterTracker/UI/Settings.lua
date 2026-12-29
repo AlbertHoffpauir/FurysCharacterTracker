@@ -220,8 +220,8 @@ function Settings:Build()
             tip = GetString(SI_FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT) },
         { type = "description",
           text = GetString(SI_FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXCEL_EXPORT_RUN) },
-        { type = "button", name = GetString(SI_LIBFURY_W_GET_THE_WINDOWS_TOOLS),
-          tooltip = GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB),
+        { type = "button", name = GetString(SI_FURYSCHARACTERTRACKER_GET_FURYS_TOOLS),
+          tooltip = GetString(SI_FURYSCHARACTERTRACKER_OPENS_THE_FURYS_TOOLS_PAGE),
           func = function() RequestOpenUnsafeURL(CT.toolsUrl) end },
 
         { type = "header", name = GetString(SI_FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_WINDOWS), sub = true },
@@ -233,7 +233,7 @@ function Settings:Build()
 
         { type = "header", name = GetString(SI_FURYSCHARACTERTRACKER_OFFLINE_VIEWER_WINDOWS), sub = true },
         { type = "description",
-          text = GetString(SI_FURYSCHARACTERTRACKER_OPEN_OFFLINE_VIEWER_CMD_SHOWS_EVERYTHING_SAVED) },
+          text = GetString(SI_FURYSCHARACTERTRACKER_OPEN_BOARD_SHOWS_EVERYTHING_SAVED) },
     }
     for _, option in ipairs(rest) do options[#options + 1] = option end
     for _, option in ipairs(TabOptions()) do options[#options + 1] = option end

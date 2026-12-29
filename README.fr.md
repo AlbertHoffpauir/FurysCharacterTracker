@@ -134,15 +134,15 @@ Ouvrez-les avec l'engrenage en haut du tableau, ou Réglages > Extensions > Fury
 
 ## Outils Windows (facultatif, téléchargement séparé)
 
-La visionneuse hors ligne et l'export vers Excel fonctionnent hors du jeu, ils sont donc un téléchargement gratuit séparé appelé **Fury's Character Toolset Windows Tools**. Vous n'en avez pas besoin pour utiliser le tableau.
+La visionneuse hors ligne et l'export vers Excel fonctionnent hors du jeu, ils ne sont donc pas dans le téléchargement de l'addon. Ils sont dans [Fury's Tools](https://toolset.furyous.me/windows-tools/), un seul programme Windows gratuit pour tous les addons de Fury. Vous n'en avez pas besoin pour utiliser le tableau.
 
-1. En jeu, cliquez sur **Obtenir les outils Windows** dans les réglages, ou tapez `/fct tools`. Le jeu demande avant d'ouvrir votre navigateur. Vous pouvez aussi utiliser le lien sur la page ESOUI.
-2. Décompressez le téléchargement dans n'importe quel dossier, par exemple Documents\Elder Scrolls Online.
+1. En jeu, cliquez sur **Obtenir Fury's Tools** dans les réglages, ou tapez `/fct tools`. Le jeu demande avant d'ouvrir votre navigateur.
+2. Lancez Fury's Tools et activez **Character Toolset**. Chaque outil y est désactivé au départ.
 3. Le jeu n'enregistre que quand vous vous déconnectez ou tapez /reloadui. Faites l'un des deux d'abord.
 
-**Visionneuse hors ligne.** Double-cliquez sur **Open Offline Viewer.cmd**. Le même tableau s'ouvre dans votre navigateur web, jeu fermé, pour chaque compte et serveur sur ce PC. Il a chaque onglet, Commencer ici, les minuteurs de recherche, le palmarès, les détails et Copier pour Discord.
+**Visionneuse hors ligne.** Cliquez sur **Open board** dans Fury's Tools. Le même tableau s'ouvre dans votre navigateur web, jeu fermé, pour chaque compte et serveur sur ce PC. Il a chaque onglet, Commencer ici, les minuteurs de recherche, le palmarès, les détails et Copier pour Discord.
 
-**Export vers Excel.** La façon simple : ouvrez la visionneuse hors ligne et cliquez sur **Save for Excel**. L'autre façon : double-cliquez une fois sur **Turn On Auto Export.cmd**. Ensuite, cliquez sur **Exporter vers Excel** sur le tableau. L'interface se recharge, et quelques secondes plus tard `ESO Characters.csv` se trouve dans Documents\Elder Scrolls Online, une ligne par personnage pour chaque compte.
+**Export vers Excel.** La façon simple : cliquez sur **Export to Excel** dans Fury's Tools. L'autre façon : activez-y une fois **Character Toolset Auto Export**. Ensuite, cliquez sur **Exporter vers Excel** sur le tableau. L'interface se recharge, et quelques secondes plus tard `ESO Characters.csv` se trouve dans Documents\Elder Scrolls Online, une ligne par personnage pour chaque compte.
 
 Sur Mac, ou sans les outils : les lignes d'export sont dans le fichier de données enregistrées, sous forme de lignes commençant par `FCT|`, séparées par des tabulations.
 
@@ -160,7 +160,7 @@ Sur Mac, ou sans les outils : les lignes d'export sont dans le fichier de donné
 - `/fct scan` relire ce personnage maintenant
 - `/fct export` exporter vers Excel
 - `/fct settings` la page de paramètres
-- `/fct tools` obtenir les outils Windows
+- `/fct tools` obtenir Fury's Tools pour Windows
 - `/fct ids` les numéros d'ID du jeu pour les lignes de compétences suivies et les quêtes de compagnons (pour les traducteurs)
 
 ## Questions

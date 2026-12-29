@@ -134,15 +134,15 @@
 
 ## Windows 工具（可选，单独下载）
 
-离线查看器和 Excel 导出在游戏之外运行，所以它们是一个单独的免费下载，名为 **Fury's Character Toolset Windows Tools**。使用面板并不需要它们。
+离线查看器和 Excel 导出在游戏之外运行，所以不在插件下载包中。它们在 [Fury's Tools](https://toolset.furyous.me/windows-tools/) 中，这是一个适用于 Fury 所有插件的免费 Windows 程序。使用面板并不需要它。
 
-1. 在游戏中，点击设置里的 **获取 Windows 工具**，或输入 `/fct tools`。游戏会在打开浏览器之前先询问你。你也可以使用 ESOUI 页面上的链接。
-2. 把下载的文件解压到任意文件夹，例如 Documents\Elder Scrolls Online。
+1. 在游戏中，点击设置里的 **获取 Fury's Tools**，或输入 `/fct tools`。游戏会在打开浏览器之前先询问你。
+2. 启动 Fury's Tools 并开启 **Character Toolset**。其中每个工具一开始都是关闭的。
 3. 游戏只在你登出或输入 /reloadui 时保存。请先做其中一项。
 
-**离线查看器。** 双击 **Open Offline Viewer.cmd**。即使游戏已关闭，同样的面板也会在你的网页浏览器中打开，涵盖这台电脑上的每个账号和服务器。它包含每个标签页、从这里开始、研究计时、炫耀卡、详情和复制到 Discord。
+**离线查看器。** 在 Fury's Tools 中点击 **Open board**。即使游戏已关闭，同样的面板也会在你的网页浏览器中打开，涵盖这台电脑上的每个账号和服务器。它包含每个标签页、从这里开始、研究计时、炫耀卡、详情和复制到 Discord。
 
-**导出到 Excel。** 简单的方法：打开离线查看器，点击 **Save for Excel**。另一种方法：双击 **Turn On Auto Export.cmd** 一次。之后，在面板上点击 **导出到 Excel**。会重新加载界面，几秒钟后 `ESO Characters.csv` 就会出现在 Documents\Elder Scrolls Online 中，每个账号的每个角色各占一行。
+**导出到 Excel。** 简单的方法：在 Fury's Tools 中点击 **Export to Excel**。另一种方法：在其中开启一次 **Character Toolset Auto Export**。之后，在面板上点击 **导出到 Excel**。会重新加载界面，几秒钟后 `ESO Characters.csv` 就会出现在 Documents\Elder Scrolls Online 中，每个账号的每个角色各占一行。
 
 在 Mac 上，或没有这些工具时：导出的行位于保存的数据文件中，是以 `FCT|` 开头、用制表符分隔的行。
 
@@ -160,7 +160,7 @@
 - `/fct scan` 立即重新读取此角色
 - `/fct export` 导出到 Excel
 - `/fct settings` 设置页面
-- `/fct tools` 获取 Windows 工具
+- `/fct tools` 获取 Windows 版 Fury's Tools
 - `/fct ids` 所追踪技能线和伙伴任务在游戏中的 ID 编号（供译者使用）
 
 ## 常见问题

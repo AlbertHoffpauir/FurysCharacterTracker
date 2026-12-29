@@ -633,13 +633,14 @@ SI_FURYSCHARACTERTRACKER_MOVES_EVERY_WINDOW_OF_THE_ADDON	LAM button tooltip | lo
 SI_FURYSCHARACTERTRACKER_KEY_BINDINGS_FOR_THE_BOARD_THE	LAM description | long, wraps | key bindings
 SI_FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXPORT	LAM header tooltip | long, wraps | Windows tools (offline viewer, Excel export)
 SI_FURYSCHARACTERTRACKER_THE_OFFLINE_VIEWER_AND_THE_EXCEL_EXPORT_RUN	LAM description | long, wraps | Windows tools download
-SI_FURYSCHARACTERTRACKER_OPENS_THE_DOWNLOAD_PAGE_ON_GITHUB	LAM button tooltip | long, wraps | Windows tools download
+SI_FURYSCHARACTERTRACKER_OPENS_THE_FURYS_TOOLS_PAGE	LAM button tooltip | long, wraps | Windows tools download
+SI_FURYSCHARACTERTRACKER_GET_FURYS_TOOLS	LAM button | one line | Fury's Tools stays English
 SI_FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_WINDOWS	LAM sub header | one line, ~40 chars | Excel export
 SI_FURYSCHARACTERTRACKER_NEEDS_THE_WINDOWS_TOOLS_THE_EASY_WAY	LAM description; Save for Excel and the .cmd file names stay English | long, wraps | Excel export
 SI_FURYSCHARACTERTRACKER_EXPORT_TO_EXCEL_NOW	LAM button full width | ~30 chars, cut off | Excel export
 SI_FURYSCHARACTERTRACKER_SAVES_THE_BOARD_FOR_THE_WINDOWS	LAM button tooltip | long, wraps | Excel export
 SI_FURYSCHARACTERTRACKER_OFFLINE_VIEWER_WINDOWS	LAM sub header | one line, ~40 chars | offline viewer
-SI_FURYSCHARACTERTRACKER_OPEN_OFFLINE_VIEWER_CMD_SHOWS_EVERYTHING_SAVED	LAM description; viewer names stay English | long, wraps | offline viewer
+SI_FURYSCHARACTERTRACKER_OPEN_BOARD_SHOWS_EVERYTHING_SAVED	LAM description; viewer names stay English | long, wraps | offline viewer
 SI_FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE	LAM header tooltip | long, wraps | Command Center tiles
 SI_FURYSCHARACTERTRACKER_THIS_ADDON_S_TILES_ON_THE_2	LAM description | long, wraps | Command Center tiles
 SI_FURYSCHARACTERTRACKER_SAVE_NOTE	button in text window (LibFury, width 150 px) | ~150 px, font shrinks to 13 | character note

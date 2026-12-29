@@ -29,7 +29,7 @@ All your characters, on every account on this PC, on one board. See who still ha
 
 [IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/icon-star.png[/IMG] [COLOR="#A08CFF"][B]Brag card and Copy for Discord.[/B][/COLOR] Your best numbers on one screen for a screenshot, or any tab as text to paste.
 
-[IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/icon-download.png[/IMG] [COLOR="#A08CFF"][B]Offline viewer and Excel.[/B][/COLOR] See the board with the game closed, or save it for Excel, with the free Windows tools.
+[IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/icon-download.png[/IMG] [COLOR="#A08CFF"][B]Offline viewer and Excel.[/B][/COLOR] See the board with the game closed, or save it for Excel, with [URL="https://toolset.furyous.me/windows-tools/"]Fury's Tools[/URL], a free Windows program.
 
 [SIZE="4"][FONT="Georgia"][COLOR="#5CC2FF"][B]See it in game[/B][/COLOR][/FONT][/SIZE]
 [CENTER][URL="https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/see-1.jpg"][IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/see-1-small.jpg[/IMG][/URL] [URL="https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/see-2.jpg"][IMG]https://raw.githubusercontent.com/AlbertHoffpauir/FurysCharacterTracker/main/docs/images/see-2-small.jpg[/IMG][/URL]
@@ -139,15 +139,15 @@ Open them with the gear at the top of the board, or Settings > Addons > Fury's C
 [COLOR="#5CC2FF"][B]Optional: Fury's Command Center[/B][/COLOR]
 With [URL="https://www.esoui.com/downloads/info5131.html"]Fury's Command Center[/URL] installed, this addon shows numbers on the Command Center strip and a card in its window. Writs open today and daily endeavors left are on from the start. [B]Ready for you[/B] (turn it on in Command Center settings) counts characters with a free research slot, riding lessons ready, daily rewards waiting, characters with skill points to spend, and weeklies left. Rest your mouse on it for the list. With the Command Center's inbox on, the research and riding alerts also leave a line there.[/SPOILER]
 [B]Windows tools (optional, separate download)[/B]
-[SPOILER]The offline viewer and the Excel export run outside the game, so they are a separate free download called [B]Fury's Character Toolset Windows Tools[/B]. You don't need them to use the board.
+[SPOILER]The offline viewer and the Excel export run outside the game, so they aren't in the addon download. They're in [URL="https://toolset.furyous.me/windows-tools/"]Fury's Tools[/URL], one free Windows program for all of Fury's addons. You don't need it to use the board.
 [LIST=1]
-[*]In game, click [B]Get the Windows tools[/B] in the settings, or type [FONT="Courier New"][B]/fct tools[/B][/FONT]. The game asks before it opens your browser. You can also use the link on the ESOUI page.
-[*]Unzip the download into any folder, for example Documents\Elder Scrolls Online.
+[*]In game, click [B]Get Fury's Tools[/B] in the settings, or type [FONT="Courier New"][B]/fct tools[/B][/FONT]. The game asks before it opens your browser.
+[*]Start Fury's Tools and turn on [B]Character Toolset[/B]. Every tool in it starts off.
 [*]The game only saves when you log out or type /reloadui. Do one of those first.
 [/LIST]
-[B]Offline viewer.[/B] Double-click [B]Open Offline Viewer.cmd[/B]. The same board opens in your web browser with the game closed, for every account and server on this PC. It has every tab, Start here, research timers, the brag card, details and Copy for Discord.
+[B]Offline viewer.[/B] Click [B]Open board[/B] in Fury's Tools. The same board opens in your web browser with the game closed, for every account and server on this PC. It has every tab, Start here, research timers, the brag card, details and Copy for Discord.
 
-[B]Export to Excel.[/B] The easy way: open the offline viewer and click [B]Save for Excel[/B]. The other way: double-click [B]Turn On Auto Export.cmd[/B] once. After that, click [B]Export to Excel[/B] on the board. The UI reloads, and a few seconds later [FONT="Courier New"][B]ESO Characters.csv[/B][/FONT] is in Documents\Elder Scrolls Online, one row per character for every account.
+[B]Export to Excel.[/B] The easy way: click [B]Export to Excel[/B] in Fury's Tools. The other way: turn on [B]Character Toolset Auto Export[/B] there once. After that, click [B]Export to Excel[/B] on the board. The UI reloads, and a few seconds later [FONT="Courier New"][B]ESO Characters.csv[/B][/FONT] is in Documents\Elder Scrolls Online, one row per character for every account.
 
 On a Mac, or without the tools: the export rows are in the saved data file, as lines starting with [FONT="Courier New"][B]FCT|[/B][/FONT], separated by tabs.[/SPOILER]
 [B]Commands and keys[/B]
@@ -164,7 +164,7 @@ On a Mac, or without the tools: the export rows are in the saved data file, as l
 [*][FONT="Courier New"][B]/fct scan[/B][/FONT] read this character again now
 [*][FONT="Courier New"][B]/fct export[/B][/FONT] export to Excel
 [*][FONT="Courier New"][B]/fct settings[/B][/FONT] the settings page
-[*][FONT="Courier New"][B]/fct tools[/B][/FONT] get the Windows tools
+[*][FONT="Courier New"][B]/fct tools[/B][/FONT] get Fury's Tools for Windows
 [*][FONT="Courier New"][B]/fct ids[/B][/FONT] the game's own ID numbers for the tracked skill lines and companion quests (for translators)
 [/LIST]
 [B]Keys.[/B] Press Esc, click [B]Controls[/B], then click [B]Fury's Addons[/B]. Under [B]Fury's Character Toolset[/B] you can set a key for the board, the brag card and the research timers.[/SPOILER]
@@ -215,6 +215,6 @@ All free on ESOUI and in Minion.
 
 [SIZE="4"][FONT="Georgia"][COLOR="#5CC2FF"][B]Bugs, ideas and source[/B][/COLOR][/FONT][/SIZE]
 Bug reports and ideas are welcome in the comments.
-Source code: [URL="https://github.com/AlbertHoffpauir/FurysCharacterTracker"]GitHub[/URL]  |  Windows Tools source: [URL="https://github.com/AlbertHoffpauir/FurysCharacterTracker/tree/main/WindowsTools"]GitHub[/URL]
+Source code: [URL="https://github.com/AlbertHoffpauir/FurysCharacterTracker"]GitHub[/URL]  |  Fury's Tools source: [URL="https://github.com/AlbertHoffpauir/FurysAddonTestBench/tree/main/FurysTools"]GitHub[/URL]
 
 [CENTER][SIZE="1"][COLOR="#B4B0D8"]FURY'S ADDONS[/COLOR]   [URL="https://www.esoui.com/downloads/info5106.html"]Account Sync[/URL]   |   [URL="https://www.esoui.com/downloads/info5236-FurysArmory.html"]Armory Toolset[/URL]   |   [COLOR="#A08CFF"][B]Character Toolset[/B][/COLOR]   |   [URL="https://www.esoui.com/downloads/info5131.html"]Command Center[/URL]   |   [URL="https://www.esoui.com/downloads/info5271-FurysDPSToolset.html"]DPS Toolset[/URL]   |   [URL="https://www.esoui.com/downloads/info5063.html"]Guild Toolset[/URL]   |   [URL="https://www.esoui.com/downloads/info5265.html"]Healer Toolset[/URL]   |   [URL="https://www.esoui.com/downloads/info5099.html"]Inventory Toolset[/URL]   |   [URL="https://www.esoui.com/downloads/info5115.html"]Quality of Life[/URL]   |   [URL="https://www.esoui.com/downloads/info5134-FurysTankTools.html"]Tank Toolset[/URL][/SIZE][/CENTER]
