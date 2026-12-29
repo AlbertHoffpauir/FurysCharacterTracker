@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026.12.29.04
+- **Column headers and the bottom row are no longer cut off.** On the Class tab "Maxed" and its total ended in "...", and on a full account so did headers on the Progress tab and more tabs in other languages. Headers, numbers and totals now get their room first, also with the sort arrow; long names give way a little. The Russian headers of the class lines are shorter. New file: restart the game once.
+
 ## 2026.12.29.03
 - **New players notice Start here.** On a new install the Start here button is bright until the guide is finished, says "Continue: step 2 of 7" when you stopped on the way, and the settings window asks "New here?" on top. Skip closes the guide. Nothing changes if you already had the addon.
 - Needs LibFury 2026.12.29.08. A reload of the UI is enough.

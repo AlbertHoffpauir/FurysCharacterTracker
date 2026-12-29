@@ -429,7 +429,10 @@ The rows are made by a LibAsync task, one row per step, as many steps in a
 frame as this computer has time for (before: one row per frame on every computer).
 ```
 
-Above `local function SpreadColumns(columns)`:
+The column widths moved to UI/Columns.lua (Dec 29). Room goes to headers, numbers and the bottom row first (MakeRoom),
+then to names.
+
+In UI/Columns.lua, above `local function SpreadColumns(columns)`:
 
 ```text
 The columns share out the row's
