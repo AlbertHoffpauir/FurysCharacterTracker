@@ -45,7 +45,7 @@ Das ist alles. Ab jetzt aktualisiert sich die Tafel von selbst, während du spie
 Hier starten ist eine kurze Anleitung mit den echten Schaltern des Addons. Was du in der Anleitung einstellst, ist wirklich eingestellt. Sie hat 6 Schritte und dauert etwa 2 Minuten.
 
 - Sie öffnet sich von selbst, wenn du die Tafel zum ersten Mal öffnest.
-- **Zurück**, **Weiter** und **Überspringen** sind unten. **Überspringen** führt zum letzten Schritt. Klicke einen Punkt an, um zu einem Schritt zu springen.
+- **Zurück**, **Weiter** und **Überspringen** sind unten. **Überspringen** schließt die Anleitung für immer, das X nur für jetzt. Klicke einen Punkt an, um zu einem Schritt zu springen.
 - Nichts schaltet sich von selbst ein. Manche Schalter sind als **(empfohlen)** markiert, als guter erster Versuch, aber jeder bleibt aus, bis du ihn anklickst.
 - Der letzte Schritt zeigt, was an und was aus ist.
 - Der erste und der letzte Schritt haben einen Knopf für das Einführungsvideo.

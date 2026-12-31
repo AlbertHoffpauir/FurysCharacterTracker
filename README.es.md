@@ -45,7 +45,7 @@ Eso es todo. A partir de ahora el tablero se actualiza solo mientras juegas.
 Empieza aquí es una guía corta con los interruptores reales del addon. Lo que ajustas en la guía queda ajustado de verdad. Tiene 6 pasos y lleva unos 2 minutos.
 
 - Se abre sola la primera vez que abres el tablero.
-- **Atrás**, **Siguiente** y **Saltar** están abajo. **Saltar** lleva al último paso. Haz clic en un punto para ir a cualquier paso.
+- **Atrás**, **Siguiente** y **Saltar** están abajo. **Saltar** cierra la guía para siempre, la X solo por ahora. Haz clic en un punto para ir a cualquier paso.
 - Nada se activa solo. Algunos interruptores llevan la marca **(recomendado)** como buen primer intento, pero cada uno sigue desactivado hasta que haces clic en él.
 - El último paso muestra qué está activado y qué no.
 - El primer paso y el último tienen un botón para el vídeo de introducción.

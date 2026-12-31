@@ -45,7 +45,7 @@ C'est tout. À partir de maintenant, le tableau se met à jour tout seul pendant
 Commencer ici est un petit guide avec les vrais interrupteurs de l'addon. Ce que vous réglez dans le guide est vraiment réglé. Il a 6 étapes et prend environ 2 minutes.
 
 - Il s'ouvre tout seul la première fois que vous ouvrez le tableau.
-- **Retour**, **Suivant** et **Passer** sont en bas. **Passer** mène à la dernière étape. Cliquez sur un point pour aller à une étape.
+- **Retour**, **Suivant** et **Passer** sont en bas. **Passer** ferme le guide pour de bon, le X seulement pour l'instant. Cliquez sur un point pour aller à une étape.
 - Rien ne s'active tout seul. Certains interrupteurs sont marqués **(suggéré)** comme un bon premier essai, mais chacun reste désactivé jusqu'à ce que vous cliquiez dessus.
 - La dernière étape montre ce qui est activé et ce qui ne l'est pas.
 - La première et la dernière étape ont un bouton pour la vidéo d'introduction.
