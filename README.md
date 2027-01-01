@@ -23,7 +23,7 @@ This addon puts all your characters on one big board. You can see who still has 
 You need three small libraries. They are free, and the addon won't load without them. In Minion, search for each one and install it.
 
 - [LibAddonMenu-2.0](https://www.esoui.com/downloads/info7-LibAddonMenu.html) (version 43 or newer). It makes the settings page.
-- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.21.07 or newer). It holds the look, pop-ups and settings windows that all Fury addons share.
+- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.29.08 or newer). It holds the look, pop-ups and settings windows that all Fury addons share.
 - [LibAsync](https://www.esoui.com/downloads/info2125-LibAsync.html) (3.1.6 or newer), by votan, Sharlikran and Dack. It spreads the addon's work out so your game stays smooth.
 
 The addon is made for keyboard and mouse. It is not built or tested for gamepad mode.
@@ -121,7 +121,7 @@ The addon can tell you in chat when research finishes or a riding lesson is read
 
 Open them with the gear at the top of the board, or Settings > Addons > Fury's Character Toolset, or `/fct settings`. Each feature has its own box. Click a box to open it.
 
-- **Alerts while you play**: the research and riding alerts, the summary at login, and how chatty they are.
+- **Alerts while you play**: the research and riding alerts, the summary at login, and how chatty they are. With more than one account on this PC, a tick box per account: an account you untick is left out of the alerts and the summary, and stays on the board.
 - **Board**: open the board every time you log in, and put every window back in the middle of the screen.
 - **Tabs to track**: untick a tab you never use. It leaves the board, and after a reload the addon stops reading what only that tab needs. Every tab starts on.
 - **Characters to track**: untick a character you don't want on the board. It is not read when you log in on it. Every character starts on.
