@@ -115,7 +115,7 @@ The drop-down at the bottom left of the board, under the rows, picks which accou
 
 ## Alerts
 
-The addon can tell you in chat when research finishes or a riding lesson is ready, on any character on any account on this PC. It can also give you one line at login with everything that finished while you were away. These start turned off. Turn them on in the Start here guide or in the settings. `/fct alerts on` and `/fct alerts off` switch the two alerts together.
+The addon can tell you in chat when research finishes or a riding lesson is ready, on any character on any account on this PC. It can also give you one line at login with everything that finished while you were away. These start turned off. Turn them on in the Start here guide or in the settings. `/fct alerts on` and `/fct alerts off` switch the two alerts together. With more than one account, the settings also let you pick which accounts the lines include.
 
 ## Settings
 

@@ -117,7 +117,7 @@ La lista desplegable de abajo a la izquierda del tablero, bajo las filas, elige 
 
 ## Avisos
 
-El addon puede avisarte en el chat cuando termina una investigación o una lección de equitación está lista, en cualquier personaje de cualquier cuenta de este PC. También puede darte una línea al iniciar sesión con todo lo que terminó mientras no estabas. Empiezan desactivados. Actívalos en la guía Empieza aquí o en los ajustes. `/fct alerts on` y `/fct alerts off` activan o desactivan los dos avisos a la vez.
+El addon puede avisarte en el chat cuando termina una investigación o una lección de equitación está lista, en cualquier personaje de cualquier cuenta de este PC. También puede darte una línea al iniciar sesión con todo lo que terminó mientras no estabas. Empiezan desactivados. Actívalos en la guía Empieza aquí o en los ajustes. `/fct alerts on` y `/fct alerts off` activan o desactivan los dos avisos a la vez. Con más de una cuenta, en los ajustes también puedes elegir qué cuentas incluyen las líneas.
 
 ## Ajustes
 

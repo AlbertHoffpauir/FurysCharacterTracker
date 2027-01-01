@@ -117,7 +117,7 @@ Die Auswahlliste unten links auf der Tafel, unter den Zeilen, wählt, welchen Ac
 
 ## Meldungen
 
-Das Addon kann dir im Chat sagen, wenn eine Analyse fertig ist oder eine Reitstunde bereit ist, auf jedem Charakter auf jedem Account auf diesem PC. Es kann dir auch beim Einloggen eine Zeile mit allem geben, was fertig wurde, während du weg warst. Diese sind anfangs aus. Schalte sie in der Anleitung Hier starten oder in den Einstellungen ein. `/fct alerts on` und `/fct alerts off` schalten beide Meldungen zusammen.
+Das Addon kann dir im Chat sagen, wenn eine Analyse fertig ist oder eine Reitstunde bereit ist, auf jedem Charakter auf jedem Account auf diesem PC. Es kann dir auch beim Einloggen eine Zeile mit allem geben, was fertig wurde, während du weg warst. Diese sind anfangs aus. Schalte sie in der Anleitung Hier starten oder in den Einstellungen ein. `/fct alerts on` und `/fct alerts off` schalten beide Meldungen zusammen. Mit mehr als einem Account kannst du in den Einstellungen auch wählen, welche Accounts die Zeilen enthalten.
 
 ## Einstellungen
 

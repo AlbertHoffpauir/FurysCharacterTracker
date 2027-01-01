@@ -117,7 +117,7 @@ La liste déroulante en bas à gauche du tableau, sous les lignes, choisit quel 
 
 ## Alertes
 
-L'addon peut vous prévenir dans le chat quand une recherche se termine ou qu'une leçon d'équitation est disponible, sur n'importe quel personnage de n'importe quel compte sur ce PC. Il peut aussi vous donner une ligne à la connexion avec tout ce qui s'est terminé pendant votre absence. Elles sont désactivées au départ. Activez-les dans le guide Commencer ici ou dans les réglages. `/fct alerts on` et `/fct alerts off` activent ou désactivent les deux alertes ensemble.
+L'addon peut vous prévenir dans le chat quand une recherche se termine ou qu'une leçon d'équitation est disponible, sur n'importe quel personnage de n'importe quel compte sur ce PC. Il peut aussi vous donner une ligne à la connexion avec tout ce qui s'est terminé pendant votre absence. Elles sont désactivées au départ. Activez-les dans le guide Commencer ici ou dans les réglages. `/fct alerts on` et `/fct alerts off` activent ou désactivent les deux alertes ensemble. Avec plusieurs comptes, les réglages permettent aussi de choisir quels comptes figurent dans ces lignes.
 
 ## Réglages
 

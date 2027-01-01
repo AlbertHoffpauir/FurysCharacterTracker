@@ -626,6 +626,8 @@ SI_FURYSCHARACTERTRACKER_OPENS_THE_CHARACTER_BOARD_ALSO_FCT	LAM button tooltip |
 SI_FURYSCHARACTERTRACKER_ALERTS_WHILE_YOU_PLAY	guide page title and LAM header | one line, ~40 chars | chat alerts
 SI_FURYSCHARACTERTRACKER_CHAT_LINES_WHEN_RESEARCH_FINISHES_OR	LAM header tooltip | long, wraps | chat alerts for research and riding
 SI_FURYSCHARACTERTRACKER_THE_RESEARCH_AND_RIDING_LINES_WHILE	chat lines dropdown tooltip (guess) | long, wraps | chat alerts for research and riding
+SI_FURYSCHARACTERTRACKER_ACCOUNTS_IN_THE_ALERTS	settings heading over one checkbox per account | ~40 chars | alerts
+SI_FURYSCHARACTERTRACKER_ACCOUNTS_IN_THE_ALERTS_TIP	checkbox tooltip, two lines | long, wraps | alerts
 SI_FURYSCHARACTERTRACKER_BOARD	LAM header (submenu box title) | one line, ~40 chars | character board window
 SI_FURYSCHARACTERTRACKER_OPENING_THE_BOARD_AT_LOGIN_AND	LAM header tooltip | long, wraps | character board window
 SI_FURYSCHARACTERTRACKER_RESET_WINDOW_POSITIONS	LAM button half width | ~14 chars, cut off | window positions

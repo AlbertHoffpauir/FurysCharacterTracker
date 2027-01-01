@@ -121,7 +121,7 @@ The drop-down at the bottom left of the board, under the rows, picks which accou
 [B]Playing two game windows at once?[/B] The game keeps one saved file per addon for the whole PC. Each game window reads it when it logs in and writes it when it logs out, so the one that saves last wins. The other window's progress since its login is lost. This is true for every addon that saves across accounts. Let one window log out before the other logs in.
 
 [COLOR="#5CC2FF"][B]Alerts[/B][/COLOR]
-The addon can tell you in chat when research finishes or a riding lesson is ready, on any character on any account on this PC. It can also give you one line at login with everything that finished while you were away. On a new install these start turned off. Turn them on in the Start here guide or in the settings. [FONT="Courier New"][B]/fct alerts on[/B][/FONT] and [FONT="Courier New"][B]/fct alerts off[/B][/FONT] switch the two alerts together.
+The addon can tell you in chat when research finishes or a riding lesson is ready, on any character on any account on this PC. It can also give you one line at login with everything that finished while you were away. On a new install these start turned off. Turn them on in the Start here guide or in the settings. [FONT="Courier New"][B]/fct alerts on[/B][/FONT] and [FONT="Courier New"][B]/fct alerts off[/B][/FONT] switch the two alerts together. With more than one account, the settings also let you pick which accounts the lines include.
 
 [COLOR="#5CC2FF"][B]Settings[/B][/COLOR]
 Open them with the gear at the top of the board, or Settings > Addons > Fury's Character Toolset, or [FONT="Courier New"][B]/fct settings[/B][/FONT]. Each feature has its own box. Click a box to open it.
