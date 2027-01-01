@@ -10,7 +10,7 @@ Anciennement Fury's Character Tracker. Son dossier dans AddOns s'appelle toujour
 
 *Traduction automatique du README anglais. En cas de différence, l'original anglais fait foi. L'addon affiche ses textes dans la langue de votre client de jeu.*
 
-**À propos de l'IA :** le code de cet addon a été écrit avec l'aide d'un assistant de programmation IA (Claude d'Anthropic), à partir de mes conceptions et de mes instructions. Je teste chaque version en jeu sur mes propres personnages avant sa sortie, et je la maintiens. Signalez tout problème dans les commentaires.
+**Mention sur l'IA :** Le code de cet addon a été écrit avec l'aide de l'IA, à partir de mes conceptions et de mes directives. Je teste chaque version en jeu sur mes propres personnages avant sa sortie, et j'en assure la maintenance.
 
 <!-- md-only -->
 **Tous les personnages de tous vos comptes, au même endroit.**
@@ -25,7 +25,7 @@ Cet addon met tous vos personnages sur un seul grand tableau. Vous voyez qui a e
 Il vous faut trois petites bibliothèques. Elles sont gratuites, et l'addon ne se charge pas sans elles. Cherchez chacune dans Minion et installez-la.
 
 - [LibAddonMenu-2.0](https://www.esoui.com/downloads/info7-LibAddonMenu.html) (version 43 ou plus récente). Elle crée la page de paramètres.
-- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.21.07 ou plus récente). Elle contient l'apparence, les fenêtres et les fenêtres de paramètres que partagent tous les addons de Fury.
+- [LibFury](https://www.esoui.com/downloads/info5161-LibFury.html) (2026.12.29.08 ou plus récente). Elle contient l'apparence, les fenêtres contextuelles et les fenêtres de réglages que partagent tous les addons Fury.
 - [LibAsync](https://www.esoui.com/downloads/info2125-LibAsync.html) (3.1.6 ou plus récente), par votan, Sharlikran et Dack. Elle répartit le travail de l'addon pour que votre jeu reste fluide.
 
 L'addon est conçu pour le clavier et la souris. Il n'est ni conçu ni testé pour le mode manette.
@@ -123,7 +123,7 @@ L'addon peut vous prévenir dans le chat quand une recherche se termine ou qu'un
 
 Ouvrez-les avec l'engrenage en haut du tableau, ou Réglages > Extensions > Fury's Character Toolset, ou `/fct settings`. Chaque fonction a sa boîte. Cliquez sur une boîte pour l'ouvrir.
 
-- **Alertes pendant le jeu** : les alertes de recherche et d'équitation, le résumé à la connexion, et leur niveau de détail.
+- **Alertes pendant le jeu** : les alertes de recherche et d'équitation, le résumé à la connexion, et leur niveau de bavardage. Avec plus d'un compte sur ce PC, une case à cocher par compte : un compte que vous décochez est laissé hors des alertes et du résumé, et reste sur le tableau.
 - **Tableau** : ouvrir le tableau à chaque connexion, et remettre chaque fenêtre au milieu de l'écran.
 - **Onglets à suivre** : décochez un onglet que vous n'utilisez jamais. Il quitte le tableau, et après un rechargement l'addon cesse de lire ce dont seul cet onglet a besoin. Chaque onglet est activé au départ.
 - **Personnages à suivre** : décochez un personnage que vous ne voulez pas sur le tableau. Il n'est pas lu quand vous vous y connectez. Chaque personnage est activé au départ.
@@ -199,15 +199,24 @@ Avec [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) inst
 
 ## Plus de Fury
 
-- [Fury's Account Sync](https://www.esoui.com/downloads/info5106.html) : alignez vos autres comptes sur ce PC sur votre compte principal : réglages, raccourcis, réglages des addons et archétypes.
-- [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html) : plus d'archétypes que l'armurerie n'a d'emplacements : variantes illimitées de compétences, barres, caractéristiques, équipement et points de champion, chargées avec une liste de contrôle étape par étape.
-- [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) : une petite barre de compteurs en direct de tous vos addons Fury (candidatures, alertes de banque, commandes, place dans le sac et plus), et une fenêtre avec une carte pour chacun.
-- [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html) : la boîte à outils de l'officier : alertes de banque, rapports de membres et d'inactivité, totaux hebdomadaires du marchand, tombolas, inscriptions aux événements et recrutement.
+- [Fury's Account Sync](https://www.esoui.com/downloads/info5106.html) : alignez vos autres comptes de ce PC sur votre compte principal : réglages, touches, réglages d'addons et builds.
+- [Fury's Addon Test Bench](https://www.esoui.com/downloads/info5329-FurysAddonTestBench.html) (alpha) : pour les auteurs d'addons et les curieux : quel addon provoque des erreurs, et lequel coûte du temps.
+- [Fury's Armory Toolset](https://www.esoui.com/downloads/info5236-FurysArmory.html) : plus de builds que l'arsenal n'a d'emplacements : des variations illimitées de compétences, barres, attributs, équipement et points de champion, chargées avec une liste de contrôle pas à pas.
+- [Fury's Command Center](https://www.esoui.com/downloads/info5131.html) : une petite bande de compteurs en direct venant de tous vos addons Fury (candidatures, alertes de banque, commandes, place dans le sac et plus), et une fenêtre avec une carte pour chacun.
+- [Fury's DPS Toolset](https://www.esoui.com/downloads/info5271-FurysDPSToolset.html) (bêta) : pour les DPS : une barre de rotation qui montre votre prochaine compétence, une relecture de votre rotation après chaque combat, et deux feuilles qui disent quoi corriger en premier.
+- [Fury's Guild Toolset](https://www.esoui.com/downloads/info5063.html) : la boîte à outils d'un officier : alertes de banque, rapports sur les membres et l'inactivité, totaux hebdomadaires du marchand, tombolas, inscriptions aux événements et recrutement.
+- [Fury's Healer Toolset](https://www.esoui.com/downloads/info5265.html) (bêta) : pour les soigneurs : les bonus de groupe d'un coup d'œil, des alertes pour ce dont le groupe a besoin, et une analyse de chaque combat et de chaque mort.
 - [Fury's Inventory Toolset](https://www.esoui.com/downloads/info5099.html) : chaque objet que vous possédez dans une seule liste, sur tous vos personnages, la banque et vos maisons, avec export vers Excel.
-- [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html) : petits conforts du quotidien : Tout sélectionner au démontage, une alerte de touche à la pêche avec le bon appât, une alerte de file d'attente et un verrou pour tout ce que vous portez.
-- [Fury's Tank Toolset](https://www.esoui.com/downloads/info5134-FurysTankTools.html) : pour les tanks : une alerte quand votre cible n'est pas provoquée, une liste de provocations avec minuteurs, un compteur, une page de votre atténuation face aux plafonds, et une analyse complète de chaque combat, à enregistrer.
+- [Fury's Quality of Life](https://www.esoui.com/downloads/info5115.html) : un addon plein de petites aides : des corvées faites pour vous, des alertes à temps, moins de fenêtres de confirmation, vos propres barres et fenêtres, et un chat qui a de la mémoire.
+- [Fury's Tank Toolset](https://www.esoui.com/downloads/info5134-FurysTankTools.html) : pour les tanks : un avertissement quand votre cible n'est pas provoquée, une liste de provocations avec minuteurs, une jauge, votre atténuation face aux plafonds, et un bilan complet de chaque combat enregistré.
 
 Tous gratuits sur ESOUI et dans Minion.
+
+<!-- md-only -->
+## Téléchargements
+
+- L'addon : [ESOUI](https://www.esoui.com/downloads/info5078.html) ou Minion.
+- La visionneuse hors ligne et l'export Excel : [Fury's Tools](https://toolset.furyous.me/windows-tools/), un programme Windows gratuit pour tous les addons Fury.
 
 ## Licence
 
