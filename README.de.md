@@ -10,8 +10,6 @@ Früher Fury's Character Tracker. Der Ordner in AddOns heißt weiterhin `FurysCh
 
 *Maschinelle Übersetzung des englischen README. Bei Abweichungen gilt das englische Original. Das Addon zeigt seine Texte in der Sprache deines Spielclients.*
 
-**KI-Hinweis:** Der Code dieses Addons wurde mit Hilfe von KI geschrieben, nach meinen Entwürfen und Vorgaben. Ich teste jede Version im Spiel mit meinen eigenen Charakteren, bevor sie erscheint, und pflege es selbst.
-
 <!-- md-only -->
 **Jeder Charakter auf all deinen Accounts, an einem Ort.**
 <!-- /md-only -->

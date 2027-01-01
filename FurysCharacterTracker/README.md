@@ -2,8 +2,6 @@
 
 Formerly Fury's Character Tracker. Its folder in AddOns is still `FurysCharacterTracker`.
 
-**AI disclosure:** This addon's code was written with the assistance of AI, working from my designs and direction. I test every release in game on my own characters before it goes up, and I maintain it.
-
 <!-- md-only -->
 **Every character on all your accounts, in one place.**
 <!-- /md-only -->

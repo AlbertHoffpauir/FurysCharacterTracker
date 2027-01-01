@@ -2,8 +2,6 @@
 
 Nothing in this folder ships with the addon. It builds the offline viewer and tests the addon outside the game.
 
-**AI disclosure:** this code was written with the assistance of AI, working from my designs and direction.
-
 ## How the addon is laid out
 
 - Files whose first line is `-- shared` make no game calls when they load. The game runs them, and so does the offline viewer. They hold the rules of the board: what the tabs are, what every cell shows, every hover text.

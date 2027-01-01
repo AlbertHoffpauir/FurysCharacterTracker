@@ -69,6 +69,3 @@ Credits
 The offline viewer includes Fengari (https://fengari.io), a Lua engine written in JavaScript by
 Benoit Giannangeli and Daurnimator, used under the MIT license. The license text is in
 Viewer\Fengari LICENSE.txt. Fengari is only in the viewer page; the addon itself does not use it.
-
-AI disclosure: this code was written with the assistance of an AI coding assistant (Claude by
-Anthropic), working from my designs and instructions. I test it on my own PC and maintain it.
